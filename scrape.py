@@ -391,7 +391,7 @@ def parse_course_row(cells) -> Optional[Dict]:
         day = DAY_MAP.get(day_text, 0)
         periods = parse_periods(period_text)
         required = "必" in required_text
-        year_num, class_type, class_name = parse_class_info(class_code_raw, year_type)
+        year_num, class_type, class_name = parse_class_info(class_code_raw, year_type, disp_code)
 
         try:
             credits: object = int(credits_str) if credits_str.isdigit() else float(credits_str)
@@ -450,7 +450,7 @@ def parse_periods(period_text: str) -> List[str]:
     return [period_text]
 
 
-def parse_class_info(class_code_raw: str, year_type: str) -> Tuple[str, str, str]:
+def parse_class_info(class_code_raw: str, year_type: str, disp_code: str = "") -> Tuple[str, str, str]:
     """解析班級資訊，統一格式並回傳 (year_num, class_type, class_name)"""
     clean_code = re.sub(r"^[A-Z0-9]+\s*", "", class_code_raw.strip()).strip()
     is_ics = ("資傳" in clean_code) or class_code_raw.startswith("A07")
@@ -487,7 +487,7 @@ def parse_class_info(class_code_raw: str, year_type: str) -> Tuple[str, str, str
         class_type = "common"
         class_name = clean_code or "共同課程"
 
-    # 解析年級（先從課號/開課系級，再從 class_name）
+    # 解析年級（優先從開課系級取得，不覆蓋已標註年級的系上課程）
     year_num = ""
     cn_to_num = {"一": "1", "二": "2", "三": "3", "四": "4", "五": "5"}
     for cn, num in cn_to_num.items():
@@ -495,9 +495,14 @@ def parse_class_info(class_code_raw: str, year_type: str) -> Tuple[str, str, str
             year_num = num
             break
 
-    # 若為傳播學院課程（如 JCOM-130），嘗試從課號百位數或 year_type 推斷
     if not year_num and year_type.isdigit():
         year_num = year_type
+
+    # 備援：若開課系級無年級（如「傳播學院」），改由課號百位數推算 (如 JCOM-130 -> 1)
+    if not year_num and disp_code:
+        m_yr = re.match(r"^[A-Z]+-([1-5])\d{2}-", disp_code)
+        if m_yr:
+            year_num = m_yr.group(1)
 
     return year_num, class_type, class_name
 
