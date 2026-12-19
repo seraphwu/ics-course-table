@@ -1,0 +1,22 @@
+{
+  "_comment": "課程英文簡碼對照表：優先依中文課名或課號前綴對應 Obsidian Folder Note 的簡碼；未列於此表時會自動依英文課名縮寫或課號產生。",
+  "by_name": {
+    "數位媒體影像製作": "DMIP",
+    "數位圖像製作實務": "PDIP",
+    "校外專業實習(一)": "Internship1",
+    "校外專業實習（一）": "Internship1",
+    "資訊傳播機構實習": "Intern",
+    "數位內容與創新加值管理": "DCIVaM",
+    "網路傳播與生成式AI": "ICGA",
+    "質性資料分析": "QRM",
+    "資傳人才新創育成": "TDSE"
+  },
+  "by_code_prefix": {
+    "JCOM-129": "DMIP",
+    "JCOM-130": "PDIP",
+    "JCOM-407": "Internship1",
+    "INFO-434": "DCIVaM",
+    "INFO-228": "QRM",
+    "INFO-439": "TDSE"
+  }
+}

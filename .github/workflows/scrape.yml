@@ -2,18 +2,19 @@ name: Scrape Course Data
 
 on:
   schedule:
-    # 每日 06:00 UTC+8 (22:00 UTC)
+    # 每日 06:00 UTC+8 (22:00 UTC) 輕量檢查世新 Google 行事曆
+    # 僅在「開學前預抓視窗」與「開學第一週後定版視窗」實際執行爬蟲
     - cron: '0 22 * * *'
   workflow_dispatch:
     inputs:
       year:
-        description: '學年'
+        description: '學年（留空則依世新行事曆自動偵測）'
         required: false
-        default: '115'
+        default: ''
       semester:
-        description: '學期 (1 或 2)'
+        description: '學期 1 或 2（留空則依世新行事曆自動偵測）'
         required: false
-        default: '1'
+        default: ''
 
 jobs:
   scrape:
@@ -34,16 +35,34 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Run scraper
+      - name: Check SHU Google Calendar schedule
+        id: cal
         run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python calendar_check.py --force
+          else
+            python calendar_check.py
+          fi
+        env:
+          PYTHONUNBUFFERED: 1
+
+      - name: Run scraper
+        if: steps.cal.outputs.should_scrape == 'true' || github.event_name == 'workflow_dispatch'
+        run: |
+          YEAR="${{ github.event.inputs.year }}"
+          SEM="${{ github.event.inputs.semester }}"
+          if [ -z "$YEAR" ]; then YEAR="${{ steps.cal.outputs.year }}"; fi
+          if [ -z "$SEM" ]; then SEM="${{ steps.cal.outputs.semester }}"; fi
+          echo "Target semester: ${YEAR}-${SEM} (phase: ${{ steps.cal.outputs.phase }})"
           python scrape.py \
-            --year ${{ github.event.inputs.year || '115' }} \
-            --semester ${{ github.event.inputs.semester || '1' }} \
-            --delay 1.5
+            --year "$YEAR" \
+            --semester "$SEM" \
+            --delay 0.8
         env:
           PYTHONUNBUFFERED: 1
 
       - name: Commit and push changes
+        if: steps.cal.outputs.should_scrape == 'true' || github.event_name == 'workflow_dispatch'
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: 'chore: update course data [automated]'
