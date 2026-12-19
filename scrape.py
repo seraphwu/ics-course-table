@@ -31,6 +31,7 @@ SYLLABUS_BASE_URL = "https://ap4.shu.edu.tw/stu1/stu1/"
 
 ICS_FULLTIME_URL = "https://ics.wp.shu.edu.tw/%e5%b0%88%e4%bb%bb%e5%b8%ab%e8%b3%87/"
 ICS_ADJUNCT_URL = "https://ics.wp.shu.edu.tw/%e5%b8%ab%e8%b3%87%e9%99%a3%e5%ae%b9/%e5%85%bc%e4%bb%bb%e6%95%99%e5%b8%ab/"
+ICS_RETIRED_URL = "https://ics.wp.shu.edu.tw/ic-retiredteachers/15589/"
 
 # 若系網暫時無法連線時的備援師資名單
 FALLBACK_ICS_FACULTY = [
@@ -39,6 +40,8 @@ FALLBACK_ICS_FACULTY = [
     # 兼任教師
     "陳貞妃", "郭冠麟", "陳彥青", "楊志宏", "吳林展", "林亮竹", "連英佑", "江思嫺",
     "黃柏堯", "陳中宇", "梁正", "林浩欣", "凃佩君",
+    # 退休教師（便於回溯爬取過去學期課程）
+    "賴鼎銘", "林志鳳", "蔡順慈", "葉乃靜",
 ]
 
 # AC1 備註中代表「專屬於他系」的關鍵字（若同時不含「資傳」則排除）
@@ -81,8 +84,8 @@ def get_session() -> requests.Session:
     return session
 
 
-def fetch_ics_faculty(timeout: int = 15) -> List[str]:
-    """從資傳系官網抓取專任與兼任師資名單，失敗時回傳備援名單"""
+def fetch_ics_faculty(timeout: int = 15, include_retired: bool = True) -> List[str]:
+    """從資傳系官網抓取專任、兼任與退休師資名單，失敗時回傳備援名單"""
     names: List[str] = []
     headers = {"User-Agent": "Mozilla/5.0"}
 
@@ -100,21 +103,25 @@ def fetch_ics_faculty(timeout: int = 15) -> List[str]:
     except Exception as e:
         print(f"  警告: 無法抓取專任師資頁面 ({e})", file=sys.stderr)
 
-    # 2. 兼任教師
-    try:
-        r = requests.get(ICS_ADJUNCT_URL, headers=headers, timeout=timeout)
-        r.encoding = "utf-8"
-        for m in re.finditer(
-            r"<(?:h3|span)[^>]*>\s*([^<\n]{2,15}?)\s*(?:講師|助理教授|副教授|教授|專業技術人員)",
-            r.text,
-        ):
-            n = re.sub(r"[\s\u3000\xa0&nbsp;]+", "", m.group(1))
-            if n and n not in names:
-                names.append(n)
-    except Exception as e:
-        print(f"  警告: 無法抓取兼任教師頁面 ({e})", file=sys.stderr)
+    # 2. 兼任教師與退休教師（HTML 結構皆為 <h3>/<span> 姓名 + 職稱）
+    list_urls = [("兼任教師", ICS_ADJUNCT_URL)]
+    if include_retired:
+        list_urls.append(("退休教師", ICS_RETIRED_URL))
 
-    # 合併備援名單中的遺漏（確保名單完整）
+    for label, url in list_urls:
+        try:
+            r = requests.get(url, headers=headers, timeout=timeout)
+            r.encoding = "utf-8"
+            for m in re.finditer(
+                r"<(?:h3|span)[^>]*>\s*([^<\n]{2,15}?)\s*(?:講師|助理教授|副教授|教授|專業技術人員)",
+                r.text,
+            ):
+                n = re.sub(r"[\s\u3000\xa0&nbsp;]+", "", m.group(1))
+                if n and n not in names:
+                    names.append(n)
+        except Exception as e:
+            print(f"  警告: 無法抓取{label}頁面 ({e})", file=sys.stderr)
+
     if not names:
         print("  使用備援資傳系師資名單", file=sys.stderr)
         return list(FALLBACK_ICS_FACULTY)

@@ -9,6 +9,7 @@
 - **資傳系師資來源**：
   - 專任師資：`https://ics.wp.shu.edu.tw/%e5%b0%88%e4%bb%bb%e5%b8%ab%e8%b3%87/`
   - 兼任教師：`https://ics.wp.shu.edu.tw/%e5%b8%ab%e8%b3%87%e9%99%a3%e5%ae%b9/%e5%85%bc%e4%bb%bb%e6%95%99%e5%b8%ab/`
+  - 退休教師：`https://ics.wp.shu.edu.tw/ic-retiredteachers/15589/`（供回溯爬取過去學期課程）
 - **世新行事曆來源**：`https://www.shu.edu.tw/Student-Calender.aspx` 內嵌之公開 Google Calendar `.ics` feed
 - **更新方式**：GitHub Actions 每日輕量檢查行事曆，於「開學前」與「開學第一週後」自動爬取並更新公開課表 JSON 與 `config.json`；本機再透過 `sync_obsidian.sh` 匯出至 Obsidian Vault。
 
