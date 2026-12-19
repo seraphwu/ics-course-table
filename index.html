@@ -22,10 +22,21 @@
 
     <style>
         /* =========================================================
-           Notion Workspace Design System Tokens
-           Warm paper surfaces, charcoal ink, database property pastels
+           Notion Workspace + SHU ICS Brand Palette
+           ICS Blue (#155197) & ICS Orange (#f08a1a) on warm paper
            ========================================================= */
         :root {
+            --ics-blue: #155197;
+            --ics-blue-dark: #0e3b70;
+            --ics-blue-soft: #e6eff9;
+            --ics-blue-border: #b8d0ec;
+
+            --ics-orange: #f08a1a;
+            --ics-orange-dark: #a65700;
+            --ics-orange-soft: #fff4e6;
+            --ics-orange-pill: #fde4c6;
+            --ics-orange-border: #f3c48e;
+
             --canvas: #ffffff;
             --surface: #f6f5f4;
             --surface-soft: #fafaf9;
@@ -39,35 +50,30 @@
             --steel: #787671;
             --stone: #a4a097;
 
-            --link-blue: #0075de;
-            --link-blue-pressed: #005bab;
+            --link-blue: var(--ics-blue);
+            --link-blue-pressed: var(--ics-blue-dark);
 
-            /* Database Property Pastels (大一～大四 & 必修) */
-            --tint-y1-bg: #ffe8d4;
-            --tint-y1-border: #f3c49b;
-            --tint-y1-ink: #793400;
+            /* Year badge tones derived from ICS Blue / Orange / Neutral */
+            --tint-y1-bg: #fdebd6;
+            --tint-y1-ink: #9a4c00;
 
-            --tint-y2-bg: #dcecfa;
-            --tint-y2-border: #b3d4f4;
-            --tint-y2-ink: #005bab;
+            --tint-y2-bg: #e3eef9;
+            --tint-y2-ink: #155197;
 
-            --tint-y3-bg: #d9f3e1;
-            --tint-y3-border: #a8dfc0;
-            --tint-y3-ink: #146c2e;
+            --tint-y3-bg: #d4e3f5;
+            --tint-y3-ink: #0e3b70;
 
-            --tint-y4-bg: #e6e0f5;
-            --tint-y4-border: #cbbcf0;
-            --tint-y4-ink: #391c57;
+            --tint-y4-bg: #eae8e3;
+            --tint-y4-ink: #37352f;
 
-            --tint-common-bg: #f8f5e8;
-            --tint-common-border: #e4dbc0;
-            --tint-common-ink: #523410;
+            --tint-common-bg: #f5efe6;
+            --tint-common-ink: #6b4c1e;
 
-            --tint-req-bg: #fde0ec;
-            --tint-req-ink: #a02e6d;
+            --tint-req-bg: var(--ics-orange);
+            --tint-req-ink: #ffffff;
 
-            --tint-now-bg: #fef7d6;
-            --tint-now-accent: #dd5b00;
+            --tint-now-bg: #fff3e2;
+            --tint-now-accent: var(--ics-orange);
 
             --font-sans: "Inter", "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
             --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -102,11 +108,18 @@
             -webkit-font-smoothing: antialiased;
         }
 
+        /* --- Top ICS Two-Tone Brand Bar --- */
+        .brand-bar {
+            height: 4px;
+            width: 100%;
+            background: linear-gradient(90deg, var(--ics-blue) 0%, var(--ics-blue) 68%, var(--ics-orange) 68%, var(--ics-orange) 100%);
+        }
+
         /* --- Notion Workspace Header --- */
         .masthead {
             max-width: var(--max-width);
             margin: 0 auto;
-            padding: 20px 24px 0;
+            padding: 18px 24px 0;
         }
 
         .masthead-meta {
@@ -119,12 +132,12 @@
             font-weight: 500;
             letter-spacing: 0.06em;
             text-transform: uppercase;
-            color: var(--steel);
+            color: var(--ics-blue);
             gap: 12px;
         }
 
         .masthead-title-band {
-            padding: 8px 0 18px;
+            padding: 6px 0 16px;
             border-bottom: 1px solid var(--hairline);
             display: flex;
             justify-content: space-between;
@@ -146,19 +159,19 @@
         .masthead-right {
             display: flex;
             align-items: center;
-            gap: 14px;
+            gap: 12px;
             flex-wrap: wrap;
         }
 
         .course-counter {
             font-family: var(--font-mono);
             font-size: 12px;
-            color: var(--slate);
-            background: var(--surface);
-            border: 1px solid var(--hairline);
+            color: var(--ics-blue);
+            background: var(--ics-blue-soft);
+            border: 1px solid var(--ics-blue-border);
             border-radius: var(--radius-sm);
             padding: 4px 10px;
-            font-weight: 500;
+            font-weight: 600;
         }
 
         /* --- View Switcher (Notion Segmented Control) --- */
@@ -187,15 +200,15 @@
         }
 
         .view-btn:hover:not(.active) {
-            color: var(--charcoal);
-            background: rgba(55, 53, 47, 0.04);
+            color: var(--ics-blue);
+            background: rgba(21, 81, 151, 0.06);
         }
 
         .view-btn.active {
-            background: var(--canvas);
-            color: var(--charcoal);
+            background: var(--ics-blue);
+            color: #ffffff;
             font-weight: 600;
-            box-shadow: 0 1px 2px rgba(55, 53, 47, 0.08);
+            box-shadow: 0 1px 2px rgba(21, 81, 151, 0.22);
         }
 
         /* --- Main Workspace --- */
@@ -210,7 +223,7 @@
             position: sticky;
             top: 8px;
             z-index: 100;
-            background: rgba(255, 255, 255, 0.94);
+            background: rgba(255, 255, 255, 0.95);
             backdrop-filter: blur(8px);
             -webkit-backdrop-filter: blur(8px);
             border: 1px solid var(--hairline);
@@ -276,12 +289,12 @@
         }
 
         .btn:hover {
-            background-color: #eceae6;
-            color: var(--charcoal);
+            background-color: var(--ics-blue-soft);
+            color: var(--ics-blue);
         }
 
         .btn.active {
-            background-color: var(--charcoal);
+            background-color: var(--ics-blue);
             color: #ffffff;
             font-weight: 600;
         }
@@ -290,8 +303,8 @@
             appearance: none;
             -webkit-appearance: none;
             background-color: var(--canvas);
-            background-image: linear-gradient(45deg, transparent 50%, #5d5b54 50%),
-                linear-gradient(135deg, #5d5b54 50%, transparent 50%);
+            background-image: linear-gradient(45deg, transparent 50%, #155197 50%),
+                linear-gradient(135deg, #155197 50%, transparent 50%);
             background-position: calc(100% - 13px) 50%, calc(100% - 8px) 50%;
             background-size: 5px 5px, 5px 5px;
             background-repeat: no-repeat;
@@ -310,12 +323,14 @@
 
         .filter-select:hover,
         .filter-select:focus {
-            border-color: var(--charcoal);
+            border-color: var(--ics-blue);
         }
 
         #semesterSelect {
             font-weight: 600;
-            background-color: var(--surface);
+            color: var(--ics-blue-dark);
+            border-color: var(--ics-blue-border);
+            background-color: var(--ics-blue-soft);
         }
 
         .filter-toggle-btn {
@@ -604,44 +619,22 @@
 
         .cal-block:hover {
             z-index: 20;
-            border-color: var(--hairline-strong);
-            box-shadow: 0 4px 12px rgba(55, 53, 47, 0.1);
+            border-color: var(--ics-blue);
+            box-shadow: 0 4px 12px rgba(21, 81, 151, 0.1);
         }
 
-        /* Required courses: Soft Notion pastel fill by grade + left color rule */
-        .cal-block.required.y1,
-        .agenda-card.required.y1 {
-            background: var(--tint-y1-bg);
-            border-color: var(--tint-y1-border);
-            border-left: 3px solid var(--tint-y1-ink);
+        /* Required courses: ICS Orange warm tint + crisp left accent bar */
+        .cal-block.required,
+        .agenda-card.required {
+            background: var(--ics-orange-soft);
+            border-color: var(--ics-orange-border);
+            border-left: 3px solid var(--ics-orange);
         }
 
-        .cal-block.required.y2,
-        .agenda-card.required.y2 {
-            background: var(--tint-y2-bg);
-            border-color: var(--tint-y2-border);
-            border-left: 3px solid var(--tint-y2-ink);
-        }
-
-        .cal-block.required.y3,
-        .agenda-card.required.y3 {
-            background: var(--tint-y3-bg);
-            border-color: var(--tint-y3-border);
-            border-left: 3px solid var(--tint-y3-ink);
-        }
-
-        .cal-block.required.y4,
-        .agenda-card.required.y4 {
-            background: var(--tint-y4-bg);
-            border-color: var(--tint-y4-border);
-            border-left: 3px solid var(--tint-y4-ink);
-        }
-
-        .cal-block.required:not(.y1):not(.y2):not(.y3):not(.y4),
-        .agenda-card.required:not(.y1):not(.y2):not(.y3):not(.y4) {
-            background: var(--tint-common-bg);
-            border-color: var(--tint-common-border);
-            border-left: 3px solid var(--tint-common-ink);
+        .cal-block.required:hover,
+        .agenda-card.required:hover {
+            border-color: var(--ics-orange);
+            box-shadow: 0 4px 12px rgba(240, 138, 26, 0.14);
         }
 
         .cal-block-top {
@@ -1021,6 +1014,7 @@
 </head>
 
 <body>
+    <div class="brand-bar" aria-hidden="true"></div>
     <header class="masthead">
         <div class="masthead-meta">
             <span>SHU · DEPT. OF INFORMATION &amp; COMMUNICATIONS</span>
