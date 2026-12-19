@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ics-course-table-v3';
+const CACHE_NAME = 'ics-course-table-v4';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -7,62 +7,46 @@ const ASSETS_TO_CACHE = [
   './course_114-1.json',
   './course_114-2.json',
   './manifest.json',
+  './ico.svg',
   './icon-192.png',
   './icon-512.png'
 ];
 
-// 安裝 SW 並快取靜態資源
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => {
-      console.log('Opened cache');
-      return cache.addAll(ASSETS_TO_CACHE);
-    })
+    caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS_TO_CACHE))
   );
-  // 強制讓新的 SW 立即接管
   self.skipWaiting();
 });
 
-// 啟用 SW 並清除舊快取
 self.addEventListener('activate', (event) => {
   event.waitUntil(
-    caches.keys().then((cacheNames) => {
-      return Promise.all(
+    caches.keys().then((cacheNames) =>
+      Promise.all(
         cacheNames.map((cacheName) => {
           if (cacheName !== CACHE_NAME) {
-            console.log('Deleting old cache:', cacheName);
             return caches.delete(cacheName);
           }
         })
-      );
-    })
+      )
+    )
   );
-  // 讓 SW 立即控制所有客戶端
   return self.clients.claim();
 });
 
-// 攔截請求：Stale-While-Revalidate 策略
-// 優先返回快取內容，同時在背景更新快取
+// Network-First：有網路時永遠優先取得最新頁面與課表 JSON，離線時自動退回快取
 self.addEventListener('fetch', (event) => {
-  event.respondWith(
-    caches.open(CACHE_NAME).then((cache) => {
-      return cache.match(event.request).then((cachedResponse) => {
-        const fetchPromise = fetch(event.request)
-          .then((networkResponse) => {
-            // 只快取成功的 GET 請求
-            if (networkResponse.ok && event.request.method === 'GET') {
-              cache.put(event.request, networkResponse.clone());
-            }
-            return networkResponse;
-          })
-          .catch((error) => {
-            console.log('Fetch failed; returning offline page if available.', error);
-            // 可以在此處理離線 fallback
-          });
+  if (event.request.method !== 'GET') return;
 
-        // 如果有快取，優先返回快取，否則等待網路回應
-        return cachedResponse || fetchPromise;
-      });
-    })
+  event.respondWith(
+    fetch(event.request)
+      .then((networkResponse) => {
+        if (networkResponse && networkResponse.ok) {
+          const clone = networkResponse.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+        }
+        return networkResponse;
+      })
+      .catch(() => caches.match(event.request))
   );
 });
