@@ -8,45 +8,80 @@
     <meta name="description" content="世新大學資訊傳播學系（SHU ICS）各學期開課時間表，支援週曆連續塊狀與縱向行事曆雙視圖、班級與授課教師即時篩選。">
     <!-- PWA Settings -->
     <link rel="manifest" href="manifest.json">
-    <meta name="theme-color" content="#000000">
+    <meta name="theme-color" content="#fafaf9">
     <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <meta name="apple-mobile-web-app-title" content="ICS 課表">
     <link rel="icon" href="ico.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="icon-192.png">
 
-    <!-- Editorial Typography: Serif Display + Clean Sans + Technical Mono -->
+    <!-- Notion-inspired Typography: Inter + Noto Sans TC + IBM Plex Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <style>
         /* =========================================================
-           WIRED Editorial Design System Tokens
-           Strict black-on-white broadsheet duet, 0px corners, no shadows
+           Notion Workspace Design System Tokens
+           Warm paper surfaces, charcoal ink, database property pastels
            ========================================================= */
         :root {
-            --color-primary: #000000;
-            --color-on-primary: #ffffff;
-            --color-ink: #000000;
-            --color-ink-soft: #1a1a1a;
-            --color-body: #757575;
-            --color-hairline: #e0e0e0;
-            --color-canvas: #ffffff;
-            --color-canvas-soft: #f5f5f5;
-            --color-link: #057dbc;
+            --canvas: #ffffff;
+            --surface: #f6f5f4;
+            --surface-soft: #fafaf9;
+            --hairline: #e5e3df;
+            --hairline-soft: #ede9e4;
+            --hairline-strong: #c8c4be;
 
-            --font-display: "Noto Serif TC", Georgia, "Times New Roman", serif;
-            --font-sans: "Noto Sans TC", "Helvetica Neue", Helvetica, Arial, sans-serif;
+            --ink: #1a1a1a;
+            --charcoal: #37352f;
+            --slate: #5d5b54;
+            --steel: #787671;
+            --stone: #a4a097;
+
+            --link-blue: #0075de;
+            --link-blue-pressed: #005bab;
+
+            /* Database Property Pastels (大一～大四 & 必修) */
+            --tint-y1-bg: #ffe8d4;
+            --tint-y1-border: #f3c49b;
+            --tint-y1-ink: #793400;
+
+            --tint-y2-bg: #dcecfa;
+            --tint-y2-border: #b3d4f4;
+            --tint-y2-ink: #005bab;
+
+            --tint-y3-bg: #d9f3e1;
+            --tint-y3-border: #a8dfc0;
+            --tint-y3-ink: #146c2e;
+
+            --tint-y4-bg: #e6e0f5;
+            --tint-y4-border: #cbbcf0;
+            --tint-y4-ink: #391c57;
+
+            --tint-common-bg: #f8f5e8;
+            --tint-common-border: #e4dbc0;
+            --tint-common-ink: #523410;
+
+            --tint-req-bg: #fde0ec;
+            --tint-req-ink: #a02e6d;
+
+            --tint-now-bg: #fef7d6;
+            --tint-now-accent: #dd5b00;
+
+            --font-sans: "Inter", "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
             --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-            --radius-none: 0px;
+            --radius-xs: 4px;
+            --radius-sm: 6px;
+            --radius-md: 8px;
+            --radius-lg: 12px;
             --max-width: 1480px;
 
             /* Calendar Block Dimensions */
             --slot-height: 68px;
             --time-axis-width: 112px;
-            --lane-width: 186px;
+            --lane-width: 192px;
         }
 
         *,
@@ -59,122 +94,130 @@
         body {
             margin: 0;
             padding: 0;
-            background-color: var(--color-canvas);
-            color: var(--color-ink);
+            background-color: var(--surface-soft);
+            color: var(--charcoal);
             font-family: var(--font-sans);
             font-size: 14px;
             line-height: 1.5;
             -webkit-font-smoothing: antialiased;
         }
 
-        /* --- Editorial Masthead --- */
+        /* --- Notion Workspace Header --- */
         .masthead {
             max-width: var(--max-width);
             margin: 0 auto;
-            padding: 16px 24px 0;
+            padding: 20px 24px 0;
         }
 
         .masthead-meta {
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding-bottom: 10px;
-            border-bottom: 3px solid var(--color-ink);
+            padding-bottom: 8px;
             font-family: var(--font-mono);
             font-size: 11px;
-            letter-spacing: 0.08em;
+            font-weight: 500;
+            letter-spacing: 0.06em;
             text-transform: uppercase;
-            color: var(--color-ink-soft);
+            color: var(--steel);
             gap: 12px;
         }
 
         .masthead-title-band {
-            padding: 18px 0 16px;
-            border-bottom: 1px solid var(--color-ink);
+            padding: 8px 0 18px;
+            border-bottom: 1px solid var(--hairline);
             display: flex;
             justify-content: space-between;
-            align-items: flex-end;
+            align-items: center;
             gap: 16px;
             flex-wrap: wrap;
         }
 
         h1#pageTitle {
             margin: 0;
-            font-family: var(--font-display);
-            font-size: clamp(26px, 3vw, 40px);
-            font-weight: 400;
-            line-height: 1.15;
-            letter-spacing: -0.02em;
-            color: var(--color-ink);
+            font-family: var(--font-sans);
+            font-size: clamp(24px, 2.8vw, 34px);
+            font-weight: 700;
+            line-height: 1.2;
+            letter-spacing: -0.025em;
+            color: var(--charcoal);
         }
 
         .masthead-right {
             display: flex;
             align-items: center;
-            gap: 16px;
+            gap: 14px;
             flex-wrap: wrap;
         }
 
         .course-counter {
             font-family: var(--font-mono);
             font-size: 12px;
-            color: var(--color-ink);
-            font-weight: 600;
-            letter-spacing: 0.04em;
+            color: var(--slate);
+            background: var(--surface);
+            border: 1px solid var(--hairline);
+            border-radius: var(--radius-sm);
+            padding: 4px 10px;
+            font-weight: 500;
         }
 
-        /* --- View Switcher (WIRED Square Segmented Control) --- */
+        /* --- View Switcher (Notion Segmented Control) --- */
         .view-switcher {
             display: inline-flex;
-            border: 1px solid var(--color-ink);
+            background: var(--surface);
+            border: 1px solid var(--hairline);
+            border-radius: var(--radius-md);
+            padding: 3px;
+            gap: 2px;
         }
 
         .view-btn {
             appearance: none;
-            background: var(--color-canvas);
-            color: var(--color-ink);
+            background: transparent;
+            color: var(--slate);
             border: none;
-            border-right: 1px solid var(--color-ink);
-            border-radius: 0;
-            padding: 6px 14px;
-            font-family: var(--font-mono);
-            font-size: 12px;
-            font-weight: 600;
-            letter-spacing: 0.04em;
+            border-radius: var(--radius-sm);
+            padding: 5px 12px;
+            font-family: var(--font-sans);
+            font-size: 13px;
+            font-weight: 500;
             cursor: pointer;
-            transition: background-color 0.12s ease, color 0.12s ease;
+            transition: background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
             white-space: nowrap;
         }
 
-        .view-btn:last-child {
-            border-right: none;
-        }
-
         .view-btn:hover:not(.active) {
-            background: var(--color-canvas-soft);
+            color: var(--charcoal);
+            background: rgba(55, 53, 47, 0.04);
         }
 
         .view-btn.active {
-            background: var(--color-primary);
-            color: var(--color-on-primary);
+            background: var(--canvas);
+            color: var(--charcoal);
+            font-weight: 600;
+            box-shadow: 0 1px 2px rgba(55, 53, 47, 0.08);
         }
 
         /* --- Main Workspace --- */
         .page-shell {
             max-width: var(--max-width);
             margin: 0 auto;
-            padding: 0 24px 48px;
+            padding: 14px 24px 48px;
         }
 
-        /* --- Filter Control Bar --- */
+        /* --- Filter Control Bar (Warm Paper Card) --- */
         .filter-container {
             position: sticky;
-            top: 0;
+            top: 8px;
             z-index: 100;
-            background: var(--color-canvas);
-            border-bottom: 2px solid var(--color-ink);
-            padding: 10px 0;
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border: 1px solid var(--hairline);
+            border-radius: var(--radius-lg);
+            padding: 12px 16px;
             margin-bottom: 14px;
+            box-shadow: 0 2px 8px rgba(55, 53, 47, 0.04);
         }
 
         .filter-top-row {
@@ -184,7 +227,7 @@
             gap: 14px;
             flex-wrap: wrap;
             padding-bottom: 10px;
-            border-bottom: 1px solid var(--color-hairline);
+            border-bottom: 1px solid var(--hairline-soft);
         }
 
         .filter-group {
@@ -194,7 +237,7 @@
             gap: 6px;
             margin: 0;
             padding: 8px 0;
-            border-bottom: 1px solid var(--color-hairline);
+            border-bottom: 1px solid var(--hairline-soft);
         }
 
         .filter-top-row .filter-group {
@@ -208,71 +251,71 @@
         }
 
         .filter-label {
-            font-family: var(--font-mono);
-            font-size: 11px;
+            font-size: 12px;
             font-weight: 600;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            color: var(--color-body);
+            color: var(--steel);
             margin-right: 4px;
             white-space: nowrap;
         }
 
-        /* --- Square WIRED Buttons & Selects --- */
+        /* --- Notion Soft Buttons & Selects --- */
         .btn {
             appearance: none;
-            background-color: var(--color-canvas);
-            border: 1px solid var(--color-hairline);
-            border-radius: var(--radius-none);
-            color: var(--color-ink-soft);
+            background-color: var(--surface);
+            border: 1px solid transparent;
+            border-radius: var(--radius-sm);
+            color: var(--slate);
             padding: 5px 11px;
             cursor: pointer;
             font-family: var(--font-sans);
             font-size: 13px;
             font-weight: 500;
-            line-height: 1.2;
-            letter-spacing: 0.02em;
-            transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+            line-height: 1.25;
+            transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
             white-space: nowrap;
         }
 
         .btn:hover {
-            border-color: var(--color-ink);
-            color: var(--color-ink);
+            background-color: #eceae6;
+            color: var(--charcoal);
         }
 
         .btn.active {
-            background-color: var(--color-primary);
-            color: var(--color-on-primary);
-            border-color: var(--color-primary);
-            font-weight: 700;
+            background-color: var(--charcoal);
+            color: #ffffff;
+            font-weight: 600;
         }
 
         .filter-select {
             appearance: none;
             -webkit-appearance: none;
-            background-color: var(--color-canvas);
-            background-image: linear-gradient(45deg, transparent 50%, #000 50%),
-                linear-gradient(135deg, #000 50%, transparent 50%);
-            background-position: calc(100% - 14px) 50%, calc(100% - 9px) 50%;
+            background-color: var(--canvas);
+            background-image: linear-gradient(45deg, transparent 50%, #5d5b54 50%),
+                linear-gradient(135deg, #5d5b54 50%, transparent 50%);
+            background-position: calc(100% - 13px) 50%, calc(100% - 8px) 50%;
             background-size: 5px 5px, 5px 5px;
             background-repeat: no-repeat;
-            border: 1px solid var(--color-ink);
-            border-radius: var(--radius-none);
-            color: var(--color-ink);
-            padding: 5px 30px 5px 12px;
+            border: 1px solid var(--hairline-strong);
+            border-radius: var(--radius-sm);
+            color: var(--charcoal);
+            padding: 5px 28px 5px 10px;
             font-family: var(--font-sans);
             font-size: 13px;
             font-weight: 500;
             outline: none;
             cursor: pointer;
             min-height: 32px;
+            transition: border-color 0.14s ease;
+        }
+
+        .filter-select:hover,
+        .filter-select:focus {
+            border-color: var(--charcoal);
         }
 
         #semesterSelect {
-            font-weight: 700;
-            border-width: 2px;
-            padding: 4px 30px 4px 12px;
+            font-weight: 600;
+            background-color: var(--surface);
         }
 
         .filter-toggle-btn {
@@ -285,9 +328,9 @@
 
         .day-jump-bar {
             display: none;
-            gap: 4px;
+            gap: 5px;
             padding: 8px 0;
-            border-bottom: 1px solid var(--color-hairline);
+            border-bottom: 1px solid var(--hairline-soft);
         }
 
         .day-jump-bar.visible {
@@ -301,55 +344,50 @@
             justify-content: space-between;
             align-items: center;
             flex-wrap: wrap;
-            gap: 12px;
+            gap: 10px;
             margin-bottom: 12px;
             font-size: 12px;
-            color: var(--color-body);
+            color: var(--steel);
         }
 
         .legend-items {
             display: flex;
             align-items: center;
-            gap: 16px;
+            gap: 12px;
             flex-wrap: wrap;
         }
 
         .legend-item {
             display: inline-flex;
             align-items: center;
-            gap: 6px;
-            color: var(--color-ink-soft);
+            gap: 5px;
+            color: var(--slate);
         }
 
-        .legend-swatch {
+        .legend-pill {
             display: inline-block;
-            width: 14px;
-            height: 14px;
-            border-radius: 0;
+            font-size: 11px;
+            font-weight: 600;
+            padding: 1px 7px;
+            border-radius: var(--radius-xs);
         }
 
-        .legend-swatch.req {
-            background: var(--color-canvas-soft);
-            border: 1px solid #cccccc;
-            border-left: 3px solid var(--color-ink);
-        }
-
-        .legend-swatch.ele {
-            background: var(--color-canvas);
-            border: 1px solid var(--color-hairline);
-        }
+        .legend-pill.y1 { background: var(--tint-y1-bg); color: var(--tint-y1-ink); }
+        .legend-pill.y2 { background: var(--tint-y2-bg); color: var(--tint-y2-ink); }
+        .legend-pill.y3 { background: var(--tint-y3-bg); color: var(--tint-y3-ink); }
+        .legend-pill.y4 { background: var(--tint-y4-bg); color: var(--tint-y4-ink); }
+        .legend-pill.req { background: var(--tint-req-bg); color: var(--tint-req-ink); }
 
         .legend-right {
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 8px;
             flex-wrap: wrap;
         }
 
         .scroll-hint {
-            font-family: var(--font-mono);
-            font-size: 11px;
-            color: var(--color-body);
+            font-size: 12px;
+            color: var(--steel);
         }
 
         .scroll-nav {
@@ -359,11 +397,12 @@
 
         .scroll-nav-btn {
             appearance: none;
-            background: var(--color-canvas);
-            border: 1px solid var(--color-ink);
-            color: var(--color-ink);
-            width: 26px;
-            height: 26px;
+            background: var(--canvas);
+            border: 1px solid var(--hairline-strong);
+            border-radius: var(--radius-sm);
+            color: var(--charcoal);
+            width: 28px;
+            height: 28px;
             font-family: var(--font-mono);
             font-size: 13px;
             line-height: 1;
@@ -371,25 +410,26 @@
             display: inline-flex;
             align-items: center;
             justify-content: center;
+            transition: background-color 0.14s ease, border-color 0.14s ease;
         }
 
         .scroll-nav-btn:hover {
-            background: var(--color-primary);
-            color: var(--color-on-primary);
+            background: var(--surface);
+            border-color: var(--charcoal);
         }
 
         /* =========================================================
            VIEW 1: WEEK CONTINUOUS BLOCKS (週曆連續塊狀)
-           Sticky left time axis + horizontal wheel pan across days & lanes
            ========================================================= */
         .week-calendar-viewport {
-            border-top: 2px solid var(--color-ink);
-            border-bottom: 2px solid var(--color-ink);
+            border: 1px solid var(--hairline);
+            border-radius: var(--radius-lg);
             overflow-x: auto;
             overflow-y: visible;
-            background: var(--color-canvas);
+            background: var(--canvas);
+            box-shadow: 0 2px 10px rgba(55, 53, 47, 0.04);
             scrollbar-width: thin;
-            scrollbar-color: #000000 #f0f0f0;
+            scrollbar-color: #c8c4be #f6f5f4;
         }
 
         .week-calendar-viewport::-webkit-scrollbar {
@@ -397,12 +437,12 @@
         }
 
         .week-calendar-viewport::-webkit-scrollbar-track {
-            background: var(--color-canvas-soft);
-            border-top: 1px solid var(--color-hairline);
+            background: var(--surface);
         }
 
         .week-calendar-viewport::-webkit-scrollbar-thumb {
-            background: var(--color-ink);
+            background: var(--hairline-strong);
+            border-radius: 999px;
         }
 
         .week-board {
@@ -419,72 +459,73 @@
             z-index: 30;
             width: var(--time-axis-width);
             flex-shrink: 0;
-            background: var(--color-canvas);
-            border-right: 2px solid var(--color-ink);
+            background: var(--surface-soft);
+            border-right: 1px solid var(--hairline-strong);
         }
 
         .time-axis-header {
             height: 44px;
-            background: var(--color-primary);
-            color: var(--color-on-primary);
+            background: var(--surface);
+            color: var(--slate);
             display: flex;
             align-items: center;
             justify-content: center;
             font-family: var(--font-mono);
             font-size: 11px;
             font-weight: 600;
-            letter-spacing: 0.08em;
-            border-bottom: 2px solid var(--color-ink);
+            letter-spacing: 0.04em;
+            border-bottom: 1px solid var(--hairline);
         }
 
         .time-axis-slot {
             height: var(--slot-height);
-            border-bottom: 1px solid var(--color-hairline);
+            border-bottom: 1px solid var(--hairline-soft);
             display: flex;
             align-items: center;
             justify-content: space-between;
             padding: 0 10px;
-            background: var(--color-canvas);
+            background: var(--surface-soft);
             position: relative;
         }
 
         .time-axis-slot.lunch {
-            background: var(--color-canvas-soft);
+            background: var(--surface);
         }
 
         .time-axis-slot.current-time-slot {
-            background: var(--color-canvas-soft);
-            border-left: 4px solid var(--color-ink);
-            padding-left: 6px;
+            background: var(--tint-now-bg);
+            border-left: 3px solid var(--tint-now-accent);
+            padding-left: 7px;
         }
 
         .time-axis-slot.current-time-slot::after {
             content: "NOW";
             position: absolute;
-            bottom: 3px;
-            left: 6px;
-            background: var(--color-primary);
-            color: var(--color-on-primary);
+            bottom: 4px;
+            left: 7px;
+            background: var(--tint-now-accent);
+            color: #ffffff;
+            border-radius: var(--radius-xs);
             font-family: var(--font-mono);
             font-size: 9px;
             font-weight: 600;
-            letter-spacing: 0.1em;
+            letter-spacing: 0.06em;
             padding: 0 4px;
-            line-height: 1.4;
+            line-height: 1.45;
         }
 
         .axis-period {
             font-family: var(--font-mono);
-            font-size: 14px;
+            font-size: 13px;
             font-weight: 600;
-            color: var(--color-ink);
+            color: var(--charcoal);
         }
 
         .axis-time {
             font-family: var(--font-mono);
             font-size: 10px;
             line-height: 1.3;
-            color: var(--color-body);
+            color: var(--steel);
             text-align: right;
         }
 
@@ -496,10 +537,10 @@
 
         .day-column {
             flex: 1 0 auto;
-            border-right: 1px solid var(--color-ink);
+            border-right: 1px solid var(--hairline);
             display: flex;
             flex-direction: column;
-            min-width: 210px;
+            min-width: 214px;
         }
 
         .day-column:last-child {
@@ -508,23 +549,22 @@
 
         .day-col-header {
             height: 44px;
-            background: var(--color-primary);
-            color: var(--color-on-primary);
-            border-bottom: 2px solid var(--color-ink);
+            background: var(--surface);
+            color: var(--charcoal);
+            border-bottom: 1px solid var(--hairline);
             padding: 0 12px;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            font-family: var(--font-mono);
-            font-size: 12px;
+            font-size: 13px;
             font-weight: 600;
-            letter-spacing: 0.06em;
         }
 
         .day-col-count {
-            font-size: 10px;
-            color: #b5b5b5;
-            font-weight: 400;
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--steel);
+            font-weight: 500;
         }
 
         .day-col-grid {
@@ -532,56 +572,76 @@
             flex: 1;
         }
 
-        /* Background Horizontal Slot Rules inside each Day Column */
         .slot-bg-row {
             height: var(--slot-height);
-            border-bottom: 1px solid var(--color-hairline);
-            background: var(--color-canvas);
+            border-bottom: 1px solid var(--hairline-soft);
+            background: var(--canvas);
         }
 
         .slot-bg-row.lunch {
-            background: repeating-linear-gradient(
-                -45deg,
-                #fafafa,
-                #fafafa 6px,
-                #f2f2f2 6px,
-                #f2f2f2 12px
-            );
+            background: var(--surface-soft);
         }
 
         .slot-bg-row.current-time-slot {
-            background: #f3f3f3;
+            background: var(--tint-now-bg);
         }
 
-        /* Continuous Course Block positioned over the Day Grid */
+        /* --- Continuous Course Block (Notion Database Card Style) --- */
         .cal-block {
             position: absolute;
-            padding: 8px 9px;
-            background: var(--color-canvas);
-            border: 1px solid var(--color-ink-soft);
-            border-radius: 0;
+            padding: 8px 10px;
+            background: var(--canvas);
+            border: 1px solid var(--hairline);
+            border-radius: var(--radius-md);
             display: flex;
             flex-direction: column;
             justify-content: space-between;
             overflow: hidden;
             z-index: 5;
-            transition: border-color 0.12s ease, background-color 0.12s ease, z-index 0s;
+            box-shadow: 0 1px 2px rgba(55, 53, 47, 0.04);
+            transition: border-color 0.14s ease, box-shadow 0.14s ease, transform 0.14s ease;
         }
 
         .cal-block:hover {
             z-index: 20;
-            border-color: var(--color-ink);
-            outline: 1px solid var(--color-ink);
+            border-color: var(--hairline-strong);
+            box-shadow: 0 4px 12px rgba(55, 53, 47, 0.1);
         }
 
-        .cal-block.required {
-            background: var(--color-canvas-soft);
-            border: 1px solid #c6c6c6;
-            border-left: 4px solid var(--color-ink);
+        /* Required courses: Soft Notion pastel fill by grade + left color rule */
+        .cal-block.required.y1,
+        .agenda-card.required.y1 {
+            background: var(--tint-y1-bg);
+            border-color: var(--tint-y1-border);
+            border-left: 3px solid var(--tint-y1-ink);
         }
 
-        .cal-block.required:hover {
-            border-color: var(--color-ink);
+        .cal-block.required.y2,
+        .agenda-card.required.y2 {
+            background: var(--tint-y2-bg);
+            border-color: var(--tint-y2-border);
+            border-left: 3px solid var(--tint-y2-ink);
+        }
+
+        .cal-block.required.y3,
+        .agenda-card.required.y3 {
+            background: var(--tint-y3-bg);
+            border-color: var(--tint-y3-border);
+            border-left: 3px solid var(--tint-y3-ink);
+        }
+
+        .cal-block.required.y4,
+        .agenda-card.required.y4 {
+            background: var(--tint-y4-bg);
+            border-color: var(--tint-y4-border);
+            border-left: 3px solid var(--tint-y4-ink);
+        }
+
+        .cal-block.required:not(.y1):not(.y2):not(.y3):not(.y4),
+        .agenda-card.required:not(.y1):not(.y2):not(.y3):not(.y4) {
+            background: var(--tint-common-bg);
+            border-color: var(--tint-common-border);
+            border-left: 3px solid var(--tint-common-ink);
         }
 
         .cal-block-top {
@@ -599,55 +659,63 @@
             flex-wrap: wrap;
         }
 
+        /* Grade Property Badges (Notion Select Pill) */
         .badge {
             display: inline-block;
-            font-family: var(--font-mono);
-            font-size: 10px;
+            font-size: 11px;
             font-weight: 600;
-            letter-spacing: 0.03em;
-            padding: 1px 5px;
-            border: 1px solid var(--color-ink-soft);
-            color: var(--color-ink-soft);
-            background: var(--color-canvas);
-            line-height: 1.35;
+            padding: 1px 6px;
+            border-radius: var(--radius-xs);
+            background: var(--tint-common-bg);
+            color: var(--tint-common-ink);
+            line-height: 1.4;
+        }
+
+        .y1 .badge { background: var(--tint-y1-bg); color: var(--tint-y1-ink); }
+        .y2 .badge { background: var(--tint-y2-bg); color: var(--tint-y2-ink); }
+        .y3 .badge { background: var(--tint-y3-bg); color: var(--tint-y3-ink); }
+        .y4 .badge { background: var(--tint-y4-bg); color: var(--tint-y4-ink); }
+
+        /* Inside tinted required cards, give badge a crisp white pill surface */
+        .required .badge {
+            background: rgba(255, 255, 255, 0.78);
         }
 
         .req-tag {
             display: inline-block;
-            font-family: var(--font-mono);
-            font-size: 10px;
+            font-size: 10.5px;
             font-weight: 600;
-            letter-spacing: 0.05em;
-            padding: 1px 5px;
-            background: var(--color-primary);
-            color: var(--color-on-primary);
-            line-height: 1.35;
+            padding: 1px 6px;
+            border-radius: var(--radius-xs);
+            background: var(--tint-req-bg);
+            color: var(--tint-req-ink);
+            line-height: 1.4;
         }
 
         .course-name {
             font-family: var(--font-sans);
-            font-weight: 700;
-            color: var(--color-ink);
+            font-weight: 600;
+            color: var(--charcoal);
             font-size: 13px;
-            line-height: 1.3;
+            line-height: 1.35;
         }
 
         .course-name a {
-            color: var(--color-ink);
+            color: var(--charcoal);
             text-decoration: none;
             border-bottom: 1px solid transparent;
+            transition: color 0.14s ease, border-color 0.14s ease;
         }
 
         .course-name a:hover {
-            color: var(--color-link);
-            border-bottom-color: var(--color-link);
+            color: var(--link-blue);
+            border-bottom-color: var(--link-blue);
         }
 
         .cal-block-time {
             font-family: var(--font-mono);
-            font-size: 10px;
-            color: var(--color-body);
-            letter-spacing: 0.02em;
+            font-size: 10.5px;
+            color: var(--steel);
         }
 
         .course-meta-bottom {
@@ -658,12 +726,12 @@
             flex-wrap: wrap;
             padding-top: 5px;
             margin-top: 4px;
-            border-top: 1px solid var(--color-hairline);
+            border-top: 1px solid rgba(55, 53, 47, 0.08);
         }
 
         .teacher {
             font-size: 11.5px;
-            color: var(--color-ink-soft);
+            color: var(--slate);
             font-weight: 500;
         }
 
@@ -671,12 +739,11 @@
             font-family: var(--font-mono);
             font-size: 11px;
             font-weight: 600;
-            color: var(--color-ink);
+            color: var(--charcoal);
         }
 
         /* =========================================================
            VIEW 2: VERTICAL AGENDA / TIMELINE (縱向行事曆)
-           Groups concurrent courses under continuous time ranges
            ========================================================= */
         .agenda-view {
             display: none;
@@ -691,10 +758,12 @@
         }
 
         .agenda-day-section {
-            margin-bottom: 28px;
-            border-top: 2px solid var(--color-ink);
-            border-bottom: 1px solid var(--color-ink);
-            background: var(--color-canvas);
+            margin-bottom: 22px;
+            border: 1px solid var(--hairline);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            background: var(--canvas);
+            box-shadow: 0 1px 4px rgba(55, 53, 47, 0.03);
         }
 
         .agenda-day-section.hidden-day {
@@ -702,32 +771,32 @@
         }
 
         .agenda-day-header {
-            background: var(--color-primary);
-            color: var(--color-on-primary);
-            padding: 10px 16px;
+            background: var(--surface);
+            color: var(--charcoal);
+            border-bottom: 1px solid var(--hairline);
+            padding: 11px 16px;
             display: flex;
             justify-content: space-between;
             align-items: center;
         }
 
         .agenda-day-title {
-            font-family: var(--font-display);
-            font-size: 18px;
-            font-weight: 400;
-            letter-spacing: 0.04em;
+            font-size: 15px;
+            font-weight: 700;
+            letter-spacing: -0.01em;
         }
 
         .agenda-day-meta {
             font-family: var(--font-mono);
             font-size: 11px;
-            color: #b5b5b5;
-            letter-spacing: 0.06em;
+            color: var(--steel);
+            font-weight: 500;
         }
 
         .agenda-time-group {
             display: grid;
-            grid-template-columns: 150px 1fr;
-            border-bottom: 1px solid var(--color-hairline);
+            grid-template-columns: 152px 1fr;
+            border-bottom: 1px solid var(--hairline-soft);
         }
 
         .agenda-time-group:last-child {
@@ -735,113 +804,101 @@
         }
 
         .agenda-time-group.current-time-slot {
-            background: var(--color-canvas-soft);
-            border-left: 4px solid var(--color-ink);
+            background: var(--tint-now-bg);
+            border-left: 3px solid var(--tint-now-accent);
         }
 
         .agenda-time-col {
-            padding: 14px 14px;
-            border-right: 1px solid var(--color-hairline);
+            padding: 14px;
+            border-right: 1px solid var(--hairline-soft);
             display: flex;
             flex-direction: column;
             gap: 3px;
-            background: var(--color-canvas-soft);
+            background: var(--surface-soft);
         }
 
         .agenda-time-range {
             font-family: var(--font-mono);
             font-size: 13px;
             font-weight: 600;
-            color: var(--color-ink);
+            color: var(--charcoal);
         }
 
         .agenda-period-range {
             font-family: var(--font-mono);
             font-size: 11px;
-            color: var(--color-body);
+            color: var(--steel);
         }
 
         .agenda-now-stamp {
             display: inline-block;
             width: fit-content;
             margin-top: 4px;
-            padding: 1px 5px;
-            background: var(--color-primary);
-            color: var(--color-on-primary);
+            padding: 1px 6px;
+            border-radius: var(--radius-xs);
+            background: var(--tint-now-accent);
+            color: #ffffff;
             font-family: var(--font-mono);
             font-size: 9px;
             font-weight: 600;
-            letter-spacing: 0.1em;
+            letter-spacing: 0.08em;
         }
 
         .agenda-courses-col {
-            padding: 10px 12px;
+            padding: 12px;
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(245px, 1fr));
             gap: 10px;
             align-content: start;
         }
 
         .agenda-card {
             padding: 10px 12px;
-            border: 1px solid var(--color-hairline);
-            background: var(--color-canvas);
+            border: 1px solid var(--hairline);
+            border-radius: var(--radius-md);
+            background: var(--canvas);
             display: flex;
             flex-direction: column;
             justify-content: space-between;
             gap: 6px;
+            transition: border-color 0.14s ease, box-shadow 0.14s ease;
         }
 
         .agenda-card:hover {
-            border-color: var(--color-ink);
-        }
-
-        .agenda-card.required {
-            background: var(--color-canvas-soft);
-            border-color: #d4d4d4;
-            border-left: 3px solid var(--color-ink);
+            border-color: var(--hairline-strong);
+            box-shadow: 0 2px 8px rgba(55, 53, 47, 0.06);
         }
 
         .agenda-card-note {
-            font-size: 11px;
-            color: var(--color-body);
+            font-size: 11.5px;
+            color: var(--steel);
             line-height: 1.4;
+            margin-top: 3px;
         }
 
-        .empty-state {
-            text-align: center;
-            padding: 48px 16px;
-            font-family: var(--font-mono);
-            font-size: 13px;
-            color: var(--color-body);
-            border-top: 1px solid var(--color-hairline);
-            border-bottom: 1px solid var(--color-hairline);
-        }
-
-        /* --- Status & Error Messages --- */
+        .empty-state,
         #loading-msg {
             text-align: center;
-            padding: 48px 16px;
-            font-family: var(--font-mono);
+            padding: 44px 16px;
             font-size: 13px;
-            color: var(--color-body);
-            border-top: 1px solid var(--color-hairline);
-            border-bottom: 1px solid var(--color-hairline);
+            color: var(--steel);
+            background: var(--canvas);
+            border: 1px solid var(--hairline);
+            border-radius: var(--radius-lg);
         }
 
         .error-msg {
-            color: var(--color-ink);
-            font-weight: 700;
-            border-bottom: 2px solid var(--color-ink);
-            padding-bottom: 2px;
+            color: #e03131;
+            font-weight: 600;
         }
 
-        /* --- WIRED Black Footer Band --- */
+        /* --- Subtle Notion Footer --- */
         .site-footer {
-            background-color: var(--color-primary);
-            color: var(--color-on-primary);
-            padding: 32px 24px;
-            margin-top: 32px;
+            border-top: 1px solid var(--hairline);
+            background-color: var(--surface);
+            color: var(--steel);
+            padding: 24px;
+            margin-top: 24px;
         }
 
         .site-footer-inner {
@@ -852,25 +909,21 @@
             align-items: center;
             flex-wrap: wrap;
             gap: 12px;
-            font-family: var(--font-mono);
-            font-size: 11px;
-            letter-spacing: 0.06em;
-            color: #b5b5b5;
+            font-size: 12px;
         }
 
         .site-footer strong {
-            color: var(--color-on-primary);
+            color: var(--charcoal);
             font-weight: 600;
         }
 
         .site-footer a {
-            color: var(--color-on-primary);
+            color: var(--link-blue);
             text-decoration: none;
-            border-bottom: 1px solid #666666;
         }
 
         .site-footer a:hover {
-            border-bottom-color: var(--color-on-primary);
+            text-decoration: underline;
         }
 
         /* =========================================================
@@ -879,12 +932,12 @@
         @media screen and (max-width: 860px) {
             :root {
                 --time-axis-width: 82px;
-                --lane-width: 164px;
+                --lane-width: 168px;
                 --slot-height: 64px;
             }
 
             .masthead {
-                padding: 12px 14px 0;
+                padding: 14px 14px 0;
             }
 
             .masthead-meta {
@@ -892,11 +945,17 @@
             }
 
             .masthead-title-band {
-                padding: 12px 0;
+                padding: 6px 0 12px;
             }
 
             .page-shell {
-                padding: 0 14px 32px;
+                padding: 10px 14px 32px;
+            }
+
+            .filter-container {
+                top: 0;
+                border-radius: var(--radius-md);
+                padding: 10px 12px;
             }
 
             .filter-toggle-btn {
@@ -904,23 +963,22 @@
                 width: 100%;
                 justify-content: space-between;
                 align-items: center;
-                background: var(--color-canvas-soft);
-                border: 1px solid var(--color-ink);
-                border-radius: 0;
-                color: var(--color-ink);
+                background: var(--surface);
+                border: 1px solid var(--hairline);
+                border-radius: var(--radius-sm);
+                color: var(--charcoal);
                 padding: 8px 12px;
                 margin-top: 8px;
-                font-family: var(--font-mono);
-                font-size: 12px;
-                font-weight: 600;
-                letter-spacing: 0.04em;
+                font-family: var(--font-sans);
+                font-size: 13px;
+                font-weight: 500;
                 cursor: pointer;
             }
 
             .filter-toggle-btn::after {
                 content: "+";
-                font-size: 15px;
-                font-weight: 400;
+                font-size: 16px;
+                color: var(--steel);
             }
 
             .filter-toggle-btn.open::after {
@@ -945,7 +1003,7 @@
                 align-items: center;
                 justify-content: space-between;
                 border-right: none;
-                border-bottom: 1px solid var(--color-hairline);
+                border-bottom: 1px solid var(--hairline-soft);
                 padding: 8px 12px;
             }
 
@@ -1036,9 +1094,12 @@
 
         <div class="legend">
             <div class="legend-items">
-                <span class="legend-item"><span class="legend-swatch req"></span>必修課程</span>
-                <span class="legend-item"><span class="legend-swatch ele"></span>選修課程</span>
-                <span class="legend-item" style="color:var(--color-body);">點擊課名開啟校方大綱</span>
+                <span class="legend-pill y1">大一</span>
+                <span class="legend-pill y2">大二</span>
+                <span class="legend-pill y3">大三</span>
+                <span class="legend-pill y4">大四</span>
+                <span class="legend-pill req">必修（底色填滿）</span>
+                <span class="legend-item">白底＝選修 · 點擊課名開啟大綱</span>
             </div>
             <div class="legend-right" id="weekScrollControls">
                 <span class="scroll-hint" id="scrollHintText">滾輪可左右橫移檢視同時間各教室</span>
@@ -1612,7 +1673,7 @@
 
                         grp.courses.forEach(c => {
                             const card = document.createElement('article');
-                            card.className = `agenda-card${c.required ? ' required' : ''}`;
+                            card.className = `agenda-card y${c.year || ''}${c.required ? ' required' : ''}`;
                             const safeName = escapeHtml(c.name);
                             const titleHtml = c.courseUrl
                                 ? `<a href="${escapeHtml(c.courseUrl)}" target="_blank" rel="noopener" title="開啟校方課程大綱">${safeName}</a>`
