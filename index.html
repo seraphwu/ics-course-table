@@ -405,6 +405,54 @@
             font-weight: 600;
         }
 
+        .day-tab.is-empty:not(.active) {
+            opacity: 0.55;
+        }
+
+        .day-tab-count {
+            display: inline-block;
+            margin-left: 4px;
+            font-family: var(--font-mono);
+            font-size: 10.5px;
+            color: var(--ink-subtle);
+        }
+
+        .day-tab.active .day-tab-count {
+            color: var(--ics-blue);
+        }
+
+        .track-empty-banner {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            padding: 12px 14px;
+            margin: 8px 0 4px;
+            background: var(--surface);
+            border-radius: 6px;
+            font-size: 12.5px;
+            color: var(--ink-muted);
+        }
+
+        .track-jump-btn {
+            appearance: none;
+            background: var(--canvas);
+            border: 1px solid var(--hairline-strong);
+            border-radius: 5px;
+            padding: 3px 9px;
+            font-family: var(--font-sans);
+            font-size: 12px;
+            color: var(--ics-blue);
+            font-weight: 500;
+            cursor: pointer;
+            transition: background-color 0.14s ease, border-color 0.14s ease;
+        }
+
+        .track-jump-btn:hover {
+            background: var(--ics-blue-soft);
+            border-color: var(--ics-blue);
+        }
+
         .track-chips {
             display: flex;
             align-items: center;
@@ -1422,14 +1470,53 @@
                     document.getElementById('headerMeta').textContent = semText;
 
                     anchorDate = pickInitialAnchorDate();
+                    initClassFilters(globalCourses);
                     resetFilters();
                     initTeacherFilter(globalCourses);
+                    ensureTrackDayHasCourses();
                     renderAll();
                 })
                 .catch(() => {
                     loadingMsg.style.display = 'block';
                     loadingMsg.textContent = `無法讀取 ${filename}`;
                 });
+        }
+
+        function initClassFilters(courses) {
+            const container = document.getElementById('class-filters');
+            if (!container) return;
+            const grades = [
+                { year: '4', zh: '四' },
+                { year: '3', zh: '三' },
+                { year: '2', zh: '二' },
+                { year: '1', zh: '一' }
+            ];
+            let html = '<span class="filter-label">班級</span>';
+            html += `<button class="btn active" onclick="updateFilters('class', 'all', this)">全部</button>`;
+            grades.forEach(({ year, zh }) => {
+                const hasClassB = courses.some(c => String(c.year) === year && c.classType === 'b');
+                if (hasClassB) {
+                    html += `<button class="btn" onclick="updateFilters('class', '${year}a', this)">${zh}甲</button>`;
+                    html += `<button class="btn" onclick="updateFilters('class', '${year}b', this)">${zh}乙</button>`;
+                } else {
+                    html += `<button class="btn" onclick="updateFilters('class', '${year}all', this)">大${zh}</button>`;
+                }
+            });
+            container.innerHTML = html;
+        }
+
+        function ensureTrackDayHasCourses() {
+            if (currentViewMode !== 'track') return;
+            const filtered = globalCourses.filter(c => courseMatchesFilter(c, true));
+            if (getCoursesForDate(anchorDate, filtered).length > 0) return;
+            const mon = getMondayOfWeek(anchorDate);
+            for (let i = 0; i < 5; i++) {
+                const candidate = addDays(mon, i);
+                if (getCoursesForDate(candidate, filtered).length > 0) {
+                    anchorDate = candidate;
+                    return;
+                }
+            }
         }
 
         function resetFilters() {
@@ -1469,6 +1556,7 @@
             if (cat === 'class') currentClassFilter = val;
             if (cat === 'type') currentTypeFilter = val;
             if (cat === 'teacher') currentTeacherFilter = val;
+            ensureTrackDayHasCourses();
             renderAll();
         }
 
@@ -1483,12 +1571,14 @@
             } else {
                 activeGradeTracks.add(year);
             }
+            ensureTrackDayHasCourses();
             renderAll();
         }
 
         function switchViewMode(mode) {
             currentViewMode = mode;
             applyViewModeUI();
+            if (mode === 'track') ensureTrackDayHasCourses();
             renderAll();
         }
 
@@ -1522,6 +1612,7 @@
 
         function jumpToToday() {
             anchorDate = pickInitialAnchorDate();
+            ensureTrackDayHasCourses();
             renderAll();
         }
 
@@ -1533,15 +1624,14 @@
 
             if (includeTrackToggle && !activeGradeTracks.has(year)) return false;
 
-            let cm = currentClassFilter === 'all'
-                || (currentClassFilter === '4a' && year === '4' && (cls === 'a' || cls === 'common'))
-                || (currentClassFilter === '4b' && year === '4' && (cls === 'b' || cls === 'common'))
-                || (currentClassFilter === '3a' && year === '3' && (cls === 'a' || cls === 'common'))
-                || (currentClassFilter === '3b' && year === '3' && (cls === 'b' || cls === 'common'))
-                || (currentClassFilter === '2a' && year === '2' && (cls === 'a' || cls === 'common'))
-                || (currentClassFilter === '2b' && year === '2' && (cls === 'b' || cls === 'common'))
-                || (currentClassFilter === '1a' && year === '1' && (cls === 'a' || cls === 'common'))
-                || (currentClassFilter === '1b' && year === '1' && (cls === 'b' || cls === 'common'));
+            let cm = currentClassFilter === 'all';
+            if (!cm) {
+                const m = currentClassFilter.match(/^([1-4])(a|b|all)$/);
+                if (m) {
+                    const [, fYear, fCls] = m;
+                    cm = year === fYear && (fCls === 'all' || cls === fCls || cls === 'common');
+                }
+            }
             let tm = currentTypeFilter === 'all' || (currentTypeFilter === 'required' && req) || (currentTypeFilter === 'elective' && !req);
             let fm = currentTeacherFilter === 'all' || teacher.includes(currentTeacherFilter);
             return cm && tm && fm;
@@ -1612,7 +1702,7 @@
                 const wkText = wk ? ` · 第 ${wk} 週` : '';
                 titleEl.textContent = `${anchorDate.getMonth() + 1}/${anchorDate.getDate()} (週${WEEKDAY_ZH[anchorDate.getDay()]})${wkText}`;
                 const dayCourses = getCoursesForDate(anchorDate, filtered);
-                counterEl.textContent = `當日 ${dayCourses.length} 門課`;
+                counterEl.textContent = `當日 ${dayCourses.length} 門課 · 本週篩選 ${filtered.length} 門`;
                 renderTrackView(anchorDate, filtered);
             } else if (currentViewMode === 'schedule') {
                 const start = getMondayOfWeek(anchorDate);
@@ -1638,15 +1728,19 @@
             const mon = getMondayOfWeek(d);
             const activeWd = d.getDay() >= 1 && d.getDay() <= 5 ? d.getDay() : 1;
 
-            // Day tabs (Mon-Fri of this week)
+            // Day tabs (Mon-Fri of this week) with course count badges
             const tabsEl = document.getElementById('trackDayTabs');
             tabsEl.innerHTML = '';
+            const weekDayCounts = [];
             for (let i = 1; i <= 5; i++) {
                 const dayDate = addDays(mon, i - 1);
+                const dayCount = getCoursesForDate(dayDate, filteredCourses).length;
+                weekDayCounts.push({ wd: i, date: dayDate, count: dayCount });
+
                 const btn = document.createElement('button');
-                btn.className = `day-tab${i === activeWd ? ' active' : ''}`;
+                btn.className = `day-tab${i === activeWd ? ' active' : ''}${dayCount === 0 ? ' is-empty' : ''}`;
                 btn.type = 'button';
-                btn.textContent = `週${WEEKDAY_ZH[i]} ${dayDate.getMonth() + 1}/${dayDate.getDate()}`;
+                btn.innerHTML = `週${WEEKDAY_ZH[i]} ${dayDate.getMonth() + 1}/${dayDate.getDate()}<span class="day-tab-count">${dayCount}</span>`;
                 btn.onclick = () => selectTrackWeekday(i);
                 tabsEl.appendChild(btn);
             }
@@ -1684,6 +1778,20 @@
             const rowsEl = document.getElementById('trackRows');
             rowsEl.innerHTML = '';
             const dayItems = getCoursesForDate(d, filteredCourses);
+
+            if (dayItems.length === 0) {
+                const otherDays = weekDayCounts.filter(x => x.count > 0);
+                const banner = document.createElement('div');
+                banner.className = 'track-empty-banner';
+                if (otherDays.length > 0) {
+                    banner.innerHTML = `<span>當日無符合條件的課程，本週有課時段：</span>` + otherDays.map(x =>
+                        `<button type="button" class="track-jump-btn" onclick="selectTrackWeekday(${x.wd})">週${WEEKDAY_ZH[x.wd]} (${x.count})</button>`
+                    ).join('');
+                } else {
+                    banner.textContent = '目前篩選條件下本週無課程（可調整上方教師、班級或類別篩選）';
+                }
+                rowsEl.appendChild(banner);
+            }
 
             const drawItems = [];
 

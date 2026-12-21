@@ -64,7 +64,8 @@
   "courses": [
     {
       "code": "INFO-238-01-A1",
-      "name": "資訊傳播專題(一)",
+      "name": "資訊傳播專題（一）",
+      "nameEn": "Practicum on Information & Communications I",
       "teacher": "莊道明",
       "day": 1,
       "periods": [
@@ -75,11 +76,19 @@
       "year": "2",
       "classType": "a",
       "required": true,
-      "className": "資傳二甲"
+      "className": "資傳二甲",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07021 資傳二甲",
+      "courseKey": "192865",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192865"
     },
     {
       "code": "INFO-354-02-A1",
       "name": "數據資料分析",
+      "nameEn": "Quantitative Data Analysis",
       "teacher": "黃柏堯",
       "day": 1,
       "periods": [
@@ -90,11 +99,19 @@
       "year": "3",
       "classType": "b",
       "required": true,
-      "className": "資傳三乙"
+      "className": "資傳三乙",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07032 資傳三乙",
+      "courseKey": "196621",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=196621"
     },
     {
       "code": "INFO-228-01-A1",
       "name": "質性資料分析",
+      "nameEn": "Qualitative Research Methodology",
       "teacher": "黃昭謀",
       "day": 1,
       "periods": [
@@ -105,25 +122,19 @@
       "year": "2",
       "classType": "a",
       "required": true,
-      "className": "資傳二甲"
-    },
-    {
-      "name": "數位影音剪輯實務：Premiere Pro",
-      "teacher": "林亮竹",
-      "room": "M308",
-      "day": 3,
-      "periods": [
-        "8",
-        "9"
-      ],
-      "year": "1",
-      "classType": "common",
-      "className": "傳播學院",
-      "required": false
+      "className": "資傳二甲",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07021 資傳二甲",
+      "courseKey": "192861",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192861"
     },
     {
       "code": "INFO-366-01-A1",
-      "name": "資訊傳播專題(三)",
+      "name": "資訊傳播專題（三）",
+      "nameEn": "Practicum on Information & Communications III",
       "teacher": "江信昱",
       "day": 1,
       "periods": [
@@ -134,11 +145,19 @@
       "year": "3",
       "classType": "a",
       "required": true,
-      "className": "資傳三甲"
+      "className": "資傳三甲",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07031 資傳三甲",
+      "courseKey": "192877",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192877"
     },
     {
       "code": "INFO-366-02-A1",
-      "name": "資訊傳播專題(三)",
+      "name": "資訊傳播專題（三）",
+      "nameEn": "Practicum on Information & Communications III",
       "teacher": "莊道明 / 郭冠麟",
       "day": 1,
       "periods": [
@@ -149,42 +168,164 @@
       "year": "3",
       "classType": "b",
       "required": true,
-      "className": "資傳三乙"
+      "className": "資傳三乙",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07032 資傳三乙",
+      "courseKey": "192876",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192876",
+      "note": "合開課"
     },
     {
-      "code": "INFO-107-02-A1",
-      "name": "網頁設計",
-      "teacher": "林頌堅",
-      "day": 2,
+      "code": "JCOM-116-10-A2",
+      "name": "生成式AI素養與傳播技能",
+      "nameEn": "AI and Communication Skills",
+      "teacher": "陳彥青 / 陳宣境 / 林育仲 / 黃鈴媚 / 張佳賢",
+      "day": 1,
       "periods": [
-        "6",
-        "7",
-        "8"
+        "8",
+        "9"
       ],
-      "room": "M308",
+      "room": "CB103",
       "year": "1",
-      "classType": "a",
+      "classType": "common",
       "required": true,
-      "className": "資傳一甲"
+      "className": "傳播學院",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "全",
+      "weekFlag": "每週",
+      "classCodeRaw": "AC1010 傳播學院一年級",
+      "courseKey": "196929",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=196929",
+      "note": "本課程為循環課，三周為一循環，每堂課點名"
     },
     {
-      "code": "INFO-354-01-A1",
-      "name": "數據資料分析",
-      "teacher": "莊道明",
-      "day": 2,
+      "code": "JCOM-116-11-A2",
+      "name": "生成式AI素養與傳播技能",
+      "nameEn": "AI and Communication Skills",
+      "teacher": "邱耀弘 / 梁德輝 / 邱槿桉 / 黃柏堯 / 楊迺仁",
+      "day": 1,
       "periods": [
-        "3",
-        "4"
+        "8",
+        "9"
       ],
-      "room": "S303",
-      "year": "3",
-      "classType": "a",
+      "room": "G501",
+      "year": "1",
+      "classType": "common",
       "required": true,
-      "className": "資傳三甲"
+      "className": "傳播學院",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "全",
+      "weekFlag": "每週",
+      "classCodeRaw": "AC1010 傳播學院一年級",
+      "courseKey": "196931",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=196931",
+      "note": "本課程為循環課，三周為一循環，每堂課點名"
+    },
+    {
+      "code": "JCOM-116-12-A2",
+      "name": "生成式AI素養與傳播技能",
+      "nameEn": "AI and Communication Skills",
+      "teacher": "孫瑋穜 / 陳漢翔 / 林嫻如 / 郭冠麟 / 謝孟儒",
+      "day": 1,
+      "periods": [
+        "8",
+        "9"
+      ],
+      "room": "J103",
+      "year": "1",
+      "classType": "common",
+      "required": true,
+      "className": "傳播學院",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "全",
+      "weekFlag": "每週",
+      "classCodeRaw": "AC1010 傳播學院一年級",
+      "courseKey": "196938",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=196938",
+      "note": "本課程為循環課，三周為一循環，每堂課點名"
+    },
+    {
+      "code": "JCOM-116-13-A2",
+      "name": "生成式AI素養與傳播技能",
+      "nameEn": "AI and Communication Skills",
+      "teacher": "陳彥青 / 陳宣境 / 何默真 / 林育仲 / 黃鈴媚",
+      "day": 1,
+      "periods": [
+        "8",
+        "9"
+      ],
+      "room": "R102",
+      "year": "1",
+      "classType": "common",
+      "required": true,
+      "className": "傳播學院",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "全",
+      "weekFlag": "每週",
+      "classCodeRaw": "AC1010 傳播學院一年級",
+      "courseKey": "196942",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=196942",
+      "note": "本課程為循環課，三周為一循環，每堂課點名"
+    },
+    {
+      "code": "JCOM-116-14-A2",
+      "name": "生成式AI素養與傳播技能",
+      "nameEn": "AI and Communication Skills",
+      "teacher": "邱耀弘 / 邱槿桉 / 黃柏堯 / 董素蘭 / 楊迺仁",
+      "day": 1,
+      "periods": [
+        "8",
+        "9"
+      ],
+      "room": "R101",
+      "year": "1",
+      "classType": "common",
+      "required": true,
+      "className": "傳播學院",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "全",
+      "weekFlag": "每週",
+      "classCodeRaw": "AC1010 傳播學院一年級",
+      "courseKey": "196949",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=196949",
+      "note": "本課程為循環課，三周為一循環，每堂課點名"
+    },
+    {
+      "code": "JCOM-116-15-A2",
+      "name": "生成式AI素養與傳播技能",
+      "nameEn": "AI and Communication Skills",
+      "teacher": "陳秀鳳 / 孫瑋穜 / 陳漢翔 / 林嫻如 / 郭冠麟",
+      "day": 1,
+      "periods": [
+        "8",
+        "9"
+      ],
+      "room": "R501",
+      "year": "1",
+      "classType": "common",
+      "required": true,
+      "className": "傳播學院",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "全",
+      "weekFlag": "每週",
+      "classCodeRaw": "AC1010 傳播學院一年級",
+      "courseKey": "196953",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=196953",
+      "note": "本課程為循環課，三周為一循環，每堂課點名"
     },
     {
       "code": "INFO-240-01-A1",
       "name": "人工智慧與傳播科技應用",
+      "nameEn": "Artificial Intelligence and Communication Technology Application",
       "teacher": "陳俊廷",
       "day": 2,
       "periods": [
@@ -196,11 +337,66 @@
       "year": "2",
       "classType": "common",
       "required": false,
-      "className": "資傳二年級"
+      "className": "資傳二年級",
+      "credits": 3,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07020 資傳系二年級",
+      "courseKey": "192867",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192867"
+    },
+    {
+      "code": "INFO-354-01-A1",
+      "name": "數據資料分析",
+      "nameEn": "Quantitative Data Analysis",
+      "teacher": "莊道明",
+      "day": 2,
+      "periods": [
+        "3",
+        "4"
+      ],
+      "room": "S303",
+      "year": "3",
+      "classType": "a",
+      "required": true,
+      "className": "資傳三甲",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07031 資傳三甲",
+      "courseKey": "192871",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192871"
+    },
+    {
+      "code": "INFO-107-02-A1",
+      "name": "網頁設計",
+      "nameEn": "Web-page Design",
+      "teacher": "林頌堅",
+      "day": 2,
+      "periods": [
+        "6",
+        "7",
+        "8"
+      ],
+      "room": "M308",
+      "year": "1",
+      "classType": "a",
+      "required": true,
+      "className": "資傳一甲",
+      "credits": 3,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07011 資傳一甲",
+      "courseKey": "192852",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192852"
     },
     {
       "code": "INFO-117-02-A1",
       "name": "數位內容策展",
+      "nameEn": "Digital Content Curation",
       "teacher": "阮明淑",
       "day": 2,
       "periods": [
@@ -211,11 +407,19 @@
       "year": "1",
       "classType": "b",
       "required": true,
-      "className": "資傳一乙"
+      "className": "資傳一乙",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07012 資傳一乙",
+      "courseKey": "192855",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192855"
     },
     {
       "code": "INFO-441-01-A1",
       "name": "網路傳播與生成式AI",
+      "nameEn": "Internet Communication and Generative AI",
       "teacher": "黃昭謀",
       "day": 2,
       "periods": [
@@ -224,13 +428,21 @@
       ],
       "room": "R203",
       "year": "4",
-      "classType": "common",
+      "classType": "a",
       "required": true,
-      "className": "資傳四甲"
+      "className": "資傳四甲",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07041 資傳四甲",
+      "courseKey": "192883",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192883"
     },
     {
       "code": "INFO-241-01-A1",
       "name": "英語直播: 口語表達",
+      "nameEn": "Live-streaming English: Oral Communication Skills",
       "teacher": "楊盛昱",
       "day": 2,
       "periods": [
@@ -241,11 +453,20 @@
       "year": "2",
       "classType": "common",
       "required": false,
-      "className": "資傳二年級"
+      "className": "資傳二年級",
+      "credits": 2,
+      "lang": "英語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07020 資傳系二年級",
+      "courseKey": "192868",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192868",
+      "note": "全英文授課"
     },
     {
       "code": "INFO-227-01-A1",
       "name": "資訊圖表設計",
+      "nameEn": "Infographic Design",
       "teacher": "林頌堅",
       "day": 3,
       "periods": [
@@ -257,11 +478,19 @@
       "year": "3",
       "classType": "common",
       "required": false,
-      "className": "資傳三年級"
+      "className": "資傳三年級",
+      "credits": 3,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07030 資傳系三年級",
+      "courseKey": "192860",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192860"
     },
     {
       "code": "INFO-112-01-A1",
       "name": "網路直播經營",
+      "nameEn": "Live Webcast Management",
       "teacher": "莊道明",
       "day": 3,
       "periods": [
@@ -272,11 +501,19 @@
       "year": "1",
       "classType": "common",
       "required": false,
-      "className": "資傳一年級"
+      "className": "資傳一年級",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07010 資傳系一年級",
+      "courseKey": "192853",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192853"
     },
     {
       "code": "INFO-228-02-A1",
       "name": "質性資料分析",
+      "nameEn": "Qualitative Research Methodology",
       "teacher": "吳林展 / 黃昭謀",
       "day": 3,
       "periods": [
@@ -287,11 +524,20 @@
       "year": "2",
       "classType": "b",
       "required": true,
-      "className": "資傳二乙"
+      "className": "資傳二乙",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07022 資傳二乙",
+      "note": "合開課",
+      "courseKey": "196569",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=196569"
     },
     {
       "code": "INFO-237-01-A1",
       "name": "系統分析",
+      "nameEn": "System Analysis",
       "teacher": "余顯強",
       "day": 3,
       "periods": [
@@ -303,11 +549,19 @@
       "year": "2",
       "classType": "common",
       "required": false,
-      "className": "資傳二年級"
+      "className": "資傳二年級",
+      "credits": 3,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07020 資傳系二年級",
+      "courseKey": "192864",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192864"
     },
     {
       "code": "INFO-364-01-A1",
       "name": "知識管理與商業智慧",
+      "nameEn": "Knowledge management and business intelligence",
       "teacher": "阮明淑",
       "day": 3,
       "periods": [
@@ -319,11 +573,42 @@
       "year": "3",
       "classType": "common",
       "required": false,
-      "className": "資傳三年級"
+      "className": "資傳三年級",
+      "credits": 3,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07030 資傳系三年級",
+      "courseKey": "192875",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192875"
+    },
+    {
+      "code": "JCOM-121-06-A1",
+      "name": "數位影音剪輯實務：Premiere Pro",
+      "nameEn": "Practical Digital Video Editing: Premiere Pro",
+      "teacher": "林亮竹",
+      "day": 3,
+      "periods": [
+        "8",
+        "9"
+      ],
+      "room": "M308",
+      "year": "1",
+      "classType": "common",
+      "required": false,
+      "className": "傳播學院",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "AC1000 傳播學院",
+      "courseKey": "193321",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=193321"
     },
     {
       "code": "INFO-362-02-A1",
       "name": "資料庫系統開發實務",
+      "nameEn": "Database Modeling and Application",
       "teacher": "劉立民",
       "day": 4,
       "periods": [
@@ -334,11 +619,43 @@
       "year": "3",
       "classType": "b",
       "required": true,
-      "className": "資傳三乙"
+      "className": "資傳三乙",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07032 資傳三乙",
+      "courseKey": "192873",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192873"
+    },
+    {
+      "code": "LANG-109-39-A1",
+      "name": "大一外文英文（二）",
+      "nameEn": "Practical English II",
+      "teacher": "彭奇森",
+      "day": 4,
+      "periods": [
+        "1",
+        "2"
+      ],
+      "room": "S205",
+      "year": "1",
+      "classType": "common",
+      "required": true,
+      "className": "外語中心",
+      "credits": 2,
+      "lang": "英語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A96000 外語中心",
+      "courseKey": "195750",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=195750",
+      "note": "資傳一乙"
     },
     {
       "code": "INFO-236-01-A1",
       "name": "網站規劃與設計",
+      "nameEn": "Planning and Designing of Web Sites",
       "teacher": "連英佑 / 林頌堅",
       "day": 4,
       "periods": [
@@ -350,11 +667,20 @@
       "year": "2",
       "classType": "common",
       "required": false,
-      "className": "資傳二年級"
+      "className": "資傳二年級",
+      "credits": 3,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07020 資傳系二年級",
+      "note": "合開課",
+      "courseKey": "192863",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192863"
     },
     {
       "code": "INFO-117-01-A1",
       "name": "數位內容策展",
+      "nameEn": "Digital Content Curation",
       "teacher": "黃昭謀",
       "day": 4,
       "periods": [
@@ -365,11 +691,19 @@
       "year": "1",
       "classType": "a",
       "required": true,
-      "className": "資傳一甲"
+      "className": "資傳一甲",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07011 資傳一甲",
+      "courseKey": "192854",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192854"
     },
     {
       "code": "INFO-362-01-A1",
       "name": "資料庫系統開發實務",
+      "nameEn": "Database Modeling and Application",
       "teacher": "余顯強",
       "day": 4,
       "periods": [
@@ -380,11 +714,19 @@
       "year": "3",
       "classType": "a",
       "required": true,
-      "className": "資傳三甲"
+      "className": "資傳三甲",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07031 資傳三甲",
+      "courseKey": "192872",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192872"
     },
     {
       "code": "INFO-107-01-A1",
       "name": "網頁設計",
+      "nameEn": "Web-page Design",
       "teacher": "連英佑",
       "day": 4,
       "periods": [
@@ -396,11 +738,19 @@
       "year": "1",
       "classType": "b",
       "required": true,
-      "className": "資傳一乙"
+      "className": "資傳一乙",
+      "credits": 3,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07012 資傳一乙",
+      "courseKey": "192851",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192851"
     },
     {
       "code": "INFO-238-02-A1",
-      "name": "資訊傳播專題(一)",
+      "name": "資訊傳播專題（一）",
+      "nameEn": "Practicum on Information & Communications I",
       "teacher": "阮明淑",
       "day": 4,
       "periods": [
@@ -411,11 +761,19 @@
       "year": "2",
       "classType": "b",
       "required": true,
-      "className": "資傳二乙"
+      "className": "資傳二乙",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07022 資傳二乙",
+      "courseKey": "192866",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192866"
     },
     {
       "code": "INFO-434-01-A1",
       "name": "數位內容與創新加值管理",
+      "nameEn": "Digital Content and Innovative Value-Added Management",
       "teacher": "吳林展",
       "day": 4,
       "periods": [
@@ -425,13 +783,21 @@
       ],
       "room": "C101",
       "year": "4",
-      "classType": "common",
+      "classType": "a",
       "required": false,
-      "className": "資傳四甲"
+      "className": "資傳四甲",
+      "credits": 3,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07041 資傳四甲",
+      "courseKey": "192879",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192879"
     },
     {
       "code": "INFO-212-01-A1",
       "name": "資訊心理學",
+      "nameEn": "Information Psychology",
       "teacher": "陳貞妃",
       "day": 4,
       "periods": [
@@ -442,11 +808,43 @@
       "year": "2",
       "classType": "common",
       "required": false,
-      "className": "資傳二年級"
+      "className": "資傳二年級",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07020 資傳系二年級",
+      "courseKey": "192859",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192859"
+    },
+    {
+      "code": "LANG-109-50-A1",
+      "name": "大一外文英文（二）",
+      "nameEn": "Practical English II",
+      "teacher": "杜魯曼",
+      "day": 4,
+      "periods": [
+        "8",
+        "9"
+      ],
+      "room": "S203",
+      "year": "1",
+      "classType": "common",
+      "required": true,
+      "className": "外語中心",
+      "credits": 2,
+      "lang": "英語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A96000 外語中心",
+      "courseKey": "195761",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=195761",
+      "note": "資傳一甲"
     },
     {
       "code": "INFO-439-01-A1",
       "name": "資傳人才新創育成",
+      "nameEn": "Talent Development and Startup Ecosystems in Information and Communications",
       "teacher": "楊志宏 / 吳林展",
       "day": 4,
       "periods": [
@@ -455,13 +853,22 @@
       ],
       "room": "C101",
       "year": "4",
-      "classType": "common",
+      "classType": "a",
       "required": false,
-      "className": "資傳四甲"
+      "className": "資傳四甲",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07041 資傳四甲",
+      "note": "合開課",
+      "courseKey": "192882",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192882"
     },
     {
       "code": "INFO-335-01-A1",
       "name": "數位產品技術加值",
+      "nameEn": "Value-Adding Technology of Digitalized Products",
       "teacher": "楊志宏",
       "day": 4,
       "periods": [
@@ -473,11 +880,19 @@
       "year": "3",
       "classType": "common",
       "required": false,
-      "className": "資傳三年級"
+      "className": "資傳三年級",
+      "credits": 3,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07030 資傳系三年級",
+      "courseKey": "192870",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192870"
     },
     {
       "code": "INFO-368-01-A1",
       "name": "生成式AI與商模創新",
+      "nameEn": "Generative AI and Business Model Innovation",
       "teacher": "江信昱",
       "day": 5,
       "periods": [
@@ -489,11 +904,19 @@
       "year": "3",
       "classType": "common",
       "required": false,
-      "className": "資傳三年級"
+      "className": "資傳三年級",
+      "credits": 3,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07030 資傳系三年級",
+      "courseKey": "192878",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192878"
     },
     {
       "code": "INFO-205-01-A1",
-      "name": "互動程式設計(尾數1-3)",
+      "name": "互動程式設計",
+      "nameEn": "Designing of Interactive Procedure",
       "teacher": "余顯強",
       "day": 5,
       "periods": [
@@ -504,11 +927,20 @@
       "year": "2",
       "classType": "common",
       "required": true,
-      "className": "資傳二年級"
+      "className": "資傳二年級",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07020 資傳系二年級",
+      "courseKey": "192856",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192856",
+      "note": "二年級分班（學號尾數1、2、3修本班）;重補修同學請於2/23(一)前填學生事務單送系辦辦理(依送件優先順序加課，選課人數超過恕不受理)"
     },
     {
       "code": "INFO-205-02-A1",
-      "name": "互動程式設計(尾數4-6)",
+      "name": "互動程式設計",
+      "nameEn": "Designing of Interactive Procedure",
       "teacher": "劉立民",
       "day": 5,
       "periods": [
@@ -519,11 +951,20 @@
       "year": "2",
       "classType": "common",
       "required": true,
-      "className": "資傳二年級"
+      "className": "資傳二年級",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07020 資傳系二年級",
+      "courseKey": "192857",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192857",
+      "note": "二年級分班（學號尾數4、5、6修本班）;重補修同學請於2/23(一)前填學生事務單送系辦辦理(依送件優先順序加課，選課人數超過恕不受理)"
     },
     {
       "code": "INFO-438-01-A1",
       "name": "資訊傳播英文實務",
+      "nameEn": "Information and Communication Practice in English",
       "teacher": "江思嫺",
       "day": 5,
       "periods": [
@@ -532,13 +973,22 @@
       ],
       "room": "G302",
       "year": "4",
-      "classType": "common",
+      "classType": "a",
       "required": false,
-      "className": "資傳四甲"
+      "className": "資傳四甲",
+      "credits": 2,
+      "lang": "英語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07041 資傳四甲",
+      "courseKey": "192880",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192880",
+      "note": "全英文授課"
     },
     {
       "code": "INFO-243-01-A1",
       "name": "雲端平台與應用服務",
+      "nameEn": "Cloud Platforms and Application Services",
       "teacher": "劉立民",
       "day": 5,
       "periods": [
@@ -549,11 +999,19 @@
       "year": "2",
       "classType": "common",
       "required": false,
-      "className": "資傳二年級"
+      "className": "資傳二年級",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07020 資傳系二年級",
+      "courseKey": "192869",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192869"
     },
     {
       "code": "INFO-205-03-A1",
-      "name": "互動程式設計(尾數7-0)",
+      "name": "互動程式設計",
+      "nameEn": "Designing of Interactive Procedure",
       "teacher": "陳俊廷",
       "day": 5,
       "periods": [
@@ -564,7 +1022,15 @@
       "year": "2",
       "classType": "common",
       "required": true,
-      "className": "資傳二年級"
+      "className": "資傳二年級",
+      "credits": 2,
+      "lang": "本國語",
+      "yearType": "半",
+      "weekFlag": "每週",
+      "classCodeRaw": "A07020 資傳系二年級",
+      "courseKey": "192858",
+      "courseUrl": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192858",
+      "note": "二年級分班（學號尾數7、8、9、0修本班）;重補修同學請於2/23(一)前填學生事務單送系辦辦理(依送件優先順序加課，選課人數超過恕不受理)"
     }
   ]
 }
