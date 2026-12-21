@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ics-course-table-v9';
+const CACHE_NAME = 'ics-course-table-v10';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',

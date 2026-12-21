@@ -1099,6 +1099,149 @@
 
         .tl-req-text { color: var(--ics-orange-dark); font-weight: 600; }
 
+        /* =========================================================
+           VIEW 4: Grade Overview Table (1-Week Mon-Fri Directory + MD Download)
+           ========================================================= */
+        .overview-view { display: none; }
+        .overview-view.active { display: block; animation: viewFadeIn 0.2s ease-out; }
+
+        .overview-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            padding: 10px 16px;
+            border-bottom: 1px solid var(--hairline);
+            background: var(--surface);
+            font-size: 12.5px;
+            color: var(--ink-muted);
+        }
+
+        .overview-export-btn {
+            appearance: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: var(--canvas);
+            border: 1px solid var(--hairline-strong);
+            border-radius: 5px;
+            padding: 4px 10px;
+            font-family: var(--font-sans);
+            font-size: 12px;
+            font-weight: 500;
+            color: var(--ics-blue);
+            cursor: pointer;
+            transition: background-color 0.14s ease, border-color 0.14s ease;
+        }
+
+        .overview-export-btn:hover {
+            background: var(--ics-blue-soft);
+            border-color: var(--ics-blue);
+        }
+
+        .overview-grade-section {
+            border-bottom: 1px solid var(--hairline);
+        }
+
+        .overview-grade-section:last-child { border-bottom: none; }
+
+        .overview-grade-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 16px 8px;
+            background: var(--canvas);
+            border-bottom: 1px solid var(--hairline-soft);
+        }
+
+        .overview-grade-title {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--ink);
+        }
+
+        .overview-grade-count {
+            font-family: var(--font-mono);
+            font-size: 11.5px;
+            color: var(--ink-subtle);
+        }
+
+        .overview-table-wrap {
+            overflow-x: auto;
+        }
+
+        .overview-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+        }
+
+        .overview-table th {
+            text-align: left;
+            font-size: 11.5px;
+            font-weight: 600;
+            color: var(--ink-subtle);
+            padding: 7px 12px;
+            border-bottom: 1px solid var(--hairline);
+            white-space: nowrap;
+            background: #fcfcfb;
+        }
+
+        .overview-table td {
+            padding: 9px 12px;
+            border-bottom: 1px solid var(--hairline-soft);
+            vertical-align: top;
+            color: var(--ink);
+        }
+
+        .overview-table tr:last-child td { border-bottom: none; }
+        .overview-table tbody tr:hover td { background: var(--surface); }
+
+        .ov-time {
+            font-family: var(--font-mono);
+            font-size: 12px;
+            color: var(--ink-muted);
+            white-space: nowrap;
+        }
+
+        .ov-course-name {
+            font-weight: 600;
+            color: var(--ink);
+        }
+
+        .ov-course-name a { color: inherit; text-decoration: none; }
+        .ov-course-name a:hover { color: var(--ics-blue); text-decoration: underline; }
+
+        .ov-course-code {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--ink-subtle);
+            margin-left: 6px;
+            font-weight: 400;
+        }
+
+        .ov-note {
+            margin-top: 3px;
+            font-size: 11.5px;
+            color: var(--ink-muted);
+            line-height: 1.45;
+        }
+
+        .ov-room {
+            font-family: var(--font-mono);
+            font-size: 12px;
+            white-space: nowrap;
+        }
+
+        .ov-actions {
+            white-space: nowrap;
+            text-align: right;
+        }
+
         .empty-state,
         #loading-msg {
             text-align: center;
@@ -1254,16 +1397,17 @@
         <section class="calendar-frame">
             <div class="cal-toolbar">
                 <div class="cal-nav-left">
-                    <button class="nav-icon-btn" type="button" onclick="shiftDate(-1)" aria-label="上一區間">&lt;</button>
+                    <button class="nav-icon-btn" id="calNavPrev" type="button" onclick="shiftDate(-1)" aria-label="上一區間">&lt;</button>
                     <span class="cal-range-title" id="calRangeTitle">—</span>
-                    <button class="nav-icon-btn" type="button" onclick="shiftDate(1)" aria-label="下一區間">&gt;</button>
-                    <button class="nav-today-btn" type="button" onclick="jumpToToday()">今天</button>
+                    <button class="nav-icon-btn" id="calNavNext" type="button" onclick="shiftDate(1)" aria-label="下一區間">&gt;</button>
+                    <button class="nav-today-btn" id="calNavToday" type="button" onclick="jumpToToday()">今天</button>
                     <span class="cal-range-sub" id="courseCounter"></span>
                 </div>
                 <div class="view-switcher" role="tablist">
                     <button class="view-btn active" id="viewBtnTrack" onclick="switchViewMode('track')" role="tab">單日時間軸</button>
                     <button class="view-btn" id="viewBtnSchedule" onclick="switchViewMode('schedule')" role="tab">時間表</button>
                     <button class="view-btn" id="viewBtnWeek" onclick="switchViewMode('week')" role="tab">一週 (一–五)</button>
+                    <button class="view-btn" id="viewBtnOverview" onclick="switchViewMode('overview')" role="tab">開課一覽</button>
                 </div>
             </div>
 
@@ -1306,6 +1450,9 @@
                     <div class="week-grid-wrap" id="weekGridWrap"></div>
                 </div>
             </div>
+
+            <!-- VIEW 4: Grade Overview Table (1-Week Mon-Fri Directory + MD Download) -->
+            <div id="overviewView" class="overview-view"></div>
         </section>
     </main>
 
@@ -1785,13 +1932,21 @@
         }
 
         function applyViewModeUI() {
+            const isOverview = currentViewMode === 'overview';
             document.getElementById('viewBtnTrack').classList.toggle('active', currentViewMode === 'track');
             document.getElementById('viewBtnSchedule').classList.toggle('active', currentViewMode === 'schedule');
             document.getElementById('viewBtnWeek').classList.toggle('active', currentViewMode === 'week');
+            document.getElementById('viewBtnOverview').classList.toggle('active', isOverview);
 
             document.getElementById('trackView').classList.toggle('active', currentViewMode === 'track');
             document.getElementById('scheduleListView').classList.toggle('active', currentViewMode === 'schedule');
             document.getElementById('weekTimelineView').classList.toggle('active', currentViewMode === 'week');
+            document.getElementById('overviewView').classList.toggle('active', isOverview);
+
+            const navDisplay = isOverview ? 'none' : '';
+            document.getElementById('calNavPrev').style.display = navDisplay;
+            document.getElementById('calNavNext').style.display = navDisplay;
+            document.getElementById('calNavToday').style.display = navDisplay;
         }
 
         function shiftDate(dir) {
@@ -1912,6 +2067,11 @@
                 titleEl.textContent = `${start.getFullYear()}年${start.getMonth() + 1}月${start.getDate()}日 – ${end.getMonth() + 1}月${end.getDate()}日`;
                 counterEl.textContent = `篩選 ${filtered.length} / ${globalCourses.length} 門課`;
                 renderScheduleList(start, 14, filtered);
+            } else if (currentViewMode === 'overview') {
+                const semLabel = document.getElementById('headerMeta').textContent || currentSemesterId;
+                titleEl.textContent = `${semLabel} · 各年級開課一覽`;
+                counterEl.textContent = `共 ${filtered.length} / ${globalCourses.length} 門課`;
+                renderOverviewTable(filtered);
             } else {
                 const mon = getMondayOfWeek(anchorDate);
                 const fri = addDays(mon, 4);
@@ -2038,7 +2198,6 @@
                         <span class="tl-label-room">${escapeHtml(c.room)}</span>
                         <span class="tl-label-meta">${escapeHtml(c.className)} · ${reqText} · ${escapeHtml(c.teacher)}</span>
                         <span class="tl-label-time">${escapeHtml(it.range.rangeLabel)}</span>
-                        ${renderMdDownloadBtn(c)}
                     `;
 
                     labelRow.addEventListener('mouseenter', () => highlightTrackRibbon(itemId, true));
@@ -2239,7 +2398,6 @@
                             <span class="sched-title">${titleHtml} <span class="sched-room" style="margin-left:6px;">${escapeHtml(c.room)}</span>${holidaySuffix}</span>
                             <span class="sched-meta-right">
                                 <span>${escapeHtml(c.className)} · ${escapeHtml(c.teacher)}</span>
-                                ${renderMdDownloadBtn(c)}
                             </span>
                         </div>
                     `;
@@ -2356,10 +2514,7 @@
                             <span class="tl-title">${titleHtml} <span style="font-family:var(--font-mono);font-size:11px;font-weight:500;color:var(--ink-muted);margin-left:4px;">${escapeHtml(c.room)}</span></span>
                             <span class="tl-time">${item.range.rangeLabel}</span>
                         </div>
-                        <div class="tl-row2" style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
-                            <span style="overflow:hidden;text-overflow:ellipsis;">${reqMark}${escapeHtml(c.className)} · ${escapeHtml(c.teacher)}</span>
-                            ${renderMdDownloadBtn(c)}
-                        </div>
+                        <div class="tl-row2">${reqMark}${escapeHtml(c.className)} · ${escapeHtml(c.teacher)}</div>
                     `;
                     canvas.appendChild(block);
                 });
@@ -2369,6 +2524,161 @@
             }
 
             wrap.appendChild(track);
+        }
+
+        /* =========================================================
+           VIEW 4: Grade Overview Table (1-Week Mon-Fri Directory + MD Download)
+           ========================================================= */
+        let lastOverviewCourses = [];
+
+        function renderOverviewTable(filteredCourses) {
+            const container = document.getElementById('overviewView');
+            lastOverviewCourses = filteredCourses;
+            container.innerHTML = '';
+
+            const bar = document.createElement('div');
+            bar.className = 'overview-bar';
+            bar.innerHTML = `
+                <span>依年級與一週（週一～五）節次排列 · 點擊課名開啟校方大綱，點擊 <code>↓ .md</code> 下載結構化課綱</span>
+                <button type="button" class="overview-export-btn" onclick="downloadOverviewTableMd()">↓ 下載總表 .md</button>
+            `;
+            container.appendChild(bar);
+
+            if (filteredCourses.length === 0) {
+                const empty = document.createElement('div');
+                empty.className = 'empty-state';
+                empty.textContent = '目前篩選條件下無課程（可調整上方教師、班級或類別篩選）';
+                container.appendChild(empty);
+                return;
+            }
+
+            GRADE_TRACKS.forEach(gt => {
+                const gradeCourses = filteredCourses
+                    .filter(c => String(c.year || '1') === gt.year)
+                    .sort((a, b) => {
+                        const dayA = a.day || 9, dayB = b.day || 9;
+                        if (dayA !== dayB) return dayA - dayB;
+                        const pA = a.periods && a.periods[0] ? parseInt(a.periods[0], 10) : 99;
+                        const pB = b.periods && b.periods[0] ? parseInt(b.periods[0], 10) : 99;
+                        if (pA !== pB) return pA - pB;
+                        return String(a.code || '').localeCompare(String(b.code || ''));
+                    });
+
+                if (gradeCourses.length === 0) return;
+
+                const sec = document.createElement('section');
+                sec.className = 'overview-grade-section';
+
+                const rowsHtml = gradeCourses.map(c => {
+                    const dayStr = c.day >= 1 && c.day <= 6 ? `週${WEEKDAY_ZH[c.day]}` : '待定';
+                    const ps = (c.periods || []).map(String);
+                    const pStr = ps.length > 1 ? `第${ps[0]}~${ps[ps.length - 1]}節` : (ps.length === 1 ? `第${ps[0]}節` : '');
+                    const range = getCourseSlotRange(c);
+                    const timeSub = range && range.rangeLabel ? `<div style="font-size:11px;color:var(--ink-subtle);">${range.rangeLabel}</div>` : '';
+                    const titleHtml = c.courseUrl
+                        ? `<a href="${escapeHtml(c.courseUrl)}" target="_blank" rel="noopener" title="開啟校方課程大綱">${escapeHtml(c.name)}</a>`
+                        : escapeHtml(c.name);
+                    const codeTag = c.code ? `<span class="ov-course-code">${escapeHtml(c.code)}</span>` : '';
+                    const noteHtml = c.note ? `<div class="ov-note">${escapeHtml(c.note)}</div>` : '';
+                    const reqBadge = c.required
+                        ? `<span style="color:var(--ics-orange-dark);font-weight:600;">必修</span>`
+                        : `<span style="color:var(--ink-muted);">選修</span>`;
+                    const dotStyle = c.required
+                        ? `background:${gt.color};`
+                        : `background:#fff;border:2px solid ${gt.color};`;
+
+                    return `
+                        <tr>
+                            <td class="ov-time">${dayStr} ${pStr}${timeSub}</td>
+                            <td>
+                                <div class="ov-course-name"><span class="dot" style="${dotStyle}margin-right:6px;vertical-align:middle;"></span>${titleHtml}${codeTag}</div>
+                                ${noteHtml}
+                            </td>
+                            <td style="white-space:nowrap;">${escapeHtml(c.className)} · ${reqBadge}</td>
+                            <td>${escapeHtml(c.teacher)}</td>
+                            <td class="ov-room">${escapeHtml(c.room)}</td>
+                            <td class="ov-actions">${renderMdDownloadBtn(c)}</td>
+                        </tr>
+                    `;
+                }).join('');
+
+                sec.innerHTML = `
+                    <div class="overview-grade-head">
+                        <span class="overview-grade-title">
+                            <span class="dot" style="background:${gt.color};"></span>
+                            <span>${gt.label}</span>
+                        </span>
+                        <span class="overview-grade-count">${gradeCourses.length} 門課</span>
+                    </div>
+                    <div class="overview-table-wrap">
+                        <table class="overview-table">
+                            <thead>
+                                <tr>
+                                    <th>星期／節次</th>
+                                    <th>課程名稱與備註</th>
+                                    <th>班級／必選</th>
+                                    <th>授課教師</th>
+                                    <th>教室</th>
+                                    <th style="text-align:right;">課綱</th>
+                                </tr>
+                            </thead>
+                            <tbody>${rowsHtml}</tbody>
+                        </table>
+                    </div>
+                `;
+                container.appendChild(sec);
+            });
+        }
+
+        function downloadOverviewTableMd() {
+            const sem = currentSemesterId || 'ICS';
+            const today = fmtDateISO(new Date());
+            const filename = `${sem}-ICS.md`;
+            const escCell = s => String(s || '').replace(/\|/g, '\\|').replace(/\r?\n/g, '<br>').trim();
+
+            const lines = [
+                '---',
+                `filename: ${filename}`,
+                `title: ${sem} 資傳系開課總表`,
+                `date: ${today}`,
+                'type: resource',
+                'status: active',
+                `semester: "${sem}"`,
+                'area: SHU',
+                'tags:',
+                '  - SHU',
+                '  - course-table',
+                '---',
+                '',
+                `# ${sem} 資傳系開課總表`,
+                '',
+                '| 開課系級 | 課程簡碼 | 授課語言 | 學科名稱 | 年別 | 學分 | 選別 | 授課老師 | 星期 | 節次 | 教室 | 週別 | 備註 |',
+                '| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |'
+            ];
+
+            lastOverviewCourses.forEach(c => {
+                const nameZh = escCell(c.name);
+                const nameEn = escCell(c.nameEn);
+                const titleZh = c.courseUrl ? `[${nameZh}](${c.courseUrl})` : nameZh;
+                const titleCol = nameEn ? `${titleZh}<br>${nameEn}` : titleZh;
+                const ps = (c.periods || []).map(String);
+                const pStr = ps.length > 1 ? `${ps[0]}~${ps[ps.length - 1]}` : (ps[0] || '');
+                const dayZh = c.day >= 1 && c.day <= 6 ? WEEKDAY_ZH[c.day] : '';
+                const req = c.required ? '必' : '選';
+
+                lines.push(`| ${escCell(c.classCodeRaw || c.className)} | ${escCell(c.code)} | ${escCell(c.lang)} | ${titleCol} | ${escCell(c.yearType)} | ${escCell(c.credits)} | ${req} | ${escCell(c.teacher)} | ${dayZh} | ${pStr} | ${escCell(c.room)} | ${escCell(c.weekFlag)} | ${escCell(c.note)} |`);
+            });
+            lines.push('');
+
+            const blob = new Blob([lines.join('\n')], { type: 'text/markdown;charset=utf-8' });
+            const objUrl = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = objUrl;
+            a.download = filename;
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            setTimeout(() => URL.revokeObjectURL(objUrl), 1000);
         }
 
         if ('serviceWorker' in navigator) {
