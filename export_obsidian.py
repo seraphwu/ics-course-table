@@ -361,11 +361,26 @@ def render_auto_syllabus_block(syllabus: Optional[Dict]) -> str:
             lines.append(f"| {escape_md_table(wk_label)} | {content} |")
         lines.append("")
 
+    if syllabus.get("core_competencies"):
+        lines.append("### 基本核心能力／系核心能力")
+        lines.append("| 對應 | 核心能力 | 核心能力說明 |")
+        lines.append("| :---: | --- | --- |")
+        for cc in syllabus["core_competencies"]:
+            mark = "✅" if cc.get("selected") else ""
+            cname = f"**{escape_md_table(cc.get('name', ''))}**" if cc.get("selected") else escape_md_table(cc.get("name", ""))
+            lines.append(f"| {mark} | {cname} | {escape_md_table(cc.get('description', ''))} |")
+        lines.append("")
+
     if syllabus.get("references"):
         lines.append("### 參考書目")
         lines.append("> [!apa] 參考書目（原文保留）")
         for ref_line in syllabus["references"].split("\n"):
             lines.append(f"> {ref_line}" if ref_line.strip() else ">")
+        lines.append("")
+
+    if syllabus.get("sdgs"):
+        lines.append("### 聯合國永續發展目標 (SDGs)")
+        lines.append(", ".join(f"SDG {n}" for n in syllabus["sdgs"]))
         lines.append("")
 
     lines.append(AUTO_END)

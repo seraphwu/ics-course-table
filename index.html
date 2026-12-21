@@ -1732,14 +1732,31 @@
             17: '多元夥伴關係（Partnerships for the Goals）'
         };
 
+        function fmtDateTimeLocal(d) {
+            const pad = n => String(n).padStart(2, '0');
+            return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`;
+        }
+
+        function getSemesterVaultStatus() {
+            const b = getSemesterBounds();
+            if (!b) return 'active';
+            const now = new Date();
+            const todayMid = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+            return todayMid > b.end ? 'archive' : 'active';
+        }
+
         function buildCourseSyllabusMarkdown(c, syl) {
-            const today = fmtDateISO(new Date());
+            const now = new Date();
+            const today = fmtDateISO(now);
+            const ts = fmtDateTimeLocal(now);
             const sem = currentSemesterId || '';
             const code = c.code || (syl && syl.code) || '';
             const nameZh = c.name || '';
             const nameEn = c.nameEn || '';
-            const safeBase = `${sem}-${code || 'COURSE'}-${nameZh}`.replace(/[\\/:*?"<>|]+/g, '_').replace(/\s+/g, '');
-            const filename = `${safeBase}.md`;
+            const slugCode = (code || c.courseKey || 'course').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+            const semKebab = sem.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+            const filename = `000-syllabus-${semKebab}-${slugCode}.md`;
+            const status = getSemesterVaultStatus();
             const credits = (syl && syl.credits) || (c.credits !== undefined && c.credits !== '' ? c.credits : '');
             const hours = (syl && syl.hours) || '';
             const reqRaw = (syl && syl.yepg_sel) || ((c.required ? '必修' : '選修') + (c.yearType === '全' ? '（全學年）' : c.yearType === '半' ? '（半學年）' : ''));
@@ -1754,13 +1771,23 @@
                 ? syl.core_competencies.filter(x => x.selected).map(x => x.name)
                 : [];
             const sdgNums = (syl && Array.isArray(syl.sdgs)) ? syl.sdgs : [];
+            const aliases = [
+                `${sem} ${nameZh}`,
+                nameEn,
+                code
+            ].filter(Boolean);
 
             const lines = [
                 '---',
-                `filename: ${yamlQuote(filename)}`,
-                `title: ${yamlQuote(`${sem} ${nameZh}`)}`,
+                `filename: ${filename}`,
+                `title: ${yamlQuote(`${sem} ${nameZh} 課程大綱`)}`,
+                'aliases:',
+                ...aliases.map(a => `  - ${yamlQuote(a)}`),
                 `date: ${today}`,
+                `created: ${ts}`,
+                `updated: ${ts}`,
                 'type: syllabus',
+                `status: ${status}`,
                 `semester: ${yamlQuote(sem)}`,
                 `course_code: ${yamlQuote(code)}`,
                 `course_name: ${yamlQuote(nameZh)}`,
@@ -1777,6 +1804,7 @@
                 selectedCores.length ? 'core_competencies:\n' + selectedCores.map(x => `  - ${yamlQuote(x)}`).join('\n') : 'core_competencies: []',
                 sdgNums.length ? 'sdgs:\n' + sdgNums.map(n => `  - ${yamlQuote(`SDG ${n}`)}`).join('\n') : 'sdgs: []',
                 'area: SHU',
+                'based_on_spec: v3.8.1',
                 'tags:',
                 '  - SHU',
                 '  - syllabus',
@@ -2704,7 +2732,10 @@
 
         function downloadOverviewTableMd() {
             const sem = currentSemesterId || 'ICS';
-            const today = fmtDateISO(new Date());
+            const now = new Date();
+            const today = fmtDateISO(now);
+            const ts = fmtDateTimeLocal(now);
+            const status = getSemesterVaultStatus();
             const filename = `${sem}-ICS.md`;
             const escCell = s => String(s || '').replace(/\|/g, '\\|').replace(/\r?\n/g, '<br>').trim();
 
@@ -2713,10 +2744,13 @@
                 `filename: ${filename}`,
                 `title: ${sem} 資傳系開課總表`,
                 `date: ${today}`,
+                `created: ${ts}`,
+                `updated: ${ts}`,
                 'type: resource',
-                'status: active',
+                `status: ${status}`,
                 `semester: "${sem}"`,
                 'area: SHU',
+                'based_on_spec: v3.8.1',
                 'tags:',
                 '  - SHU',
                 '  - course-table',
