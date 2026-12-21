@@ -1,8 +1,9 @@
-const CACHE_NAME = 'ics-course-table-v6';
+const CACHE_NAME = 'ics-course-table-v7';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
   './config.json',
+  './calendar_events.json',
   './course_115-1.json',
   './course_114-1.json',
   './course_114-2.json',

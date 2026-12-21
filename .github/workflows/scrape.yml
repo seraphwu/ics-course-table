@@ -39,9 +39,9 @@ jobs:
         id: cal
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            python calendar_check.py --force
+            python calendar_check.py --force --export-json calendar_events.json
           else
-            python calendar_check.py
+            python calendar_check.py --export-json calendar_events.json
           fi
         env:
           PYTHONUNBUFFERED: 1
@@ -68,4 +68,4 @@ jobs:
           commit_message: 'chore: update course data [automated]'
           commit_user_name: 'github-actions[bot]'
           commit_user_email: 'github-actions[bot]@users.noreply.github.com'
-          file_pattern: 'course_*.json config.json'
+          file_pattern: 'course_*.json config.json calendar_events.json'

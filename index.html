@@ -5,89 +5,58 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>資傳系課程時間表 — 世新大學資訊傳播學系</title>
-    <meta name="description" content="世新大學資訊傳播學系（SHU ICS）各學期開課時間表，支援週曆連續塊狀與縱向行事曆雙視圖、班級與授課教師即時篩選。">
+    <meta name="description" content="世新大學資訊傳播學系（SHU ICS）開課時間表，整合世新大學行事曆，提供單日時間軸、時間表清單與一週時間軸三種視圖。">
     <!-- PWA Settings -->
     <link rel="manifest" href="manifest.json">
-    <meta name="theme-color" content="#fafaf9">
+    <meta name="theme-color" content="#ffffff">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <meta name="apple-mobile-web-app-title" content="ICS 課表">
     <link rel="icon" href="ico.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="icon-192.png">
 
-    <!-- Notion-inspired Typography: Inter + Noto Sans TC + IBM Plex Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <style>
         /* =========================================================
-           Notion Workspace + SHU ICS Brand Palette
-           ICS Blue (#155197) & ICS Orange (#f08a1a) on warm paper
+           SHU ICS Timetable — Track Timeline + Schedule + Week
+           Palette derived from ICS Blue (#155197) & ICS Orange (#f08a1a)
            ========================================================= */
         :root {
             --ics-blue: #155197;
             --ics-blue-dark: #0e3b70;
-            --ics-blue-soft: #e6eff9;
-            --ics-blue-border: #b8d0ec;
+            --ics-blue-soft: #eef4fb;
 
             --ics-orange: #f08a1a;
             --ics-orange-dark: #a65700;
-            --ics-orange-soft: #fff4e6;
-            --ics-orange-pill: #fde4c6;
-            --ics-orange-border: #f3c48e;
+            --ics-orange-soft: #fff5ea;
+
+            /* 4 Grade Tracks + SHU Calendar */
+            --track-y1: #f08a1a;
+            --track-y2: #155197;
+            --track-y3: #238574;
+            --track-y4: #8b4566;
+            --track-cal: #c84b31;
 
             --canvas: #ffffff;
-            --surface: #f6f5f4;
-            --surface-soft: #fafaf9;
-            --hairline: #e5e3df;
-            --hairline-soft: #ede9e4;
-            --hairline-strong: #c8c4be;
+            --surface: #f7f6f4;
+            --hairline: #e6e4e0;
+            --hairline-soft: #f1efeb;
+            --hairline-strong: #d0cdc7;
 
-            --ink: #1a1a1a;
-            --charcoal: #37352f;
-            --slate: #5d5b54;
-            --steel: #787671;
-            --stone: #a4a097;
-
-            --link-blue: var(--ics-blue);
-            --link-blue-pressed: var(--ics-blue-dark);
-
-            /* Year badge tones derived from ICS Blue / Orange / Neutral */
-            --tint-y1-bg: #fdebd6;
-            --tint-y1-ink: #9a4c00;
-
-            --tint-y2-bg: #e3eef9;
-            --tint-y2-ink: #155197;
-
-            --tint-y3-bg: #d4e3f5;
-            --tint-y3-ink: #0e3b70;
-
-            --tint-y4-bg: #eae8e3;
-            --tint-y4-ink: #37352f;
-
-            --tint-common-bg: #f5efe6;
-            --tint-common-ink: #6b4c1e;
-
-            --tint-req-bg: var(--ics-orange);
-            --tint-req-ink: #ffffff;
-
-            --tint-now-bg: #fff3e2;
-            --tint-now-accent: var(--ics-orange);
+            --ink: #22211e;
+            --ink-muted: #65635d;
+            --ink-subtle: #94918a;
 
             --font-sans: "Inter", "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
             --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-            --radius-xs: 4px;
-            --radius-sm: 6px;
-            --radius-md: 8px;
-            --radius-lg: 12px;
-            --max-width: 1480px;
-
-            /* Calendar Block Dimensions */
-            --slot-height: 68px;
-            --time-axis-width: 112px;
-            --lane-width: 192px;
+            --max-width: 1360px;
+            --hour-height: 58px;
+            --track-col-width: 124px;
+            --time-col-width: 64px;
         }
 
         *,
@@ -100,201 +69,145 @@
         body {
             margin: 0;
             padding: 0;
-            background-color: var(--surface-soft);
-            color: var(--charcoal);
+            background: var(--canvas);
+            color: var(--ink);
             font-family: var(--font-sans);
             font-size: 14px;
-            line-height: 1.5;
+            line-height: 1.45;
             -webkit-font-smoothing: antialiased;
         }
 
-        /* --- Top ICS Two-Tone Brand Bar --- */
         .brand-bar {
-            height: 4px;
+            height: 3px;
             width: 100%;
-            background: linear-gradient(90deg, var(--ics-blue) 0%, var(--ics-blue) 68%, var(--ics-orange) 68%, var(--ics-orange) 100%);
+            background: linear-gradient(90deg, var(--ics-blue) 0%, var(--ics-blue) 70%, var(--ics-orange) 70%, var(--ics-orange) 100%);
         }
 
-        /* --- Notion Workspace Header --- */
-        .masthead {
+        /* --- Header --- */
+        .page-header {
             max-width: var(--max-width);
             margin: 0 auto;
-            padding: 18px 24px 0;
-        }
-
-        .masthead-meta {
+            padding: 16px 24px 10px;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding-bottom: 8px;
-            font-family: var(--font-mono);
-            font-size: 11px;
-            font-weight: 500;
-            letter-spacing: 0.06em;
-            text-transform: uppercase;
-            color: var(--ics-blue);
             gap: 12px;
+            flex-wrap: wrap;
         }
 
-        .masthead-title-band {
-            padding: 6px 0 16px;
-            border-bottom: 1px solid var(--hairline);
+        .header-left {
             display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 16px;
+            align-items: baseline;
+            gap: 12px;
             flex-wrap: wrap;
         }
 
         h1#pageTitle {
             margin: 0;
-            font-family: var(--font-sans);
-            font-size: clamp(24px, 2.8vw, 34px);
+            font-size: 19px;
             font-weight: 700;
-            line-height: 1.2;
-            letter-spacing: -0.025em;
-            color: var(--charcoal);
+            letter-spacing: -0.02em;
+            color: var(--ink);
         }
 
-        .masthead-right {
+        .header-meta {
+            font-family: var(--font-mono);
+            font-size: 12px;
+            color: var(--ink-muted);
+        }
+
+        .header-legend {
             display: flex;
             align-items: center;
-            gap: 12px;
+            gap: 14px;
+            font-size: 12px;
+            color: var(--ink-muted);
             flex-wrap: wrap;
         }
 
-        .course-counter {
-            font-family: var(--font-mono);
-            font-size: 12px;
-            color: var(--ics-blue);
-            background: var(--ics-blue-soft);
-            border: 1px solid var(--ics-blue-border);
-            border-radius: var(--radius-sm);
-            padding: 4px 10px;
-            font-weight: 600;
-        }
-
-        /* --- View Switcher (Notion Segmented Control) --- */
-        .view-switcher {
+        .dot-legend {
             display: inline-flex;
-            background: var(--surface);
-            border: 1px solid var(--hairline);
-            border-radius: var(--radius-md);
-            padding: 3px;
-            gap: 2px;
+            align-items: center;
+            gap: 6px;
         }
 
-        .view-btn {
-            appearance: none;
-            background: transparent;
-            color: var(--slate);
-            border: none;
-            border-radius: var(--radius-sm);
-            padding: 5px 12px;
-            font-family: var(--font-sans);
-            font-size: 13px;
-            font-weight: 500;
-            cursor: pointer;
-            transition: background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
-            white-space: nowrap;
+        .dot {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            flex-shrink: 0;
         }
 
-        .view-btn:hover:not(.active) {
-            color: var(--ics-blue);
-            background: rgba(21, 81, 151, 0.06);
+        .dot.solid { background: var(--ink); }
+        .dot.ring {
+            background: var(--canvas);
+            border: 2px solid var(--ink);
         }
+        .dot.cal { background: var(--track-cal); }
+        .dot.req { background: var(--ics-orange); }
+        .dot.ele { background: var(--ics-blue); }
 
-        .view-btn.active {
-            background: var(--ics-blue);
-            color: #ffffff;
-            font-weight: 600;
-            box-shadow: 0 1px 2px rgba(21, 81, 151, 0.22);
-        }
-
-        /* --- Main Workspace --- */
+        /* --- Main Shell --- */
         .page-shell {
             max-width: var(--max-width);
             margin: 0 auto;
-            padding: 14px 24px 48px;
+            padding: 0 24px 48px;
         }
 
-        /* --- Filter Control Bar (Warm Paper Card) --- */
-        .filter-container {
-            position: sticky;
-            top: 8px;
-            z-index: 100;
-            background: rgba(255, 255, 255, 0.95);
-            backdrop-filter: blur(8px);
-            -webkit-backdrop-filter: blur(8px);
+        /* --- Compact Non-Sticky Filter Bar --- */
+        .filter-bar {
+            background: var(--surface);
             border: 1px solid var(--hairline);
-            border-radius: var(--radius-lg);
-            padding: 12px 16px;
+            border-radius: 8px;
+            padding: 9px 14px;
             margin-bottom: 14px;
-            box-shadow: 0 2px 8px rgba(55, 53, 47, 0.04);
         }
 
-        .filter-top-row {
+        .filter-row {
             display: flex;
             align-items: center;
-            justify-content: space-between;
-            gap: 14px;
             flex-wrap: wrap;
-            padding-bottom: 10px;
-            border-bottom: 1px solid var(--hairline-soft);
+            gap: 12px;
         }
 
         .filter-group {
             display: flex;
             align-items: center;
             flex-wrap: wrap;
-            gap: 6px;
-            margin: 0;
-            padding: 8px 0;
-            border-bottom: 1px solid var(--hairline-soft);
-        }
-
-        .filter-top-row .filter-group {
-            border-bottom: none;
-            padding: 0;
-        }
-
-        .filter-section .filter-group:last-child {
-            border-bottom: none;
-            padding-bottom: 0;
+            gap: 4px;
         }
 
         .filter-label {
             font-size: 12px;
             font-weight: 600;
-            color: var(--steel);
+            color: var(--ink-muted);
             margin-right: 4px;
             white-space: nowrap;
         }
 
-        /* --- Notion Soft Buttons & Selects --- */
         .btn {
             appearance: none;
-            background-color: var(--surface);
+            background: transparent;
             border: 1px solid transparent;
-            border-radius: var(--radius-sm);
-            color: var(--slate);
-            padding: 5px 11px;
+            border-radius: 5px;
+            color: var(--ink-muted);
+            padding: 4px 9px;
             cursor: pointer;
             font-family: var(--font-sans);
-            font-size: 13px;
+            font-size: 12.5px;
             font-weight: 500;
-            line-height: 1.25;
-            transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+            transition: background-color 0.12s ease, color 0.12s ease;
             white-space: nowrap;
         }
 
         .btn:hover {
-            background-color: var(--ics-blue-soft);
+            background: rgba(21, 81, 151, 0.08);
             color: var(--ics-blue);
         }
 
         .btn.active {
-            background-color: var(--ics-blue);
+            background: var(--ics-blue);
             color: #ffffff;
             font-weight: 600;
         }
@@ -303,711 +216,892 @@
             appearance: none;
             -webkit-appearance: none;
             background-color: var(--canvas);
-            background-image: linear-gradient(45deg, transparent 50%, #155197 50%),
-                linear-gradient(135deg, #155197 50%, transparent 50%);
-            background-position: calc(100% - 13px) 50%, calc(100% - 8px) 50%;
-            background-size: 5px 5px, 5px 5px;
+            background-image: linear-gradient(45deg, transparent 50%, #65635d 50%),
+                linear-gradient(135deg, #65635d 50%, transparent 50%);
+            background-position: calc(100% - 11px) 50%, calc(100% - 6.5px) 50%;
+            background-size: 4.5px 4.5px, 4.5px 4.5px;
             background-repeat: no-repeat;
             border: 1px solid var(--hairline-strong);
-            border-radius: var(--radius-sm);
-            color: var(--charcoal);
-            padding: 5px 28px 5px 10px;
+            border-radius: 5px;
+            color: var(--ink);
+            padding: 4px 24px 4px 9px;
             font-family: var(--font-sans);
-            font-size: 13px;
+            font-size: 12.5px;
             font-weight: 500;
             outline: none;
             cursor: pointer;
-            min-height: 32px;
-            transition: border-color 0.14s ease;
+            height: 29px;
         }
 
-        .filter-select:hover,
-        .filter-select:focus {
-            border-color: var(--ics-blue);
-        }
+        .filter-select:focus { border-color: var(--ics-blue); }
 
         #semesterSelect {
             font-weight: 600;
             color: var(--ics-blue-dark);
-            border-color: var(--ics-blue-border);
-            background-color: var(--ics-blue-soft);
         }
 
-        .filter-toggle-btn {
-            display: none;
+        .filter-toggle-btn { display: none; }
+        .filter-section { display: block; }
+
+        /* --- Calendar Container Frame --- */
+        .calendar-frame {
+            border: 1px solid var(--hairline);
+            border-radius: 10px;
+            background: var(--canvas);
+            overflow: hidden;
         }
 
-        .filter-section {
-            display: block;
-        }
-
-        .day-jump-bar {
-            display: none;
-            gap: 5px;
-            padding: 8px 0;
-            border-bottom: 1px solid var(--hairline-soft);
-        }
-
-        .day-jump-bar.visible {
-            display: flex;
-            flex-wrap: wrap;
-        }
-
-        /* --- Legend & Scroll Controls Strip --- */
-        .legend {
+        .cal-toolbar {
             display: flex;
             justify-content: space-between;
             align-items: center;
             flex-wrap: wrap;
             gap: 10px;
-            margin-bottom: 12px;
-            font-size: 12px;
-            color: var(--steel);
+            padding: 11px 16px;
+            border-bottom: 1px solid var(--hairline);
+            background: var(--canvas);
         }
 
-        .legend-items {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            flex-wrap: wrap;
-        }
-
-        .legend-item {
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-            color: var(--slate);
-        }
-
-        .legend-pill {
-            display: inline-block;
-            font-size: 11px;
-            font-weight: 600;
-            padding: 1px 7px;
-            border-radius: var(--radius-xs);
-        }
-
-        .legend-pill.y1 { background: var(--tint-y1-bg); color: var(--tint-y1-ink); }
-        .legend-pill.y2 { background: var(--tint-y2-bg); color: var(--tint-y2-ink); }
-        .legend-pill.y3 { background: var(--tint-y3-bg); color: var(--tint-y3-ink); }
-        .legend-pill.y4 { background: var(--tint-y4-bg); color: var(--tint-y4-ink); }
-        .legend-pill.req { background: var(--tint-req-bg); color: var(--tint-req-ink); }
-
-        .legend-right {
+        .cal-nav-left {
             display: flex;
             align-items: center;
             gap: 8px;
             flex-wrap: wrap;
         }
 
-        .scroll-hint {
-            font-size: 12px;
-            color: var(--steel);
-        }
-
-        .scroll-nav {
-            display: inline-flex;
-            gap: 4px;
-        }
-
-        .scroll-nav-btn {
+        .nav-icon-btn {
             appearance: none;
             background: var(--canvas);
-            border: 1px solid var(--hairline-strong);
-            border-radius: var(--radius-sm);
-            color: var(--charcoal);
+            border: 1px solid var(--hairline);
+            border-radius: 6px;
+            color: var(--ink);
             width: 28px;
             height: 28px;
             font-family: var(--font-mono);
             font-size: 13px;
-            line-height: 1;
             cursor: pointer;
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            transition: background-color 0.14s ease, border-color 0.14s ease;
         }
 
-        .scroll-nav-btn:hover {
+        .nav-icon-btn:hover {
+            border-color: var(--ics-blue);
+            color: var(--ics-blue);
+        }
+
+        .nav-today-btn {
+            appearance: none;
+            background: var(--canvas);
+            border: 1px solid var(--hairline);
+            border-radius: 6px;
+            color: var(--ink);
+            padding: 4px 11px;
+            height: 28px;
+            font-family: var(--font-sans);
+            font-size: 12.5px;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        .nav-today-btn:hover {
+            border-color: var(--ics-blue);
+            color: var(--ics-blue);
+        }
+
+        .cal-range-title {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--ink);
+            letter-spacing: -0.01em;
+        }
+
+        .cal-range-sub {
+            font-family: var(--font-mono);
+            font-size: 12px;
+            color: var(--ink-muted);
+        }
+
+        .view-switcher {
+            display: inline-flex;
             background: var(--surface);
-            border-color: var(--charcoal);
+            border: 1px solid var(--hairline);
+            border-radius: 7px;
+            padding: 2px;
+            gap: 2px;
+        }
+
+        .view-btn {
+            appearance: none;
+            background: transparent;
+            color: var(--ink-muted);
+            border: none;
+            border-radius: 5px;
+            padding: 5px 12px;
+            font-family: var(--font-sans);
+            font-size: 12.5px;
+            font-weight: 500;
+            cursor: pointer;
+            white-space: nowrap;
+        }
+
+        .view-btn:hover:not(.active) { color: var(--ink); }
+
+        .view-btn.active {
+            background: var(--canvas);
+            color: var(--ics-blue);
+            font-weight: 600;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
         }
 
         /* =========================================================
-           VIEW 1: WEEK CONTINUOUS BLOCKS (週曆連續塊狀)
+           VIEW 1: TRACK TIMELINE (Crisp Tempo Subway-Line Vertical View)
+           Left 4 Grade Vertical Rails + Continuous Ribbons + Right Leader Labels
            ========================================================= */
-        .week-calendar-viewport {
-            border: 1px solid var(--hairline);
-            border-radius: var(--radius-lg);
-            overflow-x: auto;
-            overflow-y: visible;
-            background: var(--canvas);
-            box-shadow: 0 2px 10px rgba(55, 53, 47, 0.04);
-            scrollbar-width: thin;
-            scrollbar-color: #c8c4be #f6f5f4;
+        .track-view {
+            display: none;
         }
 
-        .week-calendar-viewport::-webkit-scrollbar {
-            height: 8px;
+        .track-view.active {
+            display: block;
         }
 
-        .week-calendar-viewport::-webkit-scrollbar-track {
+        .track-subbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            padding: 9px 16px;
+            border-bottom: 1px solid var(--hairline);
             background: var(--surface);
         }
 
-        .week-calendar-viewport::-webkit-scrollbar-thumb {
-            background: var(--hairline-strong);
-            border-radius: 999px;
+        .day-tabs {
+            display: inline-flex;
+            gap: 4px;
+            flex-wrap: wrap;
         }
 
-        .week-board {
+        .day-tab {
+            appearance: none;
+            background: transparent;
+            border: 1px solid transparent;
+            border-radius: 5px;
+            color: var(--ink-muted);
+            padding: 4px 10px;
+            font-family: var(--font-sans);
+            font-size: 12.5px;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        .day-tab:hover { color: var(--ink); background: rgba(0, 0, 0, 0.04); }
+
+        .day-tab.active {
+            background: var(--canvas);
+            border-color: var(--hairline-strong);
+            color: var(--ics-blue);
+            font-weight: 600;
+        }
+
+        .track-chips {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+
+        .track-chip {
+            appearance: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: var(--canvas);
+            border: 1px solid var(--hairline);
+            border-radius: 999px;
+            padding: 3px 10px;
+            font-family: var(--font-sans);
+            font-size: 12px;
+            color: var(--ink);
+            cursor: pointer;
+            transition: opacity 0.14s ease, border-color 0.14s ease;
+        }
+
+        .track-chip:hover { border-color: var(--hairline-strong); }
+        .track-chip.dimmed { opacity: 0.38; }
+
+        .track-chip-count {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--ink-subtle);
+        }
+
+        /* All-day SHU calendar strip */
+        .allday-strip {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 8px 16px;
+            border-bottom: 1px solid var(--hairline);
+            background: var(--canvas);
+            font-size: 12.5px;
+        }
+
+        .allday-label {
+            font-size: 11.5px;
+            font-weight: 600;
+            color: var(--ink-muted);
+            white-space: nowrap;
+            padding-top: 1px;
+        }
+
+        .allday-items {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px 14px;
+            align-items: center;
+        }
+
+        .allday-empty {
+            color: var(--ink-subtle);
+            font-size: 12px;
+        }
+
+        .allday-event {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--ink);
+            font-size: 12.5px;
+        }
+
+        .allday-event.holiday {
+            color: #b42318;
+            font-weight: 600;
+        }
+
+        /* Track Graph Canvas */
+        .track-graph-outer {
+            position: relative;
+            padding: 0 16px 16px;
+        }
+
+        .track-col-headers {
+            display: grid;
+            grid-template-columns: var(--time-col-width) var(--track-col-width) 1fr;
+            align-items: center;
+            height: 32px;
+            border-bottom: 1px solid var(--hairline);
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--ink-subtle);
+        }
+
+        .track-rail-labels {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .track-body {
+            position: relative;
+        }
+
+        .track-svg-layer {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 2;
+        }
+
+        .track-period-row {
+            display: grid;
+            grid-template-columns: var(--time-col-width) var(--track-col-width) 1fr;
+            min-height: 44px;
+            border-bottom: 1px dashed var(--hairline-soft);
+            position: relative;
+            z-index: 3;
+        }
+
+        .track-period-row:last-child {
+            border-bottom: none;
+        }
+
+        .track-period-row.is-lunch {
+            min-height: 32px;
+            background: rgba(247, 246, 244, 0.55);
+        }
+
+        .track-time-cell {
+            padding: 9px 10px 9px 0;
+            text-align: right;
+            font-family: var(--font-mono);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            gap: 1px;
+        }
+
+        .track-time-main {
+            font-size: 11.5px;
+            font-weight: 500;
+            color: var(--ink-muted);
+        }
+
+        .track-period-num {
+            font-size: 10px;
+            color: var(--ink-subtle);
+        }
+
+        .track-rail-spacer {
+            /* SVG draws vertical rails, ribbons, dots & leader lines here */
+        }
+
+        .track-labels-cell {
+            padding: 6px 0 6px 8px;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            justify-content: center;
+        }
+
+        /* Airy Floating Label Row (No heavy border, Crisp Tempo style) */
+        .track-label-row {
+            display: inline-flex;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 6px 10px;
+            padding: 4px 10px;
+            border-radius: 6px;
+            width: fit-content;
+            max-width: 100%;
+            transition: background-color 0.16s ease, opacity 0.18s ease, transform 0.16s ease;
+            cursor: default;
+            animation: labelSlideIn 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+        }
+
+        .track-label-row:hover {
+            background: var(--surface);
+            transform: translateX(2px);
+        }
+
+        .track-body.has-hover .track-label-row:not(.is-hovered) {
+            opacity: 0.42;
+        }
+
+        .track-label-row.is-holiday-course {
+            opacity: 0.5;
+            text-decoration: line-through;
+        }
+
+        /* SVG Track Micro-Animations */
+        .ribbon-el {
+            transition: stroke-opacity 0.2s ease, stroke-width 0.2s ease;
+            animation: svgDraw 0.36s cubic-bezier(0.22, 1, 0.36, 1) both;
+        }
+
+        .leader-el {
+            transition: stroke-opacity 0.18s ease, stroke-width 0.18s ease;
+            animation: svgDraw 0.26s cubic-bezier(0.22, 1, 0.36, 1) both;
+        }
+
+        .dot-el {
+            transition: opacity 0.18s ease, r 0.16s ease;
+            transform-box: fill-box;
+            transform-origin: center;
+            animation: dotPop 0.28s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+        }
+
+        .dot-halo {
+            opacity: 0;
+            transform-box: fill-box;
+            transform-origin: center;
+            transition: opacity 0.18s ease;
+            pointer-events: none;
+        }
+
+        .dot-halo.is-active {
+            opacity: 0.28;
+            animation: haloPulse 1.4s ease-out infinite;
+        }
+
+        .track-view.active,
+        .schedule-list.active,
+        .week-timeline-view.active {
+            animation: viewFadeIn 0.2s ease-out;
+        }
+
+        .btn:active,
+        .day-tab:active,
+        .track-chip:active,
+        .nav-icon-btn:active,
+        .nav-today-btn:active,
+        .view-btn:active {
+            transform: scale(0.97);
+        }
+
+        @keyframes svgDraw {
+            from { stroke-dashoffset: var(--dash-len, 120); }
+            to { stroke-dashoffset: 0; }
+        }
+
+        @keyframes dotPop {
+            from { opacity: 0; transform: scale(0.45); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        @keyframes labelSlideIn {
+            from { opacity: 0; transform: translateX(-6px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        @keyframes viewFadeIn {
+            from { opacity: 0; transform: translateY(4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes haloPulse {
+            0% { transform: scale(1); opacity: 0.34; }
+            70% { transform: scale(1.85); opacity: 0; }
+            100% { transform: scale(1.85); opacity: 0; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .track-label-row,
+            .ribbon-el,
+            .leader-el,
+            .dot-el,
+            .dot-halo,
+            .track-view.active,
+            .schedule-list.active,
+            .week-timeline-view.active {
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+
+        .tl-inline-dot {
+            display: inline-block;
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            flex-shrink: 0;
+            align-self: center;
+        }
+
+        .tl-inline-dot.elective {
+            background: var(--canvas) !important;
+            border: 2.2px solid currentColor;
+        }
+
+        .tl-label-name {
+            font-size: 13.5px;
+            font-weight: 600;
+            color: var(--ink);
+        }
+
+        .tl-label-name a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .tl-label-name a:hover {
+            color: var(--ics-blue);
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+
+        .tl-label-meta {
+            font-size: 12px;
+            color: var(--ink-muted);
+        }
+
+        .tl-label-time {
+            font-family: var(--font-mono);
+            font-size: 11px;
+            color: var(--ink-subtle);
+        }
+
+        .tl-label-room {
+            font-family: var(--font-mono);
+            font-size: 11.5px;
+            font-weight: 500;
+            color: var(--ink);
+        }
+
+        /* =========================================================
+           VIEW 2: SCHEDULE LIST (Google Calendar Style)
+           ========================================================= */
+        .schedule-list { display: none; }
+        .schedule-list.active { display: block; }
+
+        .sched-day-row {
+            display: grid;
+            grid-template-columns: 112px 1fr;
+            border-bottom: 1px solid var(--hairline-soft);
+            padding: 10px 16px;
+            gap: 12px;
+        }
+
+        .sched-day-row:last-child { border-bottom: none; }
+        .sched-day-row.is-today { background: #fafcff; }
+
+        .sched-date-col {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            padding-top: 2px;
+        }
+
+        .sched-day-num {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--ink);
+            flex-shrink: 0;
+        }
+
+        .sched-day-row.is-today .sched-day-num {
+            background: var(--ics-blue);
+            color: #ffffff;
+        }
+
+        .sched-date-meta {
+            display: flex;
+            flex-direction: column;
+            font-size: 11.5px;
+            color: var(--ink-muted);
+            line-height: 1.3;
+            padding-top: 2px;
+        }
+
+        .sched-week-tag {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            color: var(--ink-subtle);
+        }
+
+        .sched-items-col {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .sched-item {
+            display: grid;
+            grid-template-columns: 16px 104px 1fr auto;
+            align-items: baseline;
+            gap: 10px;
+            padding: 5px 8px;
+            border-radius: 5px;
+        }
+
+        .sched-item:hover { background: var(--surface); }
+        .sched-item .dot { align-self: center; }
+
+        .sched-time {
+            font-family: var(--font-mono);
+            font-size: 12px;
+            color: var(--ink-muted);
+            white-space: nowrap;
+        }
+
+        .sched-title {
+            font-size: 13.5px;
+            color: var(--ink);
+            font-weight: 500;
+        }
+
+        .sched-title a { color: inherit; text-decoration: none; }
+        .sched-title a:hover { color: var(--ics-blue); text-decoration: underline; }
+
+        .sched-item.is-holiday-course .sched-title,
+        .sched-item.is-holiday-course .sched-time {
+            color: var(--ink-subtle);
+            text-decoration: line-through;
+        }
+
+        .sched-item.is-holiday-event .sched-title {
+            color: #b42318;
+            font-weight: 600;
+        }
+
+        .sched-meta-right {
+            font-size: 12px;
+            color: var(--ink-muted);
+            white-space: nowrap;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .sched-room {
+            font-family: var(--font-mono);
+            font-size: 11.5px;
+            color: var(--ink);
+            font-weight: 500;
+        }
+
+        /* =========================================================
+           VIEW 3: WEEK TIMELINE (Mon-Fri, Clean Borderless Flat Tints)
+           ========================================================= */
+        .week-timeline-view { display: none; }
+        .week-timeline-view.active { display: block; }
+
+        .timeline-scroll {
+            overflow-x: auto;
+            overflow-y: visible;
+            scrollbar-width: thin;
+            scrollbar-color: var(--hairline-strong) var(--surface);
+        }
+
+        .week-grid-wrap {
             display: flex;
             min-width: 100%;
             width: max-content;
             position: relative;
         }
 
-        /* Sticky Left Time Axis */
-        .time-axis {
+        .week-axis-col {
             position: sticky;
             left: 0;
-            z-index: 30;
-            width: var(--time-axis-width);
+            z-index: 25;
+            width: 58px;
             flex-shrink: 0;
-            background: var(--surface-soft);
-            border-right: 1px solid var(--hairline-strong);
+            background: var(--canvas);
+            border-right: 1px solid var(--hairline);
         }
 
-        .time-axis-header {
-            height: 44px;
+        .week-axis-head {
+            height: 62px;
+            border-bottom: 1px solid var(--hairline);
             background: var(--surface);
-            color: var(--slate);
             display: flex;
             align-items: center;
             justify-content: center;
             font-family: var(--font-mono);
-            font-size: 11px;
-            font-weight: 600;
-            letter-spacing: 0.04em;
-            border-bottom: 1px solid var(--hairline);
+            font-size: 10.5px;
+            color: var(--ink-subtle);
         }
 
-        .time-axis-slot {
-            height: var(--slot-height);
-            border-bottom: 1px solid var(--hairline-soft);
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 0 10px;
-            background: var(--surface-soft);
-            position: relative;
-        }
-
-        .time-axis-slot.lunch {
-            background: var(--surface);
-        }
-
-        .time-axis-slot.current-time-slot {
-            background: var(--tint-now-bg);
-            border-left: 3px solid var(--tint-now-accent);
-            padding-left: 7px;
-        }
-
-        .time-axis-slot.current-time-slot::after {
-            content: "NOW";
-            position: absolute;
-            bottom: 4px;
-            left: 7px;
-            background: var(--tint-now-accent);
-            color: #ffffff;
-            border-radius: var(--radius-xs);
-            font-family: var(--font-mono);
-            font-size: 9px;
-            font-weight: 600;
-            letter-spacing: 0.06em;
-            padding: 0 4px;
-            line-height: 1.45;
-        }
-
-        .axis-period {
-            font-family: var(--font-mono);
-            font-size: 13px;
-            font-weight: 600;
-            color: var(--charcoal);
-        }
-
-        .axis-time {
-            font-family: var(--font-mono);
-            font-size: 10px;
-            line-height: 1.3;
-            color: var(--steel);
+        .hour-label {
+            height: var(--hour-height);
+            padding: 4px 8px 0 0;
             text-align: right;
+            font-family: var(--font-mono);
+            font-size: 10.5px;
+            color: var(--ink-subtle);
         }
 
-        /* Day Columns Container */
-        .days-track {
-            display: flex;
-            flex: 1;
-        }
+        .week-days-track { display: flex; flex: 1; }
 
-        .day-column {
+        .week-day-col {
             flex: 1 0 auto;
             border-right: 1px solid var(--hairline);
             display: flex;
             flex-direction: column;
-            min-width: 214px;
+            min-width: 215px;
         }
 
-        .day-column:last-child {
-            border-right: none;
-        }
+        .week-day-col:last-child { border-right: none; }
 
-        .day-col-header {
-            height: 44px;
-            background: var(--surface);
-            color: var(--charcoal);
+        .week-day-head {
+            height: 62px;
+            padding: 6px 10px;
             border-bottom: 1px solid var(--hairline);
-            padding: 0 12px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            font-size: 13px;
-            font-weight: 600;
-        }
-
-        .day-col-count {
-            font-family: var(--font-mono);
-            font-size: 11px;
-            color: var(--steel);
-            font-weight: 500;
-        }
-
-        .day-col-grid {
-            position: relative;
-            flex: 1;
-        }
-
-        .slot-bg-row {
-            height: var(--slot-height);
-            border-bottom: 1px solid var(--hairline-soft);
-            background: var(--canvas);
-        }
-
-        .slot-bg-row.lunch {
-            background: var(--surface-soft);
-        }
-
-        .slot-bg-row.current-time-slot {
-            background: var(--tint-now-bg);
-        }
-
-        /* --- Continuous Course Block (Notion Database Card Style) --- */
-        .cal-block {
-            position: absolute;
-            padding: 8px 10px;
-            background: var(--canvas);
-            border: 1px solid var(--hairline);
-            border-radius: var(--radius-md);
+            background: var(--surface);
             display: flex;
             flex-direction: column;
-            justify-content: space-between;
+            justify-content: center;
+            gap: 3px;
             overflow: hidden;
-            z-index: 5;
-            box-shadow: 0 1px 2px rgba(55, 53, 47, 0.04);
-            transition: border-color 0.14s ease, box-shadow 0.14s ease, transform 0.14s ease;
         }
 
-        .cal-block:hover {
-            z-index: 20;
-            border-color: var(--ics-blue);
-            box-shadow: 0 4px 12px rgba(21, 81, 151, 0.1);
-        }
+        .week-day-head.is-today { background: var(--ics-blue-soft); }
 
-        /* Required courses: ICS Orange warm tint + crisp left accent bar */
-        .cal-block.required,
-        .agenda-card.required {
-            background: var(--ics-orange-soft);
-            border-color: var(--ics-orange-border);
-            border-left: 3px solid var(--ics-orange);
-        }
-
-        .cal-block.required:hover,
-        .agenda-card.required:hover {
-            border-color: var(--ics-orange);
-            box-shadow: 0 4px 12px rgba(240, 138, 26, 0.14);
-        }
-
-        .cal-block-top {
+        .week-day-head-top {
             display: flex;
-            flex-direction: column;
-            gap: 4px;
-            min-height: 0;
-        }
-
-        .course-meta-top {
-            display: flex;
-            align-items: center;
             justify-content: space-between;
-            gap: 4px;
-            flex-wrap: wrap;
-        }
-
-        /* Grade Property Badges (Notion Select Pill) */
-        .badge {
-            display: inline-block;
-            font-size: 11px;
-            font-weight: 600;
-            padding: 1px 6px;
-            border-radius: var(--radius-xs);
-            background: var(--tint-common-bg);
-            color: var(--tint-common-ink);
-            line-height: 1.4;
-        }
-
-        .y1 .badge { background: var(--tint-y1-bg); color: var(--tint-y1-ink); }
-        .y2 .badge { background: var(--tint-y2-bg); color: var(--tint-y2-ink); }
-        .y3 .badge { background: var(--tint-y3-bg); color: var(--tint-y3-ink); }
-        .y4 .badge { background: var(--tint-y4-bg); color: var(--tint-y4-ink); }
-
-        /* Inside tinted required cards, give badge a crisp white pill surface */
-        .required .badge {
-            background: rgba(255, 255, 255, 0.78);
-        }
-
-        .req-tag {
-            display: inline-block;
-            font-size: 10.5px;
-            font-weight: 600;
-            padding: 1px 6px;
-            border-radius: var(--radius-xs);
-            background: var(--tint-req-bg);
-            color: var(--tint-req-ink);
-            line-height: 1.4;
-        }
-
-        .course-name {
-            font-family: var(--font-sans);
-            font-weight: 600;
-            color: var(--charcoal);
-            font-size: 13px;
-            line-height: 1.35;
-        }
-
-        .course-name a {
-            color: var(--charcoal);
-            text-decoration: none;
-            border-bottom: 1px solid transparent;
-            transition: color 0.14s ease, border-color 0.14s ease;
-        }
-
-        .course-name a:hover {
-            color: var(--link-blue);
-            border-bottom-color: var(--link-blue);
-        }
-
-        .cal-block-time {
-            font-family: var(--font-mono);
-            font-size: 10.5px;
-            color: var(--steel);
-        }
-
-        .course-meta-bottom {
-            display: flex;
             align-items: baseline;
-            justify-content: space-between;
-            gap: 6px;
-            flex-wrap: wrap;
-            padding-top: 5px;
-            margin-top: 4px;
-            border-top: 1px solid rgba(55, 53, 47, 0.08);
-        }
-
-        .teacher {
-            font-size: 11.5px;
-            color: var(--slate);
-            font-weight: 500;
-        }
-
-        .classroom {
-            font-family: var(--font-mono);
-            font-size: 11px;
+            font-size: 12.5px;
             font-weight: 600;
-            color: var(--charcoal);
+            color: var(--ink);
         }
 
-        /* =========================================================
-           VIEW 2: VERTICAL AGENDA / TIMELINE (縱向行事曆)
-           ========================================================= */
-        .agenda-view {
-            display: none;
-        }
+        .week-day-head.is-today .week-day-head-top { color: var(--ics-blue); }
 
-        .agenda-view.active {
-            display: block;
-        }
-
-        .week-calendar-viewport.hidden-view {
-            display: none;
-        }
-
-        .agenda-day-section {
-            margin-bottom: 22px;
-            border: 1px solid var(--hairline);
-            border-radius: var(--radius-lg);
+        .week-day-allday {
+            font-size: 10.5px;
+            color: var(--ink-muted);
+            white-space: nowrap;
             overflow: hidden;
-            background: var(--canvas);
-            box-shadow: 0 1px 4px rgba(55, 53, 47, 0.03);
+            text-overflow: ellipsis;
         }
 
-        .agenda-day-section.hidden-day {
-            display: none;
-        }
+        .week-day-allday.holiday { color: #b42318; font-weight: 600; }
 
-        .agenda-day-header {
-            background: var(--surface);
-            color: var(--charcoal);
-            border-bottom: 1px solid var(--hairline);
-            padding: 11px 16px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
+        .week-day-canvas { position: relative; flex: 1; }
 
-        .agenda-day-title {
-            font-size: 15px;
-            font-weight: 700;
-            letter-spacing: -0.01em;
-        }
-
-        .agenda-day-meta {
-            font-family: var(--font-mono);
-            font-size: 11px;
-            color: var(--steel);
-            font-weight: 500;
-        }
-
-        .agenda-time-group {
-            display: grid;
-            grid-template-columns: 152px 1fr;
+        .hour-line {
+            height: var(--hour-height);
             border-bottom: 1px solid var(--hairline-soft);
         }
 
-        .agenda-time-group:last-child {
-            border-bottom: none;
-        }
-
-        .agenda-time-group.current-time-slot {
-            background: var(--tint-now-bg);
-            border-left: 3px solid var(--tint-now-accent);
-        }
-
-        .agenda-time-col {
-            padding: 14px;
-            border-right: 1px solid var(--hairline-soft);
+        .tl-block {
+            position: absolute;
+            background: var(--ics-blue-soft);
+            border: none;
+            border-radius: 4px;
+            padding: 7px 10px;
             display: flex;
             flex-direction: column;
             gap: 3px;
-            background: var(--surface-soft);
+            overflow: hidden;
+            z-index: 5;
+            transition: background-color 0.12s ease;
         }
 
-        .agenda-time-range {
-            font-family: var(--font-mono);
-            font-size: 13px;
-            font-weight: 600;
-            color: var(--charcoal);
-        }
+        .tl-block:hover { z-index: 20; background: #e1ecf8; }
+        .tl-block.required { background: var(--ics-orange-soft); }
+        .tl-block.required:hover { background: #fde9d1; }
+        .tl-block.is-holiday-course { opacity: 0.5; background: var(--surface); }
 
-        .agenda-period-range {
-            font-family: var(--font-mono);
-            font-size: 11px;
-            color: var(--steel);
-        }
-
-        .agenda-now-stamp {
-            display: inline-block;
-            width: fit-content;
-            margin-top: 4px;
-            padding: 1px 6px;
-            border-radius: var(--radius-xs);
-            background: var(--tint-now-accent);
-            color: #ffffff;
-            font-family: var(--font-mono);
-            font-size: 9px;
-            font-weight: 600;
-            letter-spacing: 0.08em;
-        }
-
-        .agenda-courses-col {
-            padding: 12px;
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(245px, 1fr));
-            gap: 10px;
-            align-content: start;
-        }
-
-        .agenda-card {
-            padding: 10px 12px;
-            border: 1px solid var(--hairline);
-            border-radius: var(--radius-md);
-            background: var(--canvas);
+        .tl-row1 {
             display: flex;
-            flex-direction: column;
             justify-content: space-between;
-            gap: 6px;
-            transition: border-color 0.14s ease, box-shadow 0.14s ease;
+            align-items: baseline;
+            gap: 8px;
         }
 
-        .agenda-card:hover {
-            border-color: var(--hairline-strong);
-            box-shadow: 0 2px 8px rgba(55, 53, 47, 0.06);
+        .tl-title {
+            font-size: 12.5px;
+            font-weight: 600;
+            color: var(--ink);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
         }
 
-        .agenda-card-note {
-            font-size: 11.5px;
-            color: var(--steel);
-            line-height: 1.4;
-            margin-top: 3px;
+        .tl-title a { color: inherit; text-decoration: none; }
+        .tl-title a:hover { color: var(--ics-blue); text-decoration: underline; }
+
+        .tl-time {
+            font-family: var(--font-mono);
+            font-size: 10px;
+            color: var(--ink-subtle);
+            flex-shrink: 0;
         }
+
+        .tl-row2 {
+            font-size: 11px;
+            color: var(--ink-muted);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .tl-req-text { color: var(--ics-orange-dark); font-weight: 600; }
 
         .empty-state,
         #loading-msg {
             text-align: center;
-            padding: 44px 16px;
+            padding: 40px 16px;
             font-size: 13px;
-            color: var(--steel);
-            background: var(--canvas);
-            border: 1px solid var(--hairline);
-            border-radius: var(--radius-lg);
+            color: var(--ink-muted);
         }
 
-        .error-msg {
-            color: #e03131;
-            font-weight: 600;
-        }
-
-        /* --- Subtle Notion Footer --- */
         .site-footer {
-            border-top: 1px solid var(--hairline);
-            background-color: var(--surface);
-            color: var(--steel);
-            padding: 24px;
-            margin-top: 24px;
-        }
-
-        .site-footer-inner {
             max-width: var(--max-width);
-            margin: 0 auto;
+            margin: 16px auto 0;
+            padding: 14px 24px 28px;
             display: flex;
             justify-content: space-between;
             align-items: center;
             flex-wrap: wrap;
-            gap: 12px;
+            gap: 10px;
             font-size: 12px;
+            color: var(--ink-subtle);
+            border-top: 1px solid var(--hairline);
         }
 
-        .site-footer strong {
-            color: var(--charcoal);
-            font-weight: 600;
-        }
-
-        .site-footer a {
-            color: var(--link-blue);
-            text-decoration: none;
-        }
-
-        .site-footer a:hover {
-            text-decoration: underline;
-        }
+        .site-footer a { color: var(--ics-blue); text-decoration: none; }
+        .site-footer a:hover { text-decoration: underline; }
 
         /* =========================================================
-           Mobile Responsive Layout (< 860px)
+           Mobile Responsive (< 860px)
            ========================================================= */
         @media screen and (max-width: 860px) {
             :root {
-                --time-axis-width: 82px;
-                --lane-width: 168px;
-                --slot-height: 64px;
+                --track-col-width: 72px;
+                --time-col-width: 50px;
             }
 
-            .masthead {
-                padding: 14px 14px 0;
-            }
-
-            .masthead-meta {
-                font-size: 10px;
-            }
-
-            .masthead-title-band {
-                padding: 6px 0 12px;
-            }
-
-            .page-shell {
-                padding: 10px 14px 32px;
-            }
-
-            .filter-container {
-                top: 0;
-                border-radius: var(--radius-md);
-                padding: 10px 12px;
-            }
+            .page-header { padding: 12px 14px 8px; }
+            .page-shell { padding: 0 14px 32px; }
+            .cal-toolbar { padding: 10px 12px; }
+            .track-subbar { padding: 8px 12px; }
+            .track-graph-outer { padding: 0 10px 12px; }
 
             .filter-toggle-btn {
                 display: flex;
                 width: 100%;
                 justify-content: space-between;
                 align-items: center;
-                background: var(--surface);
-                border: 1px solid var(--hairline);
-                border-radius: var(--radius-sm);
-                color: var(--charcoal);
-                padding: 8px 12px;
+                background: var(--canvas);
+                border: 1px solid var(--hairline-strong);
+                border-radius: 5px;
+                color: var(--ink);
+                padding: 6px 10px;
                 margin-top: 8px;
-                font-family: var(--font-sans);
-                font-size: 13px;
-                font-weight: 500;
+                font-size: 12.5px;
                 cursor: pointer;
             }
 
-            .filter-toggle-btn::after {
-                content: "+";
-                font-size: 16px;
-                color: var(--steel);
-            }
-
-            .filter-toggle-btn.open::after {
-                content: "−";
-            }
+            .filter-toggle-btn::after { content: "+"; color: var(--ink-muted); }
+            .filter-toggle-btn.open::after { content: "−"; }
 
             .filter-section {
                 display: none;
-                padding-top: 4px;
+                margin-top: 8px;
+                padding-top: 8px;
+                border-top: 1px solid var(--hairline);
             }
 
-            .filter-section.show {
-                display: block;
+            .filter-section.show { display: block; }
+
+            .track-label-row {
+                padding: 3px 6px;
+                gap: 4px 8px;
             }
 
-            .agenda-time-group {
+            .tl-label-name { font-size: 13px; }
+            .tl-label-meta { font-size: 11.5px; }
+
+            .sched-day-row {
                 grid-template-columns: 1fr;
+                padding: 10px 12px;
+                gap: 6px;
             }
 
-            .agenda-time-col {
-                flex-direction: row;
-                align-items: center;
-                justify-content: space-between;
-                border-right: none;
-                border-bottom: 1px solid var(--hairline-soft);
-                padding: 8px 12px;
+            .sched-item {
+                grid-template-columns: 12px 92px 1fr;
+                gap: 8px;
+                padding: 5px 4px;
             }
 
-            .agenda-courses-col {
-                grid-template-columns: 1fr;
-                padding: 10px;
-            }
-
-            .scroll-nav,
-            .scroll-hint {
-                display: none;
+            .sched-meta-right {
+                grid-column: 2 / -1;
+                font-size: 11.5px;
             }
         }
     </style>
@@ -1015,68 +1109,33 @@
 
 <body>
     <div class="brand-bar" aria-hidden="true"></div>
-    <header class="masthead">
-        <div class="masthead-meta">
-            <span>SHU · DEPT. OF INFORMATION &amp; COMMUNICATIONS</span>
-            <span id="mastheadIssue">COURSE DIRECTORY</span>
+    <header class="page-header">
+        <div class="header-left">
+            <h1 id="pageTitle">資訊傳播學系 開課表</h1>
+            <span class="header-meta" id="headerMeta"></span>
         </div>
-        <div class="masthead-title-band">
-            <h1 id="pageTitle">課程時間表</h1>
-            <div class="masthead-right">
-                <span class="course-counter" id="courseCounter">—</span>
-                <div class="view-switcher" role="tablist" aria-label="檢視模式切換">
-                    <button class="view-btn active" id="viewBtnWeek" onclick="switchViewMode('week')" role="tab">週曆塊狀</button>
-                    <button class="view-btn" id="viewBtnAgenda" onclick="switchViewMode('agenda')" role="tab">縱向行事曆</button>
-                </div>
-            </div>
+        <div class="header-legend">
+            <span class="dot-legend"><span class="dot solid"></span>必修（實心點）</span>
+            <span class="dot-legend"><span class="dot ring"></span>選修（空心點）</span>
+            <span class="dot-legend"><span class="dot cal"></span>世新行事曆</span>
         </div>
     </header>
 
     <main class="page-shell">
-        <section class="filter-container" aria-label="課表篩選">
-            <div class="filter-top-row">
+        <section class="filter-bar" aria-label="課表篩選">
+            <div class="filter-row">
                 <div class="filter-group">
                     <label class="filter-label" for="semesterSelect">學期</label>
                     <select id="semesterSelect" class="filter-select">
-                        <option value="" disabled selected>讀取學期資料中...</option>
+                        <option value="" disabled selected>載入中...</option>
                     </select>
                 </div>
-
                 <div class="filter-group">
                     <label class="filter-label" for="teacherSelect">教師</label>
                     <select id="teacherSelect" class="filter-select" onchange="updateFilters('teacher', this.value, this)">
                         <option value="all">全部教師</option>
                     </select>
                 </div>
-            </div>
-
-            <div class="day-jump-bar" id="dayNavButtons">
-                <span class="filter-label">星期</span>
-                <button class="btn btn-day active" onclick="switchAgendaDay('all', this)">全部</button>
-                <button class="btn btn-day" onclick="switchAgendaDay(1, this)">週一</button>
-                <button class="btn btn-day" onclick="switchAgendaDay(2, this)">週二</button>
-                <button class="btn btn-day" onclick="switchAgendaDay(3, this)">週三</button>
-                <button class="btn btn-day" onclick="switchAgendaDay(4, this)">週四</button>
-                <button class="btn btn-day" onclick="switchAgendaDay(5, this)">週五</button>
-            </div>
-
-            <button class="filter-toggle-btn" onclick="toggleFilterSection(this)">
-                篩選條件（班級、必修／選修）
-            </button>
-
-            <div class="filter-section" id="advancedFilters">
-                <div class="filter-group" id="class-filters">
-                    <span class="filter-label">班級</span>
-                    <button class="btn active" onclick="updateFilters('class', 'all', this)">全部</button>
-                    <button class="btn" onclick="updateFilters('class', '4all', this)">大四</button>
-                    <button class="btn" onclick="updateFilters('class', '3a', this)">三甲</button>
-                    <button class="btn" onclick="updateFilters('class', '3b', this)">三乙</button>
-                    <button class="btn" onclick="updateFilters('class', '2a', this)">二甲</button>
-                    <button class="btn" onclick="updateFilters('class', '2b', this)">二乙</button>
-                    <button class="btn" onclick="updateFilters('class', '1a', this)">一甲</button>
-                    <button class="btn" onclick="updateFilters('class', '1b', this)">一乙</button>
-                </div>
-
                 <div class="filter-group">
                     <span class="filter-label">類別</span>
                     <button class="btn active" onclick="updateFilters('type', 'all', this)">全部</button>
@@ -1084,61 +1143,101 @@
                     <button class="btn" onclick="updateFilters('type', 'elective', this)">選修</button>
                 </div>
             </div>
-        </section>
 
-        <div class="legend">
-            <div class="legend-items">
-                <span class="legend-pill y1">大一</span>
-                <span class="legend-pill y2">大二</span>
-                <span class="legend-pill y3">大三</span>
-                <span class="legend-pill y4">大四</span>
-                <span class="legend-pill req">必修（底色填滿）</span>
-                <span class="legend-item">白底＝選修 · 點擊課名開啟大綱</span>
-            </div>
-            <div class="legend-right" id="weekScrollControls">
-                <span class="scroll-hint" id="scrollHintText">滾輪可左右橫移檢視同時間各教室</span>
-                <div class="scroll-nav">
-                    <button class="scroll-nav-btn" type="button" onclick="panWeekBoard(-380)" aria-label="向左捲動">←</button>
-                    <button class="scroll-nav-btn" type="button" onclick="panWeekBoard(380)" aria-label="向右捲動">→</button>
+            <button class="filter-toggle-btn" onclick="toggleFilterSection(this)">班級篩選</button>
+
+            <div class="filter-section" id="advancedFilters">
+                <div class="filter-row" style="margin-top:8px;padding-top:8px;border-top:1px solid var(--hairline);">
+                    <div class="filter-group" id="class-filters">
+                        <span class="filter-label">班級</span>
+                        <button class="btn active" onclick="updateFilters('class', 'all', this)">全部</button>
+                        <button class="btn" onclick="updateFilters('class', '4a', this)">四甲</button>
+                        <button class="btn" onclick="updateFilters('class', '4b', this)">四乙</button>
+                        <button class="btn" onclick="updateFilters('class', '3a', this)">三甲</button>
+                        <button class="btn" onclick="updateFilters('class', '3b', this)">三乙</button>
+                        <button class="btn" onclick="updateFilters('class', '2a', this)">二甲</button>
+                        <button class="btn" onclick="updateFilters('class', '2b', this)">二乙</button>
+                        <button class="btn" onclick="updateFilters('class', '1a', this)">一甲</button>
+                        <button class="btn" onclick="updateFilters('class', '1b', this)">一乙</button>
+                    </div>
                 </div>
             </div>
-        </div>
+        </section>
 
-        <div id="loading-msg">INITIALIZING SCHEDULE DATA...</div>
+        <section class="calendar-frame">
+            <div class="cal-toolbar">
+                <div class="cal-nav-left">
+                    <button class="nav-icon-btn" type="button" onclick="shiftDate(-1)" aria-label="上一區間">&lt;</button>
+                    <span class="cal-range-title" id="calRangeTitle">—</span>
+                    <button class="nav-icon-btn" type="button" onclick="shiftDate(1)" aria-label="下一區間">&gt;</button>
+                    <button class="nav-today-btn" type="button" onclick="jumpToToday()">今天</button>
+                    <span class="cal-range-sub" id="courseCounter"></span>
+                </div>
+                <div class="view-switcher" role="tablist">
+                    <button class="view-btn active" id="viewBtnTrack" onclick="switchViewMode('track')" role="tab">單日時間軸</button>
+                    <button class="view-btn" id="viewBtnSchedule" onclick="switchViewMode('schedule')" role="tab">時間表</button>
+                    <button class="view-btn" id="viewBtnWeek" onclick="switchViewMode('week')" role="tab">一週 (一–五)</button>
+                </div>
+            </div>
 
-        <!-- VIEW 1: Week Continuous Blocks -->
-        <div id="weekCalendarViewport" class="week-calendar-viewport" style="display:none;">
-            <div id="weekBoard" class="week-board"></div>
-        </div>
+            <div id="loading-msg">載入課表與世新行事曆中...</div>
 
-        <!-- VIEW 2: Vertical Agenda Timeline -->
-        <div id="agendaView" class="agenda-view"></div>
+            <!-- VIEW 1: Single-Day Timeline (4 Grade Vertical Rails) -->
+            <div id="trackView" class="track-view active">
+                <div class="track-subbar">
+                    <div class="day-tabs" id="trackDayTabs"></div>
+                    <div class="track-chips" id="trackGradeChips"></div>
+                </div>
+                <div class="allday-strip">
+                    <span class="allday-label">世新行事曆</span>
+                    <div class="allday-items" id="trackAllDayItems"></div>
+                </div>
+                <div class="track-graph-outer">
+                    <div class="track-col-headers">
+                        <span style="text-align:right;padding-right:10px;">節次</span>
+                        <div class="track-rail-labels">
+                            <span style="color:var(--track-y1);">一</span>
+                            <span style="color:var(--track-y2);">二</span>
+                            <span style="color:var(--track-y3);">三</span>
+                            <span style="color:var(--track-y4);">四</span>
+                        </div>
+                        <span style="padding-left:14px;">課程（垂直色帶＝連堂時數）</span>
+                    </div>
+                    <div class="track-body" id="trackBody">
+                        <svg class="track-svg-layer" id="trackSvg"></svg>
+                        <div id="trackRows"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- VIEW 2: Google Calendar Schedule List -->
+            <div id="scheduleListView" class="schedule-list"></div>
+
+            <!-- VIEW 3: Mon-Fri Week Timeline -->
+            <div id="weekTimelineView" class="week-timeline-view">
+                <div class="timeline-scroll" id="weekTimelineScroll">
+                    <div class="week-grid-wrap" id="weekGridWrap"></div>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer class="site-footer">
-        <div class="site-footer-inner">
-            <span><strong>SHU ICS</strong> · 世新大學資訊傳播學系開課表</span>
-            <span>資料來源：<a href="https://ap4.shu.edu.tw/stu1/stu1/sc01021.aspx" target="_blank" rel="noopener">世新大學教務系統</a></span>
-        </div>
+        <span>世新大學資訊傳播學系開課表 · 整合世新大學行事曆</span>
+        <span>資料來源：<a href="https://ap4.shu.edu.tw/stu1/stu1/sc01021.aspx" target="_blank" rel="noopener">世新大學教務系統</a></span>
     </footer>
 
     <script>
-        let currentClassFilter = 'all';
-        let currentTypeFilter = 'all';
-        let currentTeacherFilter = 'all';
-        let currentAgendaDayFilter = 'all';
-        let currentViewMode = window.innerWidth <= 860 ? 'agenda' : 'week';
+        const START_HOUR = 8;
+        const END_HOUR = 22;
+        const HOUR_HEIGHT = 58;
+        const WEEKDAY_ZH = ['日', '一', '二', '三', '四', '五', '六'];
 
-        let globalTimeSlots = [];
-        let globalCourses = [];
-        let timeCheckInterval = null;
-
-        const DAY_META = [
-            { day: 1, zh: '週一', en: 'MON', full: '週一 · MONDAY' },
-            { day: 2, zh: '週二', en: 'TUE', full: '週二 · TUESDAY' },
-            { day: 3, zh: '週三', en: 'WED', full: '週三 · WEDNESDAY' },
-            { day: 4, zh: '週四', en: 'THU', full: '週四 · THURSDAY' },
-            { day: 5, zh: '週五', en: 'FRI', full: '週五 · FRIDAY' }
+        const GRADE_TRACKS = [
+            { year: '1', label: '大一', short: '一', color: '#f08a1a' },
+            { year: '2', label: '大二', short: '二', color: '#155197' },
+            { year: '3', label: '大三', short: '三', color: '#238574' },
+            { year: '4', label: '大四', short: '四', color: '#8b4566' }
         ];
 
         const PERIOD_TIMES = {
@@ -1158,237 +1257,46 @@
             '14': ['21:10', '22:00']
         };
 
-        // --- Horizontal Wheel Panning on Week Calendar ---
-        function bindHorizontalWheel() {
-            const viewport = document.getElementById('weekCalendarViewport');
-            if (!viewport) return;
-            viewport.addEventListener('wheel', (e) => {
-                // Only hijack vertical wheel when the week board actually overflows horizontally
-                if (currentViewMode !== 'week') return;
-                const maxScroll = viewport.scrollWidth - viewport.clientWidth;
-                if (maxScroll <= 4) return;
-                if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
-                    const atLeft = viewport.scrollLeft <= 0 && e.deltaY < 0;
-                    const atRight = viewport.scrollLeft >= maxScroll - 1 && e.deltaY > 0;
-                    // Allow normal page scroll once reaching the horizontal edges
-                    if (!atLeft && !atRight) {
-                        e.preventDefault();
-                        viewport.scrollLeft += e.deltaY;
-                    }
-                }
-            }, { passive: false });
+        let currentClassFilter = 'all';
+        let currentTypeFilter = 'all';
+        let currentTeacherFilter = 'all';
+        let activeGradeTracks = new Set(['1', '2', '3', '4']);
+        let currentViewMode = 'track';
+        let currentSemesterId = '';
+        let anchorDate = new Date();
+
+        let globalTimeSlots = [];
+        let globalCourses = [];
+        let calendarData = { semesters: {}, eventsByDate: {} };
+        let lastTrackDrawPayload = null;
+
+        function fmtDateISO(d) {
+            const y = d.getFullYear();
+            const m = String(d.getMonth() + 1).padStart(2, '0');
+            const day = String(d.getDate()).padStart(2, '0');
+            return `${y}-${m}-${day}`;
         }
 
-        function panWeekBoard(delta) {
-            const viewport = document.getElementById('weekCalendarViewport');
-            if (viewport) {
-                viewport.scrollBy({ left: delta, behavior: 'smooth' });
-            }
+        function parseDateISO(s) {
+            const [y, m, d] = s.split('-').map(Number);
+            return new Date(y, m - 1, d);
         }
 
-        window.onload = async function () {
-            bindHorizontalWheel();
-            applyViewModeUI();
-
-            try {
-                const loadingMsg = document.getElementById('loading-msg');
-                const configResp = await fetch('config.json');
-                if (!configResp.ok) throw new Error("找不到 config.json");
-                const semesterList = await configResp.json();
-
-                const semSelect = document.getElementById('semesterSelect');
-                semSelect.innerHTML = '';
-
-                semesterList.forEach(item => {
-                    const option = document.createElement('option');
-                    option.value = item.file;
-                    option.textContent = item.label;
-                    semSelect.appendChild(option);
-                });
-
-                semSelect.addEventListener('change', (e) => {
-                    loadSemesterData(e.target.value);
-                });
-
-                if (semesterList.length > 0) {
-                    loadSemesterData(semesterList[0].file);
-                } else {
-                    loadingMsg.innerHTML = '<span class="error-msg">設定檔中無學期資料</span>';
-                }
-
-            } catch (error) {
-                console.error('Error init:', error);
-                document.getElementById('loading-msg').innerHTML = `<span class="error-msg">無法讀取 config.json，請確認檔案位置。</span>`;
-            }
-        };
-
-        function switchViewMode(mode) {
-            currentViewMode = mode;
-            applyViewModeUI();
-            renderSchedule();
+        function addDays(d, n) {
+            const r = new Date(d.getFullYear(), d.getMonth(), d.getDate());
+            r.setDate(r.getDate() + n);
+            return r;
         }
 
-        function applyViewModeUI() {
-            const btnWeek = document.getElementById('viewBtnWeek');
-            const btnAgenda = document.getElementById('viewBtnAgenda');
-            const weekViewport = document.getElementById('weekCalendarViewport');
-            const agendaView = document.getElementById('agendaView');
-            const dayNav = document.getElementById('dayNavButtons');
-            const scrollControls = document.getElementById('weekScrollControls');
-
-            btnWeek.classList.toggle('active', currentViewMode === 'week');
-            btnAgenda.classList.toggle('active', currentViewMode === 'agenda');
-
-            if (currentViewMode === 'week') {
-                weekViewport.classList.remove('hidden-view');
-                agendaView.classList.remove('active');
-                dayNav.classList.remove('visible');
-                if (scrollControls) scrollControls.style.display = 'flex';
-            } else {
-                weekViewport.classList.add('hidden-view');
-                agendaView.classList.add('active');
-                dayNav.classList.add('visible');
-                if (scrollControls) scrollControls.style.display = 'none';
-            }
+        function getMondayOfWeek(d) {
+            const wd = d.getDay();
+            const diff = wd === 0 ? -6 : 1 - wd;
+            return addDays(d, diff);
         }
 
-        function loadSemesterData(filename) {
-            const loadingMsg = document.getElementById('loading-msg');
-            const weekViewport = document.getElementById('weekCalendarViewport');
-            const agendaView = document.getElementById('agendaView');
-
-            loadingMsg.style.display = 'block';
-            loadingMsg.textContent = `LOADING ${filename}...`;
-            weekViewport.style.display = 'none';
-            agendaView.innerHTML = '';
-
-            fetch(filename)
-                .then(response => {
-                    if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
-                    return response.json();
-                })
-                .then(data => {
-                    loadingMsg.style.display = 'none';
-                    weekViewport.style.display = '';
-
-                    if (data.metadata && data.metadata.department) {
-                        const semText = data.metadata.semester || data.semester || "";
-                        document.getElementById('pageTitle').innerText = `${data.metadata.department} 開課表`;
-                        document.getElementById('mastheadIssue').innerText = semText || 'COURSE DIRECTORY';
-                    } else if (data.semester) {
-                        document.getElementById('pageTitle').innerText = `開課表 (${data.semester})`;
-                        document.getElementById('mastheadIssue').innerText = data.semester;
-                    }
-
-                    globalTimeSlots = data.timeSlots || [];
-                    globalCourses = data.courses || [];
-
-                    resetFilters();
-                    initTeacherFilter(globalCourses);
-                    renderSchedule();
-
-                    if (timeCheckInterval) clearInterval(timeCheckInterval);
-                    timeCheckInterval = setInterval(highlightCurrentTime, 30000);
-                })
-                .catch(error => {
-                    console.error('Error loading data:', error);
-                    loadingMsg.style.display = 'block';
-                    loadingMsg.innerHTML = `<span class="error-msg">無法讀取 ${filename}。請確認檔案存在。</span>`;
-                });
-        }
-
-        function resetFilters() {
-            currentClassFilter = 'all';
-            currentTypeFilter = 'all';
-            currentTeacherFilter = 'all';
-            currentAgendaDayFilter = 'all';
-
-            document.querySelectorAll('.filter-section .btn').forEach(b => b.classList.remove('active'));
-            document.querySelectorAll('.filter-section .filter-group .btn:first-of-type').forEach(b => b.classList.add('active'));
-            const dayBtns = document.querySelectorAll('.btn-day');
-            dayBtns.forEach(b => b.classList.remove('active'));
-            if (dayBtns.length > 0) dayBtns[0].classList.add('active');
-        }
-
-        function toggleFilterSection(btn) {
-            const section = document.getElementById('advancedFilters');
-            section.classList.toggle('show');
-            btn.classList.toggle('open');
-            btn.innerHTML = section.classList.contains('show')
-                ? '收起篩選條件'
-                : '篩選條件（班級、必修／選修）';
-        }
-
-        function initTeacherFilter(courses) {
-            const select = document.getElementById('teacherSelect');
-            select.innerHTML = '<option value="all">全部教師</option>';
-
-            const teacherSet = new Set();
-            courses.forEach(course => {
-                if (course.teacher) {
-                    course.teacher.split('/').forEach(t => {
-                        const clean = t.trim();
-                        if (clean) teacherSet.add(clean);
-                    });
-                }
-            });
-            Array.from(teacherSet)
-                .sort((a, b) => a.localeCompare(b, "zh-Hant"))
-                .forEach(teacher => {
-                    const option = document.createElement('option');
-                    option.value = teacher;
-                    option.textContent = teacher;
-                    select.appendChild(option);
-                });
-        }
-
-        function updateFilters(filterCategory, value, element) {
-            if (element.tagName === 'BUTTON') {
-                const group = element.parentElement;
-                group.querySelectorAll('.btn').forEach(b => b.classList.remove('active'));
-                element.classList.add('active');
-            }
-
-            if (filterCategory === 'class') currentClassFilter = value;
-            if (filterCategory === 'type') currentTypeFilter = value;
-            if (filterCategory === 'teacher') currentTeacherFilter = value;
-
-            renderSchedule();
-        }
-
-        function switchAgendaDay(dayIndex, btn) {
-            document.querySelectorAll('.btn-day').forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
-            currentAgendaDayFilter = dayIndex;
-            applyAgendaDayVisibility();
-        }
-
-        function courseMatchesFilter(c) {
-            const year = String(c.year || '');
-            const cls = c.classType || '';
-            const teacher = c.teacher || '';
-            const isRequired = Boolean(c.required);
-
-            let classMatch = false;
-            if (currentClassFilter === 'all') classMatch = true;
-            else if (currentClassFilter === '4all' && year === '4') classMatch = true;
-            else if (currentClassFilter === '3a' && (year === '3' && (cls === 'a' || cls === 'common'))) classMatch = true;
-            else if (currentClassFilter === '3b' && (year === '3' && (cls === 'b' || cls === 'common'))) classMatch = true;
-            else if (currentClassFilter === '2a' && (year === '2' && (cls === 'a' || cls === 'common'))) classMatch = true;
-            else if (currentClassFilter === '2b' && (year === '2' && (cls === 'b' || cls === 'common'))) classMatch = true;
-            else if (currentClassFilter === '1a' && (year === '1' && (cls === 'a' || cls === 'common'))) classMatch = true;
-            else if (currentClassFilter === '1b' && (year === '1' && (cls === 'b' || cls === 'common'))) classMatch = true;
-
-            let typeMatch = false;
-            if (currentTypeFilter === 'all') typeMatch = true;
-            else if (currentTypeFilter === 'required' && isRequired) typeMatch = true;
-            else if (currentTypeFilter === 'elective' && !isRequired) typeMatch = true;
-
-            let teacherMatch = false;
-            if (currentTeacherFilter === 'all') teacherMatch = true;
-            else if (teacher && teacher.includes(currentTeacherFilter)) teacherMatch = true;
-
-            return classMatch && typeMatch && teacherMatch;
+        function timeToMinutes(hhmm) {
+            const [h, m] = hhmm.split(':').map(Number);
+            return h * 60 + m;
         }
 
         function escapeHtml(str) {
@@ -1399,380 +1307,758 @@
                 .replace(/"/g, '&quot;');
         }
 
-        function getCourseSlotRange(course) {
-            const periods = (course.periods || []).map(String);
-            if (periods.length === 0) return null;
+        function getSemesterBounds() {
+            const info = calendarData.semesters && calendarData.semesters[currentSemesterId];
+            if (!info) return null;
+            return {
+                start: parseDateISO(info.start_date),
+                end: parseDateISO(info.end_date)
+            };
+        }
 
-            const indices = [];
-            periods.forEach(p => {
-                const idx = globalTimeSlots.findIndex(s => String(s.period) === p);
-                if (idx !== -1) indices.push(idx);
-            });
-            // Handle evening periods 12-14 mapped to slot period "12"
-            if (indices.length === 0 && periods.some(p => ['12', '13', '14'].includes(p))) {
-                const idx = globalTimeSlots.findIndex(s => String(s.period) === '12');
-                if (idx !== -1) indices.push(idx);
+        function getSemesterWeekNumber(d) {
+            const b = getSemesterBounds();
+            if (!b) return null;
+            const diffDays = Math.floor((d - b.start) / 86400000);
+            if (diffDays < 0 || diffDays > 132) return null;
+            return Math.floor(diffDays / 7) + 1;
+        }
+
+        function isWithinSemester(d) {
+            const b = getSemesterBounds();
+            if (!b) return true;
+            return d >= b.start && d <= b.end;
+        }
+
+        function pickInitialAnchorDate() {
+            const today = new Date();
+            const todayMid = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+            const b = getSemesterBounds();
+            if (b) {
+                if (todayMid >= b.start && todayMid <= b.end) {
+                    if (todayMid.getDay() === 6) return addDays(todayMid, 2);
+                    if (todayMid.getDay() === 0) return addDays(todayMid, 1);
+                    return todayMid;
+                }
+                return new Date(b.start);
             }
-            if (indices.length === 0) return null;
-
-            const startIdx = Math.min(...indices);
-            const endIdx = Math.max(...indices);
-            return { startIdx, endIdx, span: endIdx - startIdx + 1 };
+            return todayMid;
         }
 
-        function formatCourseTimeRange(course) {
-            const periods = (course.periods || []).map(String);
-            if (periods.length === 0) return { timeText: '', periodText: '' };
-            const first = periods[0];
-            const last = periods[periods.length - 1];
-            const startT = PERIOD_TIMES[first] ? PERIOD_TIMES[first][0] : '';
-            const endT = PERIOD_TIMES[last] ? PERIOD_TIMES[last][1] : '';
-            const timeText = startT && endT ? `${startT}–${endT}` : '';
-            const periodText = periods.length > 1 ? `第 ${first}–${last} 節` : `第 ${first} 節`;
-            return { timeText, periodText };
-        }
-
-        /**
-         * Assign concurrent courses in a day to non-overlapping horizontal lanes
-         * (Google Calendar interval packing).
-         */
-        function packDayLanes(courses) {
-            const items = courses
-                .map(c => {
-                    const range = getCourseSlotRange(c);
-                    return range ? { course: c, ...range } : null;
-                })
-                .filter(Boolean)
-                .sort((a, b) =>
-                    a.startIdx - b.startIdx ||
-                    b.span - a.span ||
-                    String(a.course.year || '').localeCompare(String(b.course.year || '')) ||
-                    String(a.course.room || '').localeCompare(String(b.course.room || ''))
-                );
-
-            const laneEnds = [];
-            items.forEach(item => {
-                let assigned = -1;
-                for (let i = 0; i < laneEnds.length; i++) {
-                    if (laneEnds[i] < item.startIdx) {
-                        assigned = i;
-                        laneEnds[i] = item.endIdx;
-                        break;
+        function bindHorizontalWheel(elId) {
+            const el = document.getElementById(elId);
+            if (!el) return;
+            el.addEventListener('wheel', (e) => {
+                const maxScroll = el.scrollWidth - el.clientWidth;
+                if (maxScroll <= 4) return;
+                if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+                    const atLeft = el.scrollLeft <= 0 && e.deltaY < 0;
+                    const atRight = el.scrollLeft >= maxScroll - 1 && e.deltaY > 0;
+                    if (!atLeft && !atRight) {
+                        e.preventDefault();
+                        el.scrollLeft += e.deltaY;
                     }
                 }
-                if (assigned === -1) {
-                    assigned = laneEnds.length;
-                    laneEnds.push(item.endIdx);
-                }
-                item.lane = assigned;
-            });
-
-            return { items, laneCount: Math.max(1, laneEnds.length) };
+            }, { passive: false });
         }
 
-        function renderSchedule() {
-            const filtered = globalCourses.filter(courseMatchesFilter);
-            const counterEl = document.getElementById('courseCounter');
-            if (counterEl) {
-                counterEl.textContent = `${filtered.length} / ${globalCourses.length} COURSES`;
+        window.addEventListener('resize', () => {
+            if (currentViewMode === 'track' && lastTrackDrawPayload) {
+                drawTrackSvg(lastTrackDrawPayload);
             }
+        });
 
-            renderWeekBlocks(filtered);
-            renderAgendaView(filtered);
-            highlightCurrentTime();
-        }
+        window.onload = async function () {
+            bindHorizontalWheel('weekTimelineScroll');
+            applyViewModeUI();
 
-        function renderWeekBlocks(filteredCourses) {
-            const board = document.getElementById('weekBoard');
-            board.innerHTML = '';
+            try {
+                const [cfgResp, calResp] = await Promise.all([
+                    fetch('config.json'),
+                    fetch('calendar_events.json').catch(() => null)
+                ]);
+                if (!cfgResp.ok) throw new Error('找不到 config.json');
+                const semesterList = await cfgResp.json();
+                if (calResp && calResp.ok) {
+                    calendarData = await calResp.json();
+                }
 
-            if (!globalTimeSlots.length) return;
-
-            const slotHeight = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--slot-height')) || 68;
-            const laneWidth = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--lane-width')) || 186;
-
-            // 1. Sticky Left Time Axis
-            const axis = document.createElement('div');
-            axis.className = 'time-axis';
-            let axisHtml = '<div class="time-axis-header">節 / 時間</div>';
-            globalTimeSlots.forEach((slot, idx) => {
-                const label = slot.label || slot.period;
-                const cleanTime = slot.time.replace(/<br\s*\/?>/gi, ' ').replace(/\s*~\s*/, '<br>');
-                axisHtml += `
-                    <div class="time-axis-slot ${slot.isLunch ? 'lunch' : ''}" data-slot-idx="${idx}">
-                        <span class="axis-period">${escapeHtml(label)}</span>
-                        <span class="axis-time">${cleanTime}</span>
-                    </div>
-                `;
-            });
-            axis.innerHTML = axisHtml;
-            board.appendChild(axis);
-
-            // 2. Days Track (Mon-Fri)
-            const daysTrack = document.createElement('div');
-            daysTrack.className = 'days-track';
-
-            DAY_META.forEach(dm => {
-                const dayCourses = filteredCourses.filter(c => c.day === dm.day);
-                const { items, laneCount } = packDayLanes(dayCourses);
-
-                const col = document.createElement('div');
-                col.className = 'day-column';
-                col.style.minWidth = `${Math.max(210, laneCount * laneWidth + 16)}px`;
-
-                const header = document.createElement('div');
-                header.className = 'day-col-header';
-                header.innerHTML = `<span>${dm.zh} / ${dm.en}</span><span class="day-col-count">${dayCourses.length} 門</span>`;
-                col.appendChild(header);
-
-                const grid = document.createElement('div');
-                grid.className = 'day-col-grid';
-                grid.style.height = `${globalTimeSlots.length * slotHeight}px`;
-
-                // Background slot guide rows
-                globalTimeSlots.forEach((slot, idx) => {
-                    const bgRow = document.createElement('div');
-                    bgRow.className = `slot-bg-row ${slot.isLunch ? 'lunch' : ''}`;
-                    bgRow.setAttribute('data-slot-idx', idx);
-                    grid.appendChild(bgRow);
+                const semSelect = document.getElementById('semesterSelect');
+                semSelect.innerHTML = '';
+                semesterList.forEach(item => {
+                    const opt = document.createElement('option');
+                    opt.value = item.file;
+                    opt.dataset.semester = item.semester;
+                    opt.textContent = item.label;
+                    semSelect.appendChild(opt);
                 });
 
-                // Continuous course blocks
-                const padX = 6;
-                const gapX = 6;
+                semSelect.addEventListener('change', (e) => {
+                    const selOpt = e.target.options[e.target.selectedIndex];
+                    loadSemesterData(e.target.value, selOpt.dataset.semester || '');
+                });
+
+                if (semesterList.length > 0) {
+                    loadSemesterData(semesterList[0].file, semesterList[0].semester);
+                }
+            } catch (err) {
+                document.getElementById('loading-msg').textContent = '載入失敗：' + err.message;
+            }
+        };
+
+        function loadSemesterData(filename, semesterId) {
+            currentSemesterId = semesterId;
+            const loadingMsg = document.getElementById('loading-msg');
+            loadingMsg.style.display = 'block';
+            loadingMsg.textContent = `載入 ${filename}...`;
+
+            fetch(filename)
+                .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+                .then(data => {
+                    loadingMsg.style.display = 'none';
+                    globalTimeSlots = data.timeSlots || [];
+                    globalCourses = data.courses || [];
+                    const semText = (data.metadata && data.metadata.semester) || semesterId;
+                    document.getElementById('headerMeta').textContent = semText;
+
+                    anchorDate = pickInitialAnchorDate();
+                    resetFilters();
+                    initTeacherFilter(globalCourses);
+                    renderAll();
+                })
+                .catch(() => {
+                    loadingMsg.style.display = 'block';
+                    loadingMsg.textContent = `無法讀取 ${filename}`;
+                });
+        }
+
+        function resetFilters() {
+            currentClassFilter = 'all';
+            currentTypeFilter = 'all';
+            currentTeacherFilter = 'all';
+            activeGradeTracks = new Set(['1', '2', '3', '4']);
+            document.querySelectorAll('.filter-bar .btn').forEach(b => b.classList.remove('active'));
+            document.querySelectorAll('.filter-group .btn:first-of-type').forEach(b => b.classList.add('active'));
+        }
+
+        function toggleFilterSection(btn) {
+            const sec = document.getElementById('advancedFilters');
+            sec.classList.toggle('show');
+            btn.classList.toggle('open');
+            btn.textContent = sec.classList.contains('show') ? '收起班級篩選' : '班級篩選';
+        }
+
+        function initTeacherFilter(courses) {
+            const select = document.getElementById('teacherSelect');
+            select.innerHTML = '<option value="all">全部教師</option>';
+            const set = new Set();
+            courses.forEach(c => (c.teacher || '').split('/').forEach(t => { if (t.trim()) set.add(t.trim()); }));
+            Array.from(set).sort((a, b) => a.localeCompare(b, 'zh-Hant')).forEach(t => {
+                const o = document.createElement('option');
+                o.value = t;
+                o.textContent = t;
+                select.appendChild(o);
+            });
+        }
+
+        function updateFilters(cat, val, el) {
+            if (el.tagName === 'BUTTON') {
+                el.parentElement.querySelectorAll('.btn').forEach(b => b.classList.remove('active'));
+                el.classList.add('active');
+            }
+            if (cat === 'class') currentClassFilter = val;
+            if (cat === 'type') currentTypeFilter = val;
+            if (cat === 'teacher') currentTeacherFilter = val;
+            renderAll();
+        }
+
+        function toggleGradeTrack(year) {
+            if (activeGradeTracks.size === 1 && activeGradeTracks.has(year)) {
+                activeGradeTracks = new Set(['1', '2', '3', '4']);
+            } else if (activeGradeTracks.size === 4) {
+                activeGradeTracks = new Set([year]);
+            } else if (activeGradeTracks.has(year)) {
+                activeGradeTracks.delete(year);
+                if (activeGradeTracks.size === 0) activeGradeTracks = new Set(['1', '2', '3', '4']);
+            } else {
+                activeGradeTracks.add(year);
+            }
+            renderAll();
+        }
+
+        function switchViewMode(mode) {
+            currentViewMode = mode;
+            applyViewModeUI();
+            renderAll();
+        }
+
+        function applyViewModeUI() {
+            document.getElementById('viewBtnTrack').classList.toggle('active', currentViewMode === 'track');
+            document.getElementById('viewBtnSchedule').classList.toggle('active', currentViewMode === 'schedule');
+            document.getElementById('viewBtnWeek').classList.toggle('active', currentViewMode === 'week');
+
+            document.getElementById('trackView').classList.toggle('active', currentViewMode === 'track');
+            document.getElementById('scheduleListView').classList.toggle('active', currentViewMode === 'schedule');
+            document.getElementById('weekTimelineView').classList.toggle('active', currentViewMode === 'week');
+        }
+
+        function shiftDate(dir) {
+            if (currentViewMode === 'track') {
+                // Step by 1 week (Mon-Fri tabs switch individual days)
+                anchorDate = addDays(anchorDate, dir * 7);
+            } else if (currentViewMode === 'week') {
+                anchorDate = addDays(anchorDate, dir * 7);
+            } else {
+                anchorDate = addDays(anchorDate, dir * 14);
+            }
+            renderAll();
+        }
+
+        function selectTrackWeekday(weekdayIndex) {
+            const mon = getMondayOfWeek(anchorDate);
+            anchorDate = addDays(mon, weekdayIndex - 1);
+            renderAll();
+        }
+
+        function jumpToToday() {
+            anchorDate = pickInitialAnchorDate();
+            renderAll();
+        }
+
+        function courseMatchesFilter(c, includeTrackToggle = true) {
+            const year = String(c.year || '1');
+            const cls = c.classType || '';
+            const teacher = c.teacher || '';
+            const req = Boolean(c.required);
+
+            if (includeTrackToggle && !activeGradeTracks.has(year)) return false;
+
+            let cm = currentClassFilter === 'all'
+                || (currentClassFilter === '4a' && year === '4' && (cls === 'a' || cls === 'common'))
+                || (currentClassFilter === '4b' && year === '4' && (cls === 'b' || cls === 'common'))
+                || (currentClassFilter === '3a' && year === '3' && (cls === 'a' || cls === 'common'))
+                || (currentClassFilter === '3b' && year === '3' && (cls === 'b' || cls === 'common'))
+                || (currentClassFilter === '2a' && year === '2' && (cls === 'a' || cls === 'common'))
+                || (currentClassFilter === '2b' && year === '2' && (cls === 'b' || cls === 'common'))
+                || (currentClassFilter === '1a' && year === '1' && (cls === 'a' || cls === 'common'))
+                || (currentClassFilter === '1b' && year === '1' && (cls === 'b' || cls === 'common'));
+            let tm = currentTypeFilter === 'all' || (currentTypeFilter === 'required' && req) || (currentTypeFilter === 'elective' && !req);
+            let fm = currentTeacherFilter === 'all' || teacher.includes(currentTeacherFilter);
+            return cm && tm && fm;
+        }
+
+        function getTrackColor(year) {
+            const found = GRADE_TRACKS.find(g => g.year === String(year));
+            return found ? found.color : '#6b6860';
+        }
+
+        function getTrackIndex(year) {
+            const idx = GRADE_TRACKS.findIndex(g => g.year === String(year));
+            return idx === -1 ? 3 : idx;
+        }
+
+        function getCourseSlotRange(c) {
+            const ps = (c.periods || []).map(String);
+            if (!ps.length) return null;
+            const idxs = ps.map(p => globalTimeSlots.findIndex(s => String(s.period) === p)).filter(i => i !== -1);
+            if (!idxs.length && ps.some(p => ['12', '13', '14'].includes(p))) {
+                const i = globalTimeSlots.findIndex(s => String(s.period) === '12');
+                if (i !== -1) idxs.push(i);
+            }
+            if (!idxs.length) return null;
+            const s = Math.min(...idxs), e = Math.max(...idxs);
+            const first = ps[0], last = ps[ps.length - 1];
+            const startStr = PERIOD_TIMES[first] ? PERIOD_TIMES[first][0] : '';
+            const endStr = PERIOD_TIMES[last] ? PERIOD_TIMES[last][1] : '';
+            return {
+                startIdx: s,
+                endIdx: e,
+                span: e - s + 1,
+                startStr,
+                endStr,
+                startMin: startStr ? timeToMinutes(startStr) : 480,
+                endMin: endStr ? timeToMinutes(endStr) : 540,
+                rangeLabel: startStr && endStr ? `${startStr}–${endStr}` : ''
+            };
+        }
+
+        function getDayCalendarEvents(d) {
+            const iso = fmtDateISO(d);
+            return (calendarData.eventsByDate && calendarData.eventsByDate[iso]) || [];
+        }
+
+        function getCoursesForDate(d, filteredCourses) {
+            if (!isWithinSemester(d)) return [];
+            const wd = d.getDay();
+            if (wd === 0 || wd === 6) return [];
+            return filteredCourses
+                .filter(c => c.day === wd)
+                .map(c => ({ course: c, range: getCourseSlotRange(c) }))
+                .filter(x => x.range)
+                .sort((a, b) =>
+                    a.range.startIdx - b.range.startIdx ||
+                    getTrackIndex(a.course.year) - getTrackIndex(b.course.year) ||
+                    String(a.course.room || '').localeCompare(String(b.course.room || ''))
+                );
+        }
+
+        function renderAll() {
+            const filtered = globalCourses.filter(c => courseMatchesFilter(c, true));
+            const titleEl = document.getElementById('calRangeTitle');
+            const counterEl = document.getElementById('courseCounter');
+
+            if (currentViewMode === 'track') {
+                const wk = getSemesterWeekNumber(anchorDate);
+                const wkText = wk ? ` · 第 ${wk} 週` : '';
+                titleEl.textContent = `${anchorDate.getMonth() + 1}/${anchorDate.getDate()} (週${WEEKDAY_ZH[anchorDate.getDay()]})${wkText}`;
+                const dayCourses = getCoursesForDate(anchorDate, filtered);
+                counterEl.textContent = `當日 ${dayCourses.length} 門課`;
+                renderTrackView(anchorDate, filtered);
+            } else if (currentViewMode === 'schedule') {
+                const start = getMondayOfWeek(anchorDate);
+                const end = addDays(start, 13);
+                titleEl.textContent = `${start.getFullYear()}年${start.getMonth() + 1}月${start.getDate()}日 – ${end.getMonth() + 1}月${end.getDate()}日`;
+                counterEl.textContent = `篩選 ${filtered.length} / ${globalCourses.length} 門課`;
+                renderScheduleList(start, 14, filtered);
+            } else {
+                const mon = getMondayOfWeek(anchorDate);
+                const fri = addDays(mon, 4);
+                const wk = getSemesterWeekNumber(mon);
+                const wkText = wk ? ` · 第 ${wk} 週` : '';
+                titleEl.textContent = `${mon.getMonth() + 1}/${mon.getDate()} – ${fri.getMonth() + 1}/${fri.getDate()}${wkText}`;
+                counterEl.textContent = `篩選 ${filtered.length} / ${globalCourses.length} 門課`;
+                renderWeekTimeline(mon, filtered);
+            }
+        }
+
+        /* =========================================================
+           VIEW 1: Track Timeline (Crisp Tempo Vertical Rails + SVG Ribbons)
+           ========================================================= */
+        function renderTrackView(d, filteredCourses) {
+            const mon = getMondayOfWeek(d);
+            const activeWd = d.getDay() >= 1 && d.getDay() <= 5 ? d.getDay() : 1;
+
+            // Day tabs (Mon-Fri of this week)
+            const tabsEl = document.getElementById('trackDayTabs');
+            tabsEl.innerHTML = '';
+            for (let i = 1; i <= 5; i++) {
+                const dayDate = addDays(mon, i - 1);
+                const btn = document.createElement('button');
+                btn.className = `day-tab${i === activeWd ? ' active' : ''}`;
+                btn.type = 'button';
+                btn.textContent = `週${WEEKDAY_ZH[i]} ${dayDate.getMonth() + 1}/${dayDate.getDate()}`;
+                btn.onclick = () => selectTrackWeekday(i);
+                tabsEl.appendChild(btn);
+            }
+
+            // Grade track toggle chips with counts for the selected day (before track filter)
+            const baseDayCourses = getCoursesForDate(d, globalCourses.filter(c => courseMatchesFilter(c, false)));
+            const chipsEl = document.getElementById('trackGradeChips');
+            chipsEl.innerHTML = '';
+            GRADE_TRACKS.forEach(gt => {
+                const cnt = baseDayCourses.filter(x => String(x.course.year) === gt.year).length;
+                const isOn = activeGradeTracks.has(gt.year);
+                const chip = document.createElement('button');
+                chip.type = 'button';
+                chip.className = `track-chip${isOn ? '' : ' dimmed'}`;
+                chip.onclick = () => toggleGradeTrack(gt.year);
+                chip.innerHTML = `<span class="dot" style="background:${gt.color};"></span><span>${gt.label}</span><span class="track-chip-count">${cnt}</span>`;
+                chipsEl.appendChild(chip);
+            });
+
+            // All-day SHU calendar strip
+            const allDayBox = document.getElementById('trackAllDayItems');
+            const calEvents = getDayCalendarEvents(d);
+            const isHolidayDay = calEvents.some(e => e.isHoliday);
+            if (calEvents.length === 0) {
+                allDayBox.innerHTML = '<span class="allday-empty">當日無校方全天事項</span>';
+            } else {
+                allDayBox.innerHTML = calEvents.map(ev => `
+                    <span class="allday-event${ev.isHoliday ? ' holiday' : ''}">
+                        <span class="dot cal"></span>${escapeHtml(ev.summary)}
+                    </span>
+                `).join('');
+            }
+
+            // Build period rows
+            const rowsEl = document.getElementById('trackRows');
+            rowsEl.innerHTML = '';
+            const dayItems = getCoursesForDate(d, filteredCourses);
+
+            const drawItems = [];
+
+            globalTimeSlots.forEach((slot, slotIdx) => {
+                const row = document.createElement('div');
+                row.className = `track-period-row${slot.isLunch ? ' is-lunch' : ''}`;
+                row.setAttribute('data-slot-idx', slotIdx);
+
+                const startTimeOnly = (slot.time.match(/(\d{2}:\d{2})/) || ['', ''])[1];
+                const periodLabel = slot.label || slot.period;
+
+                const timeCell = document.createElement('div');
+                timeCell.className = 'track-time-cell';
+                timeCell.innerHTML = `<span class="track-time-main">${escapeHtml(startTimeOnly)}</span><span class="track-period-num">第${escapeHtml(periodLabel)}節</span>`;
+
+                const spacer = document.createElement('div');
+                spacer.className = 'track-rail-spacer';
+
+                const labelsCell = document.createElement('div');
+                labelsCell.className = 'track-labels-cell';
+
+                const startingHere = dayItems.filter(it => it.range.startIdx === slotIdx);
+                startingHere.forEach((it, idxInSlot) => {
+                    const c = it.course;
+                    const color = getTrackColor(c.year);
+                    const itemId = `tr-item-${slotIdx}-${idxInSlot}`;
+                    const orderIdx = drawItems.length;
+
+                    const labelRow = document.createElement('div');
+                    labelRow.className = `track-label-row${isHolidayDay ? ' is-holiday-course' : ''}`;
+                    labelRow.id = itemId;
+                    labelRow.style.animationDelay = `${Math.min(orderIdx * 24, 280)}ms`;
+
+                    const titleHtml = c.courseUrl
+                        ? `<a href="${escapeHtml(c.courseUrl)}" target="_blank" rel="noopener" title="開啟校方課程大綱">${escapeHtml(c.name)}</a>`
+                        : escapeHtml(c.name);
+                    const reqText = c.required ? '必修' : '選修';
+
+                    labelRow.innerHTML = `
+                        <span class="tl-inline-dot${c.required ? '' : ' elective'}" style="background:${color};color:${color};"></span>
+                        <span class="tl-label-name">${titleHtml}</span>
+                        <span class="tl-label-room">${escapeHtml(c.room)}</span>
+                        <span class="tl-label-meta">${escapeHtml(c.className)} · ${reqText} · ${escapeHtml(c.teacher)}</span>
+                        <span class="tl-label-time">${escapeHtml(it.range.rangeLabel)}</span>
+                    `;
+
+                    labelRow.addEventListener('mouseenter', () => highlightTrackRibbon(itemId, true));
+                    labelRow.addEventListener('mouseleave', () => highlightTrackRibbon(itemId, false));
+
+                    labelsCell.appendChild(labelRow);
+                    drawItems.push({
+                        id: itemId,
+                        orderIdx,
+                        year: String(c.year || '4'),
+                        trackIdx: getTrackIndex(c.year),
+                        color,
+                        required: Boolean(c.required),
+                        startIdx: it.range.startIdx,
+                        endIdx: it.range.endIdx
+                    });
+                });
+
+                row.appendChild(timeCell);
+                row.appendChild(spacer);
+                row.appendChild(labelsCell);
+                rowsEl.appendChild(row);
+            });
+
+            lastTrackDrawPayload = drawItems;
+            requestAnimationFrame(() => drawTrackSvg(drawItems));
+        }
+
+        function drawTrackSvg(drawItems) {
+            const bodyEl = document.getElementById('trackBody');
+            const svg = document.getElementById('trackSvg');
+            const rowsEl = document.getElementById('trackRows');
+            if (!bodyEl || !svg || !rowsEl) return;
+
+            const bodyRect = bodyEl.getBoundingClientRect();
+            const width = bodyEl.clientWidth;
+            const height = bodyEl.scrollHeight;
+            svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
+            svg.setAttribute('width', width);
+            svg.setAttribute('height', height);
+
+            const firstRow = rowsEl.querySelector('.track-period-row');
+            if (!firstRow) { svg.innerHTML = ''; return; }
+            const spacerRect = firstRow.querySelector('.track-rail-spacer').getBoundingClientRect();
+            const railLeft = spacerRect.left - bodyRect.left;
+            const railWidth = spacerRect.width;
+            const railStep = railWidth / 4;
+            const trackX = [0, 1, 2, 3].map(i => railLeft + railStep * (i + 0.5));
+            const labelStartX = railLeft + railWidth + 8;
+
+            const svgParts = [];
+
+            // 1. Full-height 4 vertical guide rails
+            GRADE_TRACKS.forEach((gt, i) => {
+                const isOn = activeGradeTracks.has(gt.year);
+                svgParts.push(
+                    `<line x1="${trackX[i]}" y1="0" x2="${trackX[i]}" y2="${height}" stroke="${gt.color}" stroke-opacity="${isOn ? '0.24' : '0.08'}" stroke-width="2" />`
+                );
+            });
+
+            // 2. Course ribbons, leader lines & dots with staggered draw-in animation
+            drawItems.forEach(it => {
+                const labelEl = document.getElementById(it.id);
+                const endRowEl = rowsEl.querySelector(`.track-period-row[data-slot-idx="${it.endIdx}"]`);
+                if (!labelEl || !endRowEl) return;
+
+                const lRect = labelEl.getBoundingClientRect();
+                const eRect = endRowEl.getBoundingClientRect();
+
+                const x = trackX[it.trackIdx];
+                const yStart = (lRect.top - bodyRect.top) + lRect.height / 2;
+                const yEndRaw = (eRect.bottom - bodyRect.top) - 10;
+                const yEnd = Math.max(yStart, yEndRaw);
+                const delayMs = Math.min((it.orderIdx || 0) * 24, 280);
+
+                // Continuous vertical translucent ribbon (for multi-period courses)
+                if (it.endIdx > it.startIdx) {
+                    const ribLen = Math.max(1, Math.round(yEnd - yStart));
+                    svgParts.push(
+                        `<line class="ribbon-el" data-for="${it.id}" x1="${x}" y1="${yStart}" x2="${x}" y2="${yEnd}" stroke="${it.color}" stroke-opacity="0.28" stroke-width="13" stroke-linecap="round" stroke-dasharray="${ribLen}" style="--dash-len:${ribLen};animation-delay:${delayMs + 40}ms;" />`
+                    );
+                    svgParts.push(
+                        `<circle class="dot-el" data-for="${it.id}" cx="${x}" cy="${yEnd}" r="4" fill="${it.color}" fill-opacity="0.7" style="animation-delay:${delayMs + 140}ms;" />`
+                    );
+                }
+
+                // Horizontal leader line to the label
+                const leadLen = Math.max(1, Math.round(labelStartX - (x + 6)));
+                svgParts.push(
+                    `<line class="leader-el" data-for="${it.id}" x1="${x + 6}" y1="${yStart}" x2="${labelStartX}" y2="${yStart}" stroke="${it.color}" stroke-opacity="0.45" stroke-width="1.8" stroke-dasharray="${leadLen}" style="--dash-len:${leadLen};animation-delay:${delayMs}ms;" />`
+                );
+
+                // Hover pulse halo behind start dot
+                svgParts.push(
+                    `<circle class="dot-halo" data-for="${it.id}" cx="${x}" cy="${yStart}" r="8" fill="${it.color}" />`
+                );
+
+                // Start dot: solid fill = required, hollow ring = elective
+                if (it.required) {
+                    svgParts.push(
+                        `<circle class="dot-el start-dot" data-for="${it.id}" cx="${x}" cy="${yStart}" r="6" fill="${it.color}" style="animation-delay:${delayMs}ms;" />`
+                    );
+                } else {
+                    svgParts.push(
+                        `<circle class="dot-el start-dot" data-for="${it.id}" cx="${x}" cy="${yStart}" r="6" fill="#ffffff" stroke="${it.color}" stroke-width="2.6" style="animation-delay:${delayMs}ms;" />`
+                    );
+                }
+            });
+
+            svg.innerHTML = svgParts.join('');
+        }
+
+        function highlightTrackRibbon(itemId, isHover) {
+            const bodyEl = document.getElementById('trackBody');
+            const svg = document.getElementById('trackSvg');
+            const labelEl = document.getElementById(itemId);
+            if (!svg || !bodyEl) return;
+
+            bodyEl.classList.toggle('has-hover', isHover);
+            if (labelEl) labelEl.classList.toggle('is-hovered', isHover);
+
+            svg.querySelectorAll('.ribbon-el').forEach(el => {
+                const match = el.getAttribute('data-for') === itemId;
+                el.setAttribute('stroke-opacity', isHover ? (match ? '0.52' : '0.10') : '0.28');
+                el.setAttribute('stroke-width', isHover && match ? '15' : '13');
+            });
+
+            svg.querySelectorAll('.leader-el').forEach(el => {
+                const match = el.getAttribute('data-for') === itemId;
+                el.setAttribute('stroke-opacity', isHover ? (match ? '0.92' : '0.14') : '0.45');
+                el.setAttribute('stroke-width', isHover && match ? '2.5' : '1.8');
+            });
+
+            svg.querySelectorAll('.dot-el').forEach(el => {
+                const match = el.getAttribute('data-for') === itemId;
+                el.style.opacity = isHover ? (match ? '1' : '0.32') : '1';
+                if (el.classList.contains('start-dot')) {
+                    el.setAttribute('r', isHover && match ? '7.5' : '6');
+                }
+            });
+
+            svg.querySelectorAll('.dot-halo').forEach(el => {
+                const match = el.getAttribute('data-for') === itemId;
+                el.classList.toggle('is-active', isHover && match);
+            });
+        }
+
+        /* =========================================================
+           VIEW 2: Schedule List (Google Calendar Style)
+           ========================================================= */
+        function renderScheduleList(startDate, numDays, filteredCourses) {
+            const container = document.getElementById('scheduleListView');
+            container.innerHTML = '';
+            const todayIso = fmtDateISO(new Date());
+            let renderedDays = 0;
+
+            for (let i = 0; i < numDays; i++) {
+                const d = addDays(startDate, i);
+                const iso = fmtDateISO(d);
+                const calEvents = getDayCalendarEvents(d);
+                const courses = getCoursesForDate(d, filteredCourses);
+                const isHolidayDay = calEvents.some(e => e.isHoliday);
+
+                if (calEvents.length === 0 && courses.length === 0) continue;
+                renderedDays++;
+
+                const row = document.createElement('div');
+                row.className = `sched-day-row${iso === todayIso ? ' is-today' : ''}`;
+                const wk = getSemesterWeekNumber(d);
+                const wkTag = wk ? `<span class="sched-week-tag">W${wk}</span>` : '';
+
+                let itemsHtml = '';
+                calEvents.forEach(ev => {
+                    itemsHtml += `
+                        <div class="sched-item is-cal-event${ev.isHoliday ? ' is-holiday-event' : ''}">
+                            <span class="dot cal"></span>
+                            <span class="sched-time">全天</span>
+                            <span class="sched-title">${escapeHtml(ev.summary)}</span>
+                            <span class="sched-meta-right">世新行事曆</span>
+                        </div>
+                    `;
+                });
+
+                courses.forEach(({ course: c, range }) => {
+                    const color = getTrackColor(c.year);
+                    const dotStyle = c.required
+                        ? `background:${color};`
+                        : `background:#fff;border:2px solid ${color};`;
+                    const titleHtml = c.courseUrl
+                        ? `<a href="${escapeHtml(c.courseUrl)}" target="_blank" rel="noopener">${escapeHtml(c.name)}</a>`
+                        : escapeHtml(c.name);
+                    const holidaySuffix = isHolidayDay ? ' (放假)' : '';
+
+                    itemsHtml += `
+                        <div class="sched-item${isHolidayDay ? ' is-holiday-course' : ''}">
+                            <span class="dot" style="${dotStyle}"></span>
+                            <span class="sched-time">${range.startStr} - ${range.endStr}</span>
+                            <span class="sched-title">${titleHtml} <span class="sched-room" style="margin-left:6px;">${escapeHtml(c.room)}</span>${holidaySuffix}</span>
+                            <span class="sched-meta-right">
+                                <span>${escapeHtml(c.className)} · ${escapeHtml(c.teacher)}</span>
+                            </span>
+                        </div>
+                    `;
+                });
+
+                row.innerHTML = `
+                    <div class="sched-date-col">
+                        <span class="sched-day-num">${d.getDate()}</span>
+                        <div class="sched-date-meta">
+                            <span>${d.getMonth() + 1}月, 週${WEEKDAY_ZH[d.getDay()]}</span>
+                            ${wkTag}
+                        </div>
+                    </div>
+                    <div class="sched-items-col">${itemsHtml}</div>
+                `;
+                container.appendChild(row);
+            }
+
+            if (renderedDays === 0) {
+                container.innerHTML = '<div class="empty-state">此兩週區間內無課程或校方行事曆事件（可點上方 &lt; / &gt; 切換日期）</div>';
+            }
+        }
+
+        /* =========================================================
+           VIEW 3: Mon-Fri Week Timeline
+           ========================================================= */
+        function packMinuteLanes(dayCourseItems) {
+            const laneEnds = [];
+            const placed = dayCourseItems.map(item => {
+                let lane = laneEnds.findIndex(endMin => endMin <= item.range.startMin);
+                if (lane === -1) {
+                    lane = laneEnds.length;
+                    laneEnds.push(item.range.endMin);
+                } else {
+                    laneEnds[lane] = item.range.endMin;
+                }
+                return { ...item, lane };
+            });
+            return { items: placed, laneCount: Math.max(1, laneEnds.length) };
+        }
+
+        function renderWeekTimeline(mondayDate, filteredCourses) {
+            const wrap = document.getElementById('weekGridWrap');
+            wrap.innerHTML = '';
+
+            const totalHeight = (END_HOUR - START_HOUR) * HOUR_HEIGHT;
+            const todayIso = fmtDateISO(new Date());
+
+            const axisCol = document.createElement('div');
+            axisCol.className = 'week-axis-col';
+            let axisHtml = '<div class="week-axis-head">時間</div>';
+            for (let h = START_HOUR; h < END_HOUR; h++) {
+                axisHtml += `<div class="hour-label">${String(h).padStart(2, '0')}:00</div>`;
+            }
+            axisCol.innerHTML = axisHtml;
+            wrap.appendChild(axisCol);
+
+            const track = document.createElement('div');
+            track.className = 'week-days-track';
+
+            for (let i = 0; i < 5; i++) {
+                const d = addDays(mondayDate, i);
+                const iso = fmtDateISO(d);
+                const calEvents = getDayCalendarEvents(d);
+                const isHolidayDay = calEvents.some(e => e.isHoliday);
+                const courses = getCoursesForDate(d, filteredCourses);
+                const { items, laneCount } = packMinuteLanes(courses);
+
+                const col = document.createElement('div');
+                col.className = 'week-day-col';
+                col.style.minWidth = `${Math.max(220, laneCount * 210)}px`;
+
+                const allDaySummary = calEvents.length > 0 ? calEvents.map(e => e.summary).join(' · ') : '—';
+                const head = document.createElement('div');
+                head.className = `week-day-head${iso === todayIso ? ' is-today' : ''}`;
+                head.innerHTML = `
+                    <div class="week-day-head-top">
+                        <span>${d.getMonth() + 1}/${d.getDate()} 週${WEEKDAY_ZH[d.getDay()]}</span>
+                        <span style="font-family:var(--font-mono);font-size:11px;color:var(--ink-subtle);">${courses.length}</span>
+                    </div>
+                    <div class="week-day-allday${isHolidayDay ? ' holiday' : ''}" title="${escapeHtml(allDaySummary)}">${escapeHtml(allDaySummary)}</div>
+                `;
+                col.appendChild(head);
+
+                const canvas = document.createElement('div');
+                canvas.className = 'week-day-canvas';
+                canvas.style.height = `${totalHeight}px`;
+
+                for (let h = START_HOUR; h < END_HOUR; h++) {
+                    const line = document.createElement('div');
+                    line.className = 'hour-line';
+                    canvas.appendChild(line);
+                }
+
                 items.forEach(item => {
                     const c = item.course;
                     const block = document.createElement('article');
-                    block.className = `cal-block y${c.year || ''}${c.required ? ' required' : ''}`;
-
-                    const topPx = item.startIdx * slotHeight + 4;
-                    const heightPx = item.span * slotHeight - 8;
+                    block.className = `tl-block${c.required ? ' required' : ''}${isHolidayDay ? ' is-holiday-course' : ''}`;
+                    const topPx = ((item.range.startMin - START_HOUR * 60) / 60) * HOUR_HEIGHT + 2;
+                    const heightPx = Math.max(40, ((item.range.endMin - item.range.startMin) / 60) * HOUR_HEIGHT - 4);
                     const widthPct = 100 / laneCount;
 
                     block.style.top = `${topPx}px`;
                     block.style.height = `${heightPx}px`;
-                    block.style.left = `calc(${item.lane * widthPct}% + ${padX}px)`;
-                    block.style.width = `calc(${widthPct}% - ${padX + gapX}px)`;
+                    block.style.left = `calc(${item.lane * widthPct}% + 5px)`;
+                    block.style.width = `calc(${widthPct}% - 10px)`;
 
-                    const safeName = escapeHtml(c.name);
                     const titleHtml = c.courseUrl
-                        ? `<a href="${escapeHtml(c.courseUrl)}" target="_blank" rel="noopener" title="開啟校方課程大綱">${safeName}</a>`
-                        : safeName;
-                    const reqBadge = c.required ? '<span class="req-tag">必修</span>' : '';
-                    const { timeText, periodText } = formatCourseTimeRange(c);
-
+                        ? `<a href="${escapeHtml(c.courseUrl)}" target="_blank" rel="noopener">${escapeHtml(c.name)}</a>`
+                        : escapeHtml(c.name);
+                    const reqMark = c.required ? '<span class="tl-req-text">必修</span> · ' : '';
                     block.innerHTML = `
-                        <div class="cal-block-top">
-                            <div class="course-meta-top">
-                                <span class="badge">${escapeHtml(c.className)}</span>
-                                ${reqBadge}
-                            </div>
-                            <div class="course-name">${titleHtml}</div>
-                            <div class="cal-block-time">${escapeHtml(timeText || periodText)}</div>
+                        <div class="tl-row1">
+                            <span class="tl-title">${titleHtml} <span style="font-family:var(--font-mono);font-size:11px;font-weight:500;color:var(--ink-muted);margin-left:4px;">${escapeHtml(c.room)}</span></span>
+                            <span class="tl-time">${item.range.rangeLabel}</span>
                         </div>
-                        <div class="course-meta-bottom">
-                            <span class="teacher">${escapeHtml(c.teacher)}</span>
-                            <span class="classroom">${escapeHtml(c.room)}</span>
-                        </div>
+                        <div class="tl-row2">${reqMark}${escapeHtml(c.className)} · ${escapeHtml(c.teacher)}</div>
                     `;
-                    grid.appendChild(block);
+                    canvas.appendChild(block);
                 });
 
-                col.appendChild(grid);
-                daysTrack.appendChild(col);
-            });
-
-            board.appendChild(daysTrack);
-            updateScrollControlsVisibility();
-        }
-
-        function updateScrollControlsVisibility() {
-            const viewport = document.getElementById('weekCalendarViewport');
-            const controls = document.getElementById('weekScrollControls');
-            if (!viewport || !controls || currentViewMode !== 'week') return;
-            requestAnimationFrame(() => {
-                const hasOverflow = viewport.scrollWidth > viewport.clientWidth + 4;
-                controls.style.opacity = hasOverflow ? '1' : '0.35';
-            });
-        }
-
-        function renderAgendaView(filteredCourses) {
-            const container = document.getElementById('agendaView');
-            container.innerHTML = '';
-
-            if (filteredCourses.length === 0) {
-                container.innerHTML = '<div class="empty-state">目前篩選條件下無符合課程</div>';
-                return;
+                col.appendChild(canvas);
+                track.appendChild(col);
             }
 
-            DAY_META.forEach(dm => {
-                const dayCourses = filteredCourses
-                    .filter(c => c.day === dm.day)
-                    .map(c => ({ course: c, range: getCourseSlotRange(c) }))
-                    .filter(x => x.range)
-                    .sort((a, b) =>
-                        a.range.startIdx - b.range.startIdx ||
-                        a.range.endIdx - b.range.endIdx ||
-                        String(a.course.year || '').localeCompare(String(b.course.year || ''))
-                    );
-
-                const section = document.createElement('section');
-                section.className = 'agenda-day-section';
-                section.setAttribute('data-day-index', dm.day);
-
-                section.innerHTML = `
-                    <div class="agenda-day-header">
-                        <span class="agenda-day-title">${dm.full}</span>
-                        <span class="agenda-day-meta">${dayCourses.length} COURSES</span>
-                    </div>
-                `;
-
-                if (dayCourses.length === 0) {
-                    section.innerHTML += '<div class="empty-state" style="border:none;padding:20px;">當日無符合條件之課程</div>';
-                } else {
-                    // Group by continuous time range (startIdx-endIdx) so concurrent classrooms appear side-by-side
-                    const groups = [];
-                    dayCourses.forEach(item => {
-                        const key = `${item.range.startIdx}-${item.range.endIdx}`;
-                        let grp = groups.find(g => g.key === key);
-                        if (!grp) {
-                            grp = {
-                                key,
-                                startIdx: item.range.startIdx,
-                                endIdx: item.range.endIdx,
-                                ...formatCourseTimeRange(item.course),
-                                courses: []
-                            };
-                            groups.push(grp);
-                        }
-                        grp.courses.push(item.course);
-                    });
-
-                    groups.forEach(grp => {
-                        const row = document.createElement('div');
-                        row.className = 'agenda-time-group';
-                        row.setAttribute('data-day', dm.day);
-                        row.setAttribute('data-start-idx', grp.startIdx);
-                        row.setAttribute('data-end-idx', grp.endIdx);
-
-                        const timeCol = document.createElement('div');
-                        timeCol.className = 'agenda-time-col';
-                        timeCol.innerHTML = `
-                            <span class="agenda-time-range">${escapeHtml(grp.timeText)}</span>
-                            <span class="agenda-period-range">${escapeHtml(grp.periodText)}</span>
-                        `;
-
-                        const coursesCol = document.createElement('div');
-                        coursesCol.className = 'agenda-courses-col';
-
-                        grp.courses.forEach(c => {
-                            const card = document.createElement('article');
-                            card.className = `agenda-card y${c.year || ''}${c.required ? ' required' : ''}`;
-                            const safeName = escapeHtml(c.name);
-                            const titleHtml = c.courseUrl
-                                ? `<a href="${escapeHtml(c.courseUrl)}" target="_blank" rel="noopener" title="開啟校方課程大綱">${safeName}</a>`
-                                : safeName;
-                            const reqBadge = c.required ? '<span class="req-tag">必修</span>' : '';
-                            const noteHtml = c.note ? `<div class="agenda-card-note">${escapeHtml(c.note)}</div>` : '';
-
-                            card.innerHTML = `
-                                <div>
-                                    <div class="course-meta-top">
-                                        <span class="badge">${escapeHtml(c.className)}</span>
-                                        ${reqBadge}
-                                    </div>
-                                    <div class="course-name" style="margin-top:4px;">${titleHtml}</div>
-                                    ${noteHtml}
-                                </div>
-                                <div class="course-meta-bottom">
-                                    <span class="teacher">${escapeHtml(c.teacher)}</span>
-                                    <span class="classroom">${escapeHtml(c.room)}</span>
-                                </div>
-                            `;
-                            coursesCol.appendChild(card);
-                        });
-
-                        row.appendChild(timeCol);
-                        row.appendChild(coursesCol);
-                        section.appendChild(row);
-                    });
-                }
-
-                container.appendChild(section);
-            });
-
-            applyAgendaDayVisibility();
+            wrap.appendChild(track);
         }
 
-        function applyAgendaDayVisibility() {
-            const sections = document.querySelectorAll('.agenda-day-section');
-            sections.forEach(sec => {
-                const dayIdx = parseInt(sec.getAttribute('data-day-index'));
-                const hasCourses = sec.querySelectorAll('.agenda-card').length > 0;
-                const shouldShow = currentAgendaDayFilter === 'all'
-                    ? hasCourses
-                    : (dayIdx == currentAgendaDayFilter);
-                sec.classList.toggle('hidden-day', !shouldShow);
-            });
-        }
-
-        function highlightCurrentTime() {
-            if (!globalTimeSlots.length) return;
-
-            const now = new Date();
-            const currentDay = now.getDay();
-            const currentTimeVal = now.getHours() * 60 + now.getMinutes();
-
-            document.querySelectorAll('.current-time-slot').forEach(el => el.classList.remove('current-time-slot'));
-            document.querySelectorAll('.agenda-now-stamp').forEach(el => el.remove());
-
-            let activeIdx = -1;
-            globalTimeSlots.forEach((slot, idx) => {
-                const parts = slot.time.match(/(\d{1,2})/g);
-                if (parts && parts.length >= 4) {
-                    const startVal = parseInt(parts[0]) * 60 + parseInt(parts[1]);
-                    const endVal = parseInt(parts[2]) * 60 + parseInt(parts[3]);
-                    if (currentTimeVal >= startVal && currentTimeVal < endVal) {
-                        activeIdx = idx;
-                    }
-                }
-            });
-
-            if (activeIdx === -1) return;
-
-            // Highlight week-block slot row
-            document.querySelectorAll(`[data-slot-idx="${activeIdx}"]`).forEach(el => {
-                el.classList.add('current-time-slot');
-            });
-
-            // Highlight agenda group matching today + active slot
-            document.querySelectorAll('.agenda-time-group').forEach(row => {
-                const rowDay = parseInt(row.getAttribute('data-day'));
-                const sIdx = parseInt(row.getAttribute('data-start-idx'));
-                const eIdx = parseInt(row.getAttribute('data-end-idx'));
-                if (rowDay === currentDay && activeIdx >= sIdx && activeIdx <= eIdx) {
-                    row.classList.add('current-time-slot');
-                    const timeCol = row.querySelector('.agenda-time-col');
-                    if (timeCol) {
-                        const stamp = document.createElement('span');
-                        stamp.className = 'agenda-now-stamp';
-                        stamp.textContent = 'NOW';
-                        timeCol.appendChild(stamp);
-                    }
-                }
-            });
-        }
-
-        // --- Service Worker Registration ---
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
-                navigator.serviceWorker.register('./service-worker.js')
-                    .then(registration => {
-                        console.log('ServiceWorker registration successful with scope: ', registration.scope);
-                    })
-                    .catch(error => {
-                        console.log('ServiceWorker registration failed: ', error);
-                    });
+                navigator.serviceWorker.register('./service-worker.js').catch(() => {});
             });
         }
     </script>

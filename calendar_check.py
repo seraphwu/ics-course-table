@@ -299,11 +299,63 @@ def write_github_outputs(decision: Dict, github_output_path: str) -> None:
         f.write(f"reason={decision['reason']}\n")
 
 
+def export_calendar_events_json(events: List[Dict], semesters: List[Dict], output_path: str) -> Dict:
+    """產出供前端課表使用的精簡世新行事曆 JSON（涵蓋近年與未來學期）"""
+    sem_map: Dict[str, Dict] = {}
+    recent_sems = [s for s in semesters if s["start_date"].year >= 2025]
+
+    for s in recent_sems:
+        sd = s["start_date"]
+        ed = sd + dt.timedelta(days=125)  # 約 18 週
+        sem_map[s["semester_id"]] = {
+            "year": s["year"],
+            "semester": s["semester"],
+            "start_date": sd.isoformat(),
+            "end_date": ed.isoformat(),
+            "midterm": s["midterm"],
+            "final": s["final"],
+        }
+
+    # 依日期整理所有學期區間內的校方行事曆事件
+    by_date: Dict[str, List[Dict]] = {}
+    min_date = min((s["start_date"] for s in recent_sems), default=dt.date(2025, 8, 1)) - dt.timedelta(days=14)
+    max_date = max((s["start_date"] for s in recent_sems), default=dt.date(2027, 7, 31)) + dt.timedelta(days=140)
+
+    holiday_kws = ("放假", "停課", "補假", "調整放假", "國定假日", "春假", "清明", "中秋", "國慶", "元旦", "和平紀念日", "兒童節", "端午", "校慶補假")
+
+    for ev in events:
+        if ev["end"] < min_date or ev["start"] > max_date:
+            continue
+        is_holiday = any(k in ev["summary"] for k in holiday_kws)
+        cur = ev["start"]
+        while cur <= ev["end"]:
+            if min_date <= cur <= max_date:
+                d_str = cur.isoformat()
+                lst = by_date.setdefault(d_str, [])
+                if not any(x["summary"] == ev["summary"] for x in lst):
+                    lst.append({
+                        "summary": ev["summary"],
+                        "isHoliday": is_holiday,
+                    })
+            cur += dt.timedelta(days=1)
+
+    payload = {
+        "updated": dt.datetime.now(TZ_TAIPEI).isoformat(timespec="seconds"),
+        "semesters": sem_map,
+        "eventsByDate": dict(sorted(by_date.items())),
+    }
+    with open(output_path, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    return payload
+
+
 def main():
     parser = argparse.ArgumentParser(description="世新大學 Google 行事曆檢查與排程判斷")
     parser.add_argument("--date", help="模擬指定日期 (YYYY-MM-DD)，預設為台灣時間今日")
     parser.add_argument("--force", action="store_true", help="強制回傳 should_scrape=true")
     parser.add_argument("--list", action="store_true", help="列出行事曆中所有解析到的學期開學日")
+    parser.add_argument("--export-json", help="將近年學期與校方行事曆事件匯出為前端用 JSON (如 calendar_events.json)")
     parser.add_argument("--github-output", help="輸出結果到指定的 GITHUB_OUTPUT 檔案路徑")
     args = parser.parse_args()
 
@@ -315,6 +367,13 @@ def main():
     ics_text = fetch_ics_text()
     events = parse_ics_events(ics_text)
     semesters = extract_semesters(events)
+
+    if args.export_json:
+        payload = export_calendar_events_json(events, semesters, args.export_json)
+        print(
+            f"已匯出 {args.export_json}（{len(payload['semesters'])} 個學期，{len(payload['eventsByDate'])} 天有校方事件）",
+            file=sys.stderr,
+        )
 
     if args.list:
         for s in semesters:

@@ -1,0 +1,2609 @@
+{
+  "updated": "2026-12-20T01:38:13+08:00",
+  "semesters": {
+    "113-2": {
+      "year": "113",
+      "semester": "2",
+      "start_date": "2025-02-17",
+      "end_date": "2025-06-22",
+      "midterm": "2025-04-14 ~ 2025-04-14",
+      "final": "2025-05-26 ~ 2025-05-26"
+    },
+    "114-1": {
+      "year": "114",
+      "semester": "1",
+      "start_date": "2025-09-08",
+      "end_date": "2026-01-11",
+      "midterm": "2025-10-27 ~ 2025-10-27",
+      "final": "2025-12-15 ~ 2025-12-15"
+    },
+    "114-2": {
+      "year": "114",
+      "semester": "2",
+      "start_date": "2026-02-23",
+      "end_date": "2026-06-28",
+      "midterm": "2026-04-13 ~ 2026-04-13",
+      "final": "2026-05-29 ~ 2026-05-29"
+    },
+    "115-1": {
+      "year": "115",
+      "semester": "1",
+      "start_date": "2026-09-14",
+      "end_date": "2027-01-17",
+      "midterm": "2026-11-02 ~ 2026-11-08",
+      "final": "2026-12-21 ~ 2026-12-21"
+    },
+    "115-2": {
+      "year": "115",
+      "semester": "2",
+      "start_date": "2027-02-22",
+      "end_date": "2027-06-27",
+      "midterm": "2027-04-12 ~ 2027-04-18",
+      "final": "2027-05-31 ~ 2027-05-31"
+    }
+  },
+  "eventsByDate": {
+    "2025-02-03": [
+      {
+        "summary": "(23-3日)農曆春節放假、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2025-02-08": [
+      {
+        "summary": "(8日)行政人員補班(1月27日小年夜彈性放假)",
+        "isHoliday": true
+      }
+    ],
+    "2025-02-10": [
+      {
+        "summary": "(10日)恢復一般上班時間",
+        "isHoliday": false
+      }
+    ],
+    "2025-02-12": [
+      {
+        "summary": "(12日)註冊繳費截止日",
+        "isHoliday": false
+      }
+    ],
+    "2025-02-14": [
+      {
+        "summary": "(14日)全校導師暨專任教師會議",
+        "isHoliday": false
+      },
+      {
+        "summary": "(14日)學雜費減免、就學貸款申請及收件截止",
+        "isHoliday": false
+      }
+    ],
+    "2025-02-17": [
+      {
+        "summary": "(17日)開學日，正式上課",
+        "isHoliday": false
+      }
+    ],
+    "2025-02-28": [
+      {
+        "summary": "(28日)和平紀念日放假一天、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2025-03-03": [
+      {
+        "summary": "(3-12日)轉系所申請",
+        "isHoliday": false
+      },
+      {
+        "summary": "(3日)學生團體保險加退保截止日",
+        "isHoliday": false
+      }
+    ],
+    "2025-03-04": [
+      {
+        "summary": "(3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2025-03-05": [
+      {
+        "summary": "(3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2025-03-06": [
+      {
+        "summary": "(3-12日)轉系所申請",
+        "isHoliday": false
+      },
+      {
+        "summary": "(6日)校課程委員會會議、教務會議",
+        "isHoliday": false
+      }
+    ],
+    "2025-03-07": [
+      {
+        "summary": "(3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2025-03-08": [
+      {
+        "summary": "(3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2025-03-09": [
+      {
+        "summary": "(3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2025-03-10": [
+      {
+        "summary": "(3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2025-03-11": [
+      {
+        "summary": "(3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2025-03-12": [
+      {
+        "summary": "(3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2025-03-17": [
+      {
+        "summary": "(17日)期初暨期中教學建議調查開始",
+        "isHoliday": false
+      }
+    ],
+    "2025-03-27": [
+      {
+        "summary": "(27日)轉系所學生核定名單公告",
+        "isHoliday": false
+      }
+    ],
+    "2025-04-01": [
+      {
+        "summary": "(1-5日)世新週停課",
+        "isHoliday": true
+      },
+      {
+        "summary": "(1-6日)圖書館休館",
+        "isHoliday": false
+      },
+      {
+        "summary": "(1日)舍我紀念日停課一天",
+        "isHoliday": true
+      }
+    ],
+    "2025-04-02": [
+      {
+        "summary": "(1-5日)世新週停課",
+        "isHoliday": true
+      },
+      {
+        "summary": "(1-6日)圖書館休館",
+        "isHoliday": false
+      }
+    ],
+    "2025-04-03": [
+      {
+        "summary": "(1-5日)世新週停課",
+        "isHoliday": true
+      },
+      {
+        "summary": "(1-6日)圖書館休館",
+        "isHoliday": false
+      },
+      {
+        "summary": "(3日)兒童節與民族掃墓節同一日補假",
+        "isHoliday": true
+      }
+    ],
+    "2025-04-04": [
+      {
+        "summary": "(1-5日)世新週停課",
+        "isHoliday": true
+      },
+      {
+        "summary": "(1-6日)圖書館休館",
+        "isHoliday": false
+      },
+      {
+        "summary": "(4日)兒童節、民族掃墓節放假",
+        "isHoliday": true
+      }
+    ],
+    "2025-04-05": [
+      {
+        "summary": "(1-5日)世新週停課",
+        "isHoliday": true
+      },
+      {
+        "summary": "(1-6日)圖書館休館",
+        "isHoliday": false
+      }
+    ],
+    "2025-04-06": [
+      {
+        "summary": "(1-6日)圖書館休館",
+        "isHoliday": false
+      }
+    ],
+    "2025-04-07": [
+      {
+        "summary": "(7-18日)輔系、雙主修、學分學程申請",
+        "isHoliday": false
+      },
+      {
+        "summary": "(7日)授課教師上網登錄學生學習期中關懷開始",
+        "isHoliday": false
+      }
+    ],
+    "2025-04-08": [
+      {
+        "summary": "(7-18日)輔系、雙主修、學分學程申請",
+        "isHoliday": false
+      }
+    ],
+    "2025-04-09": [
+      {
+        "summary": "(7-18日)輔系、雙主修、學分學程申請",
+        "isHoliday": false
+      }
+    ],
+    "2025-04-10": [
+      {
+        "summary": "(7-18日)輔系、雙主修、學分學程申請",
+        "isHoliday": false
+      }
+    ],
+    "2025-04-11": [
+      {
+        "summary": "(7-18日)輔系、雙主修、學分學程申請",
+        "isHoliday": false
+      }
+    ],
+    "2025-04-12": [
+      {
+        "summary": "(7-18日)輔系、雙主修、學分學程申請",
+        "isHoliday": false
+      }
+    ],
+    "2025-04-13": [
+      {
+        "summary": "(7-18日)輔系、雙主修、學分學程申請",
+        "isHoliday": false
+      }
+    ],
+    "2025-04-14": [
+      {
+        "summary": "(14-20日)各學制期中考",
+        "isHoliday": false
+      },
+      {
+        "summary": "(7-18日)輔系、雙主修、學分學程申請",
+        "isHoliday": false
+      }
+    ],
+    "2025-04-15": [
+      {
+        "summary": "(14-20日)各學制期中考",
+        "isHoliday": false
+      },
+      {
+        "summary": "(7-18日)輔系、雙主修、學分學程申請",
+        "isHoliday": false
+      }
+    ],
+    "2025-04-16": [
+      {
+        "summary": "(14-20日)各學制期中考",
+        "isHoliday": false
+      },
+      {
+        "summary": "(7-18日)輔系、雙主修、學分學程申請",
+        "isHoliday": false
+      }
+    ],
+    "2025-04-17": [
+      {
+        "summary": "(14-20日)各學制期中考",
+        "isHoliday": false
+      },
+      {
+        "summary": "(7-18日)輔系、雙主修、學分學程申請",
+        "isHoliday": false
+      }
+    ],
+    "2025-04-18": [
+      {
+        "summary": "(14-20日)各學制期中考",
+        "isHoliday": false
+      },
+      {
+        "summary": "(7-18日)輔系、雙主修、學分學程申請",
+        "isHoliday": false
+      }
+    ],
+    "2025-04-19": [
+      {
+        "summary": "(14-20日)各學制期中考",
+        "isHoliday": false
+      }
+    ],
+    "2025-04-20": [
+      {
+        "summary": "(14-20日)各學制期中考",
+        "isHoliday": false
+      }
+    ],
+    "2025-04-21": [
+      {
+        "summary": "(21日)各學制辦理停修課程開始",
+        "isHoliday": false
+      }
+    ],
+    "2025-04-23": [
+      {
+        "summary": "(23日)學生班級幹部座談會",
+        "isHoliday": false
+      }
+    ],
+    "2025-04-25": [
+      {
+        "summary": "(25日)期初暨期中教學建議調查結束、授課教師上網登錄學生學習期中關懷截止",
+        "isHoliday": false
+      }
+    ],
+    "2025-04-28": [
+      {
+        "summary": "(28日)輔系、雙主修、學分學程學生核定名單公告",
+        "isHoliday": false
+      }
+    ],
+    "2025-04-30": [
+      {
+        "summary": "(30日)研究生申請學位考試結束",
+        "isHoliday": false
+      }
+    ],
+    "2025-05-05": [
+      {
+        "summary": "(5日)各學制辦理停修課程結束",
+        "isHoliday": false
+      }
+    ],
+    "2025-05-19": [
+      {
+        "summary": "(19日)學生公假申請截止",
+        "isHoliday": false
+      },
+      {
+        "summary": "(19日)期末教學意見調查開始",
+        "isHoliday": false
+      }
+    ],
+    "2025-05-24": [
+      {
+        "summary": "(24-25日)畢業典禮(待畢業典禮籌備會決議後確認)、進修學制照常上課",
+        "isHoliday": false
+      }
+    ],
+    "2025-05-25": [
+      {
+        "summary": "(24-25日)畢業典禮、進修學制照常上課",
+        "isHoliday": false
+      }
+    ],
+    "2025-05-26": [
+      {
+        "summary": "(26日)各學制學生查詢列印期末考試考場座次開始",
+        "isHoliday": false
+      }
+    ],
+    "2025-05-29": [
+      {
+        "summary": "(29日)學生獎懲申請截止",
+        "isHoliday": false
+      },
+      {
+        "summary": "(29日)校課程委員會會議、教務會議",
+        "isHoliday": false
+      }
+    ],
+    "2025-05-30": [
+      {
+        "summary": "(30-1日)圖書館休館",
+        "isHoliday": false
+      },
+      {
+        "summary": "(30日)端午節遇假日補假",
+        "isHoliday": true
+      }
+    ],
+    "2025-05-31": [
+      {
+        "summary": "(30-1日)圖書館休館",
+        "isHoliday": false
+      },
+      {
+        "summary": "(31日)端午節放假一天",
+        "isHoliday": true
+      }
+    ],
+    "2025-06-01": [
+      {
+        "summary": "(30-1日)圖書館休館",
+        "isHoliday": false
+      }
+    ],
+    "2025-06-02": [
+      {
+        "summary": "(2-8日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2025-06-03": [
+      {
+        "summary": "(2-8日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2025-06-04": [
+      {
+        "summary": "(2-8日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2025-06-05": [
+      {
+        "summary": "(2-8日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2025-06-06": [
+      {
+        "summary": "(2-8日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2025-06-07": [
+      {
+        "summary": "(2-8日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2025-06-08": [
+      {
+        "summary": "(2-8日)各學制期末考試",
+        "isHoliday": false
+      },
+      {
+        "summary": "(8日)各學制學生查詢列印期末考試考場座次結束",
+        "isHoliday": false
+      }
+    ],
+    "2025-06-09": [
+      {
+        "summary": "(9-22日)教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2025-06-10": [
+      {
+        "summary": "(9-22日)教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2025-06-11": [
+      {
+        "summary": "(9-22日)教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2025-06-12": [
+      {
+        "summary": "(9-22日)教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2025-06-13": [
+      {
+        "summary": "(9-22日)教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2025-06-14": [
+      {
+        "summary": "(9-22日)教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2025-06-15": [
+      {
+        "summary": "(9-22日)教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2025-06-16": [
+      {
+        "summary": "(16日)暑修申請開始",
+        "isHoliday": false
+      },
+      {
+        "summary": "(9-22日)教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2025-06-17": [
+      {
+        "summary": "(9-22日)教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2025-06-18": [
+      {
+        "summary": "(9-22日)教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2025-06-19": [
+      {
+        "summary": "(9-22日)教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2025-06-20": [
+      {
+        "summary": "(9-22日)教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2025-06-21": [
+      {
+        "summary": "(9-22日)教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2025-06-22": [
+      {
+        "summary": "(9-22日)教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2025-06-23": [
+      {
+        "summary": "(23日)暑假調整上班時間開始",
+        "isHoliday": false
+      }
+    ],
+    "2025-06-26": [
+      {
+        "summary": "(26日)學士班學期成績提交截止",
+        "isHoliday": false
+      }
+    ],
+    "2025-06-27": [
+      {
+        "summary": "(27日)學期成績公告",
+        "isHoliday": false
+      }
+    ],
+    "2025-07-31": [
+      {
+        "summary": "(31日)一一三學年度第二學期結束",
+        "isHoliday": false
+      },
+      {
+        "summary": "(31日)研究生學位考試結束(含論文定稿)",
+        "isHoliday": false
+      }
+    ],
+    "2025-08-01": [
+      {
+        "summary": "(1日)一一四學年度第一學期開始",
+        "isHoliday": false
+      }
+    ],
+    "2025-08-29": [
+      {
+        "summary": "(29日)學雜費減免、就學貸款申請收件截止",
+        "isHoliday": false
+      }
+    ],
+    "2025-09-01": [
+      {
+        "summary": "(1日)宿舍消防演練",
+        "isHoliday": false
+      },
+      {
+        "summary": "(1日)恢復一般上班時間",
+        "isHoliday": false
+      }
+    ],
+    "2025-09-03": [
+      {
+        "summary": "(3-4日)新生始業、新生健康檢查",
+        "isHoliday": false
+      },
+      {
+        "summary": "(3日)註冊繳費截止日",
+        "isHoliday": false
+      }
+    ],
+    "2025-09-04": [
+      {
+        "summary": "(3-4日)新生始業、新生健康檢查",
+        "isHoliday": false
+      }
+    ],
+    "2025-09-05": [
+      {
+        "summary": "(5日)全校導師暨專任教師會議",
+        "isHoliday": false
+      }
+    ],
+    "2025-09-08": [
+      {
+        "summary": "(8日)開學日，正式上課",
+        "isHoliday": false
+      }
+    ],
+    "2025-09-10": [
+      {
+        "summary": "( 10-11日) 在校生健康檢查",
+        "isHoliday": false
+      }
+    ],
+    "2025-09-11": [
+      {
+        "summary": "( 10-11日) 在校生健康檢查",
+        "isHoliday": false
+      }
+    ],
+    "2025-09-18": [
+      {
+        "summary": "( 18日)全校實施地震避難演練",
+        "isHoliday": false
+      }
+    ],
+    "2025-09-22": [
+      {
+        "summary": "( 22日)學生團體保險加退保截止日",
+        "isHoliday": false
+      }
+    ],
+    "2025-09-25": [
+      {
+        "summary": "( 25日)校課程委員會會議、教務會議",
+        "isHoliday": false
+      }
+    ],
+    "2025-09-28": [
+      {
+        "summary": "(28-29日)圖書館休館",
+        "isHoliday": false
+      },
+      {
+        "summary": "(28日) 孔子誕辰紀念日/教師節放假一天",
+        "isHoliday": true
+      }
+    ],
+    "2025-09-29": [
+      {
+        "summary": "(29日) 孔子誕辰紀念日/教師節遇假日補假",
+        "isHoliday": true
+      }
+    ],
+    "2025-10-04": [
+      {
+        "summary": "(4- 6日)圖書館休館",
+        "isHoliday": false
+      }
+    ],
+    "2025-10-05": [
+      {
+        "summary": "(4- 6日)圖書館休館",
+        "isHoliday": false
+      }
+    ],
+    "2025-10-06": [
+      {
+        "summary": "( 6日)中秋節放假一天",
+        "isHoliday": true
+      },
+      {
+        "summary": "(4- 6日)圖書館休館",
+        "isHoliday": false
+      }
+    ],
+    "2025-10-07": [
+      {
+        "summary": "( 7日)期初暨期中教學建議調查開始",
+        "isHoliday": false
+      }
+    ],
+    "2025-10-10": [
+      {
+        "summary": "( 10日)國慶日放假一天、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2025-10-15": [
+      {
+        "summary": "( 15日)校慶",
+        "isHoliday": false
+      }
+    ],
+    "2025-10-24": [
+      {
+        "summary": "( 24日) 臺灣光復暨金門古寧頭大捷紀念日遇假日補假",
+        "isHoliday": true
+      },
+      {
+        "summary": "(24-25日)圖書館休館",
+        "isHoliday": false
+      }
+    ],
+    "2025-10-25": [
+      {
+        "summary": "( 25日) 臺灣光復暨金門古寧頭大捷紀念日放假一天",
+        "isHoliday": true
+      }
+    ],
+    "2025-10-27": [
+      {
+        "summary": "( 27-2日)各學制期中考",
+        "isHoliday": false
+      },
+      {
+        "summary": "( 27日)授課教師上網登錄學生學習期中關懷開始",
+        "isHoliday": false
+      }
+    ],
+    "2025-10-28": [
+      {
+        "summary": "( 27-2日)各學制期中考",
+        "isHoliday": false
+      }
+    ],
+    "2025-10-29": [
+      {
+        "summary": "( 27-2日)各學制期中考",
+        "isHoliday": false
+      }
+    ],
+    "2025-10-30": [
+      {
+        "summary": "( 27-2日)各學制期中考",
+        "isHoliday": false
+      }
+    ],
+    "2025-10-31": [
+      {
+        "summary": "( 27-2日)各學制期中考",
+        "isHoliday": false
+      }
+    ],
+    "2025-11-01": [
+      {
+        "summary": "( 27-2日)各學制期中考",
+        "isHoliday": false
+      }
+    ],
+    "2025-11-02": [
+      {
+        "summary": "( 27-2日)各學制期中考",
+        "isHoliday": false
+      }
+    ],
+    "2025-11-03": [
+      {
+        "summary": "( 3日)各學制辦理停修課程開始",
+        "isHoliday": false
+      }
+    ],
+    "2025-11-12": [
+      {
+        "summary": "( 12日)校週會",
+        "isHoliday": false
+      }
+    ],
+    "2025-11-14": [
+      {
+        "summary": "( 14日)期初暨期中教學建議調查結束、 　　　授課教師上網登錄學生學習期中關懷截止",
+        "isHoliday": false
+      }
+    ],
+    "2025-11-17": [
+      {
+        "summary": "( 17日)辦理停修課程結束",
+        "isHoliday": false
+      }
+    ],
+    "2025-11-28": [
+      {
+        "summary": "( 28日)研究生申請學位考試結束",
+        "isHoliday": false
+      }
+    ],
+    "2025-12-04": [
+      {
+        "summary": "( 4日)校課程委員會會議、教務會議",
+        "isHoliday": false
+      }
+    ],
+    "2025-12-08": [
+      {
+        "summary": "( 8日)學生公假申請截止",
+        "isHoliday": false
+      }
+    ],
+    "2025-12-15": [
+      {
+        "summary": "( 15日)各學制學生查詢列印期末考試考場座次開始",
+        "isHoliday": false
+      },
+      {
+        "summary": "( 15日)期末教學意見調查開始",
+        "isHoliday": false
+      }
+    ],
+    "2025-12-19": [
+      {
+        "summary": "( 19日)學生獎懲申請截止",
+        "isHoliday": false
+      }
+    ],
+    "2025-12-22": [
+      {
+        "summary": "( 22-28日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2025-12-23": [
+      {
+        "summary": "( 22-28日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2025-12-24": [
+      {
+        "summary": "( 22-28日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2025-12-25": [
+      {
+        "summary": "( 22-28日)各學制期末考試",
+        "isHoliday": false
+      },
+      {
+        "summary": "25日)行憲紀念日放假一天、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2025-12-26": [
+      {
+        "summary": "( 22-28日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2025-12-27": [
+      {
+        "summary": "( 22-28日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2025-12-28": [
+      {
+        "summary": "( 22-28日)各學制期末考試",
+        "isHoliday": false
+      },
+      {
+        "summary": "( 28日)各學制學生查詢列印期末考試考場座次結束",
+        "isHoliday": false
+      }
+    ],
+    "2025-12-29": [
+      {
+        "summary": "( 29-11日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2025-12-30": [
+      {
+        "summary": "( 29-11日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2025-12-31": [
+      {
+        "summary": "( 29-11日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2026-01-01": [
+      {
+        "summary": "( 1日)開國紀念日放假一天、圖書館休館",
+        "isHoliday": true
+      },
+      {
+        "summary": "( 29-11日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2026-01-02": [
+      {
+        "summary": "( 29-11日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2026-01-03": [
+      {
+        "summary": "( 29-11日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2026-01-04": [
+      {
+        "summary": "( 29-11日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2026-01-05": [
+      {
+        "summary": "( 29-11日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2026-01-06": [
+      {
+        "summary": "( 29-11日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2026-01-07": [
+      {
+        "summary": "( 29-11日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2026-01-08": [
+      {
+        "summary": "( 29-11日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2026-01-09": [
+      {
+        "summary": "( 29-11日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2026-01-10": [
+      {
+        "summary": "( 29-11日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2026-01-11": [
+      {
+        "summary": "( 29-11日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2026-01-12": [
+      {
+        "summary": "( 12日)寒假調整上班時間開始",
+        "isHoliday": false
+      }
+    ],
+    "2026-01-15": [
+      {
+        "summary": "( 15日)學士班學期成績提交截止",
+        "isHoliday": false
+      }
+    ],
+    "2026-01-16": [
+      {
+        "summary": "(16日)學期成績公告",
+        "isHoliday": false
+      }
+    ],
+    "2026-01-31": [
+      {
+        "summary": "( 31日)一一四學年度第一學期結束",
+        "isHoliday": false
+      }
+    ],
+    "2026-02-01": [
+      {
+        "summary": "( 1日)一一四學年度第二學期開始",
+        "isHoliday": false
+      }
+    ],
+    "2026-02-09": [
+      {
+        "summary": "( 9-20日)農曆春節放假、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2026-02-10": [
+      {
+        "summary": "( 9-20日)農曆春節放假、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2026-02-11": [
+      {
+        "summary": "( 9-20日)農曆春節放假、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2026-02-12": [
+      {
+        "summary": "( 9-20日)農曆春節放假、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2026-02-13": [
+      {
+        "summary": "( 9-20日)農曆春節放假、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2026-02-14": [
+      {
+        "summary": "( 9-20日)農曆春節放假、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2026-02-15": [
+      {
+        "summary": "( 9-20日)農曆春節放假、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2026-02-16": [
+      {
+        "summary": "( 16日）除夕",
+        "isHoliday": false
+      },
+      {
+        "summary": "( 9-20日)農曆春節放假、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2026-02-17": [
+      {
+        "summary": "( 9-20日)農曆春節放假、圖書館休館",
+        "isHoliday": true
+      },
+      {
+        "summary": "（17日）春節",
+        "isHoliday": false
+      }
+    ],
+    "2026-02-18": [
+      {
+        "summary": "( 18日)註冊繳費截止日",
+        "isHoliday": false
+      },
+      {
+        "summary": "( 9-20日)農曆春節放假、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2026-02-19": [
+      {
+        "summary": "( 9-20日)農曆春節放假、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2026-02-20": [
+      {
+        "summary": "( 9-20日)農曆春節放假、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2026-02-21": [
+      {
+        "summary": "( 21日)全校導師暨專任教師會議",
+        "isHoliday": false
+      },
+      {
+        "summary": "( 21日)恢復一般上班時間,行政人員調整上班 (2月9日調整放假)",
+        "isHoliday": true
+      }
+    ],
+    "2026-02-23": [
+      {
+        "summary": "( 23日)學雜費減免、就學貸款申請收件截止",
+        "isHoliday": false
+      },
+      {
+        "summary": "( 23日)開學日，正式上課",
+        "isHoliday": false
+      }
+    ],
+    "2026-02-27": [
+      {
+        "summary": "( 27日) 和平紀念日遇假日補休",
+        "isHoliday": true
+      },
+      {
+        "summary": "（27-28日)圖書館休館",
+        "isHoliday": false
+      }
+    ],
+    "2026-02-28": [
+      {
+        "summary": "( 28日)和平紀念日放假一天",
+        "isHoliday": true
+      },
+      {
+        "summary": "（27-28日)圖書館休館",
+        "isHoliday": false
+      }
+    ],
+    "2026-03-03": [
+      {
+        "summary": "( 3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2026-03-04": [
+      {
+        "summary": "( 3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2026-03-05": [
+      {
+        "summary": "( 3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2026-03-06": [
+      {
+        "summary": "( 3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2026-03-07": [
+      {
+        "summary": "( 3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2026-03-08": [
+      {
+        "summary": "( 3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2026-03-09": [
+      {
+        "summary": "( 3-12日)轉系所申請",
+        "isHoliday": false
+      },
+      {
+        "summary": "( 9日)學生團體保險加退保截止日",
+        "isHoliday": false
+      }
+    ],
+    "2026-03-10": [
+      {
+        "summary": "( 3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2026-03-11": [
+      {
+        "summary": "( 3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2026-03-12": [
+      {
+        "summary": "( 12日) 校課程委員會會議、教務會議",
+        "isHoliday": false
+      },
+      {
+        "summary": "( 3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2026-03-23": [
+      {
+        "summary": "( 23日)期初暨期中教學建議調查開始",
+        "isHoliday": false
+      }
+    ],
+    "2026-03-30": [
+      {
+        "summary": "( 30日)轉系所學生核定名單公告",
+        "isHoliday": false
+      }
+    ],
+    "2026-04-01": [
+      {
+        "summary": "( 1-5日)世新週停課、圖書館休館",
+        "isHoliday": true
+      },
+      {
+        "summary": "( 1日)舍我紀念日停課一天",
+        "isHoliday": true
+      }
+    ],
+    "2026-04-02": [
+      {
+        "summary": "( 1-5日)世新週停課、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2026-04-03": [
+      {
+        "summary": "( 1-5日)世新週停課、圖書館休館",
+        "isHoliday": true
+      },
+      {
+        "summary": "( 3日）兒童節遇假日補假",
+        "isHoliday": true
+      }
+    ],
+    "2026-04-04": [
+      {
+        "summary": "( 1-5日)世新週停課、圖書館休館",
+        "isHoliday": true
+      },
+      {
+        "summary": "( 4日）兒童節放假一天",
+        "isHoliday": true
+      }
+    ],
+    "2026-04-05": [
+      {
+        "summary": "( 1-5日)世新週停課、圖書館休館",
+        "isHoliday": true
+      },
+      {
+        "summary": "( 5日）民族掃墓節放假一天",
+        "isHoliday": true
+      }
+    ],
+    "2026-04-06": [
+      {
+        "summary": "( 6-17日)輔系、雙主修、學分學程申請",
+        "isHoliday": false
+      },
+      {
+        "summary": "( 6日)授課教師上網登錄學生學習期中關懷開始",
+        "isHoliday": false
+      },
+      {
+        "summary": "( 6日）民族掃墓節遇假日補假、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2026-04-07": [
+      {
+        "summary": "( 6-17日)輔系、雙主修、學分學程申請",
+        "isHoliday": false
+      }
+    ],
+    "2026-04-08": [
+      {
+        "summary": "( 6-17日)輔系、雙主修、學分學程申請",
+        "isHoliday": false
+      }
+    ],
+    "2026-04-09": [
+      {
+        "summary": "( 6-17日)輔系、雙主修、學分學程申請",
+        "isHoliday": false
+      }
+    ],
+    "2026-04-10": [
+      {
+        "summary": "( 6-17日)輔系、雙主修、學分學程申請",
+        "isHoliday": false
+      }
+    ],
+    "2026-04-11": [
+      {
+        "summary": "( 6-17日)輔系、雙主修、學分學程申請",
+        "isHoliday": false
+      }
+    ],
+    "2026-04-12": [
+      {
+        "summary": "( 6-17日)輔系、雙主修、學分學程申請",
+        "isHoliday": false
+      }
+    ],
+    "2026-04-13": [
+      {
+        "summary": "( 6-17日)輔系、雙主修、學分學程申請",
+        "isHoliday": false
+      },
+      {
+        "summary": "(13-19日)各學制期中考",
+        "isHoliday": false
+      }
+    ],
+    "2026-04-14": [
+      {
+        "summary": "( 6-17日)輔系、雙主修、學分學程申請",
+        "isHoliday": false
+      },
+      {
+        "summary": "(13-19日)各學制期中考",
+        "isHoliday": false
+      }
+    ],
+    "2026-04-15": [
+      {
+        "summary": "( 6-17日)輔系、雙主修、學分學程申請",
+        "isHoliday": false
+      },
+      {
+        "summary": "(13-19日)各學制期中考",
+        "isHoliday": false
+      }
+    ],
+    "2026-04-16": [
+      {
+        "summary": "( 6-17日)輔系、雙主修、學分學程申請",
+        "isHoliday": false
+      },
+      {
+        "summary": "(13-19日)各學制期中考",
+        "isHoliday": false
+      }
+    ],
+    "2026-04-17": [
+      {
+        "summary": "( 6-17日)輔系、雙主修、學分學程申請",
+        "isHoliday": false
+      },
+      {
+        "summary": "(13-19日)各學制期中考",
+        "isHoliday": false
+      }
+    ],
+    "2026-04-18": [
+      {
+        "summary": "(13-19日)各學制期中考",
+        "isHoliday": false
+      }
+    ],
+    "2026-04-19": [
+      {
+        "summary": "(13-19日)各學制期中考",
+        "isHoliday": false
+      }
+    ],
+    "2026-04-20": [
+      {
+        "summary": "(20日)各學制辦理停修課程開始",
+        "isHoliday": false
+      }
+    ],
+    "2026-04-27": [
+      {
+        "summary": "( 27日)輔系、雙主修、學分學程學生核定名單公告",
+        "isHoliday": false
+      }
+    ],
+    "2026-04-29": [
+      {
+        "summary": "( 29日)學生班級幹部座談會",
+        "isHoliday": false
+      }
+    ],
+    "2026-04-30": [
+      {
+        "summary": "( 30日)期初暨期中教學建議調查結束、授課教師上網登錄學生學習期中關懷截止",
+        "isHoliday": false
+      },
+      {
+        "summary": "( 30日)研究生申請學位考試結束",
+        "isHoliday": false
+      }
+    ],
+    "2026-05-01": [
+      {
+        "summary": "( 1日) 勞動節放假一天、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2026-05-04": [
+      {
+        "summary": "( 4日)各學制辦理停修課程結束",
+        "isHoliday": false
+      }
+    ],
+    "2026-05-25": [
+      {
+        "summary": "( 25日)學生公假申請截止",
+        "isHoliday": false
+      }
+    ],
+    "2026-05-28": [
+      {
+        "summary": "( 28日)校課程委員會會議、教務會議",
+        "isHoliday": false
+      }
+    ],
+    "2026-05-29": [
+      {
+        "summary": "( 29日)各學制學生查詢列印期末考試考場座次開始",
+        "isHoliday": false
+      },
+      {
+        "summary": "( 29日)學生獎懲申請截止",
+        "isHoliday": false
+      }
+    ],
+    "2026-05-30": [
+      {
+        "summary": "( 30-31日)畢業典禮、進修學制照常上課",
+        "isHoliday": false
+      }
+    ],
+    "2026-05-31": [
+      {
+        "summary": "( 30-31日)畢業典禮、進修學制照常上課",
+        "isHoliday": false
+      }
+    ],
+    "2026-06-01": [
+      {
+        "summary": "( 1日)期末教學意見調查開始",
+        "isHoliday": false
+      }
+    ],
+    "2026-06-02": [
+      {
+        "summary": "( 2日)暑修申請開始",
+        "isHoliday": false
+      }
+    ],
+    "2026-06-06": [
+      {
+        "summary": "(6日)畢業典禮、進修學制照常上課",
+        "isHoliday": false
+      }
+    ],
+    "2026-06-08": [
+      {
+        "summary": "( 8-14日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2026-06-09": [
+      {
+        "summary": "( 8-14日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2026-06-10": [
+      {
+        "summary": "( 8-14日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2026-06-11": [
+      {
+        "summary": "( 8-14日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2026-06-12": [
+      {
+        "summary": "( 8-14日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2026-06-13": [
+      {
+        "summary": "( 8-14日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2026-06-14": [
+      {
+        "summary": "( 14日)各學制學生查詢列印期末考試考場座次結束",
+        "isHoliday": false
+      },
+      {
+        "summary": "( 8-14日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2026-06-15": [
+      {
+        "summary": "( 15-28日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2026-06-16": [
+      {
+        "summary": "( 15-28日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2026-06-17": [
+      {
+        "summary": "( 15-28日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2026-06-18": [
+      {
+        "summary": "( 15-28日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2026-06-19": [
+      {
+        "summary": "( 15-28日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      },
+      {
+        "summary": "( 19日)端午節放假一天",
+        "isHoliday": true
+      },
+      {
+        "summary": "(19-21日)圖書館休館",
+        "isHoliday": false
+      }
+    ],
+    "2026-06-20": [
+      {
+        "summary": "( 15-28日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      },
+      {
+        "summary": "(19-21日)圖書館休館",
+        "isHoliday": false
+      }
+    ],
+    "2026-06-21": [
+      {
+        "summary": "( 15-28日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      },
+      {
+        "summary": "(19-21日)圖書館休館",
+        "isHoliday": false
+      }
+    ],
+    "2026-06-22": [
+      {
+        "summary": "( 15-28日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      },
+      {
+        "summary": "( 22日)暑假調整上班時間開始",
+        "isHoliday": false
+      }
+    ],
+    "2026-06-23": [
+      {
+        "summary": "( 15-28日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2026-06-24": [
+      {
+        "summary": "( 15-28日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2026-06-25": [
+      {
+        "summary": "( 15-28日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2026-06-26": [
+      {
+        "summary": "( 15-28日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2026-06-27": [
+      {
+        "summary": "( 15-28日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2026-06-28": [
+      {
+        "summary": "( 15-28日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2026-07-02": [
+      {
+        "summary": "( 2日)學士班學期成績提交截止",
+        "isHoliday": false
+      }
+    ],
+    "2026-07-03": [
+      {
+        "summary": "( 3日)學期成績公告",
+        "isHoliday": false
+      }
+    ],
+    "2026-07-31": [
+      {
+        "summary": "( 31日)研究生學位考試結束：一一四學年度第二學期結束",
+        "isHoliday": false
+      }
+    ],
+    "2026-08-01": [
+      {
+        "summary": "(1日)一一五學年度第一學期開始",
+        "isHoliday": false
+      }
+    ],
+    "2026-08-28": [
+      {
+        "summary": "(28日)學雜費減免、就學貸款申請收件截止",
+        "isHoliday": false
+      }
+    ],
+    "2026-09-07": [
+      {
+        "summary": "(7日)恢復一般上班時間",
+        "isHoliday": false
+      }
+    ],
+    "2026-09-09": [
+      {
+        "summary": "(9日)註冊繳費截止日",
+        "isHoliday": false
+      }
+    ],
+    "2026-09-11": [
+      {
+        "summary": "(11日)全校導師暨專任教師會議",
+        "isHoliday": false
+      }
+    ],
+    "2026-09-14": [
+      {
+        "summary": "(14日)開學日，正式上課",
+        "isHoliday": false
+      }
+    ],
+    "2026-09-25": [
+      {
+        "summary": "(25-28日)圖書館休館",
+        "isHoliday": false
+      },
+      {
+        "summary": "(25日)中秋節放假一天",
+        "isHoliday": true
+      }
+    ],
+    "2026-09-26": [
+      {
+        "summary": "(25-28日)圖書館休館",
+        "isHoliday": false
+      }
+    ],
+    "2026-09-27": [
+      {
+        "summary": "(25-28日)圖書館休館",
+        "isHoliday": false
+      }
+    ],
+    "2026-09-28": [
+      {
+        "summary": "(25-28日)圖書館休館",
+        "isHoliday": false
+      },
+      {
+        "summary": "(28日) 孔子誕辰紀念日/教師節放假一天",
+        "isHoliday": true
+      }
+    ],
+    "2026-09-29": [
+      {
+        "summary": "(29日)學生團體保險加退保截止日",
+        "isHoliday": false
+      },
+      {
+        "summary": "(29日)期初暨期中教學建議調查開始",
+        "isHoliday": false
+      }
+    ],
+    "2026-10-01": [
+      {
+        "summary": "(1日)校課程委員會會議、教務會議",
+        "isHoliday": false
+      }
+    ],
+    "2026-10-09": [
+      {
+        "summary": "(9日)國慶日遇假日補假一天、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2026-10-10": [
+      {
+        "summary": "(10日)國慶日放假一天、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2026-10-15": [
+      {
+        "summary": "(15日)校慶",
+        "isHoliday": false
+      }
+    ],
+    "2026-10-25": [
+      {
+        "summary": "(25-26日)圖書館休館",
+        "isHoliday": false
+      },
+      {
+        "summary": "(25日) 臺灣光復暨金門古寧頭大捷紀念日放假一天",
+        "isHoliday": true
+      }
+    ],
+    "2026-10-26": [
+      {
+        "summary": "(25-26日)圖書館休館",
+        "isHoliday": false
+      },
+      {
+        "summary": "(26日) 臺灣光復暨金門古寧頭大捷紀念日遇假日補假一天",
+        "isHoliday": true
+      }
+    ],
+    "2026-10-27": [
+      {
+        "summary": "(27日)授課教師上網登錄學生學習期中關懷開始",
+        "isHoliday": false
+      }
+    ],
+    "2026-11-02": [
+      {
+        "summary": "(2-8日)各學制期中考",
+        "isHoliday": false
+      }
+    ],
+    "2026-11-03": [
+      {
+        "summary": "(2-8日)各學制期中考",
+        "isHoliday": false
+      }
+    ],
+    "2026-11-04": [
+      {
+        "summary": "(2-8日)各學制期中考",
+        "isHoliday": false
+      }
+    ],
+    "2026-11-05": [
+      {
+        "summary": "(2-8日)各學制期中考",
+        "isHoliday": false
+      }
+    ],
+    "2026-11-06": [
+      {
+        "summary": "(2-8日)各學制期中考",
+        "isHoliday": false
+      }
+    ],
+    "2026-11-07": [
+      {
+        "summary": "(2-8日)各學制期中考",
+        "isHoliday": false
+      }
+    ],
+    "2026-11-08": [
+      {
+        "summary": "(2-8日)各學制期中考",
+        "isHoliday": false
+      }
+    ],
+    "2026-11-09": [
+      {
+        "summary": "(9日)各學制辦理停修課程開始",
+        "isHoliday": false
+      }
+    ],
+    "2026-11-13": [
+      {
+        "summary": "(13日)期初暨期中教學建議調查結束、授課教師上網登錄學生學習期中關懷截止",
+        "isHoliday": false
+      }
+    ],
+    "2026-11-23": [
+      {
+        "summary": "(23日)辦理停修課程結束",
+        "isHoliday": false
+      }
+    ],
+    "2026-11-30": [
+      {
+        "summary": "(30日)研究生申請學位考試結束",
+        "isHoliday": false
+      }
+    ],
+    "2026-12-17": [
+      {
+        "summary": "(17日)校課程委員會會議、教務會議",
+        "isHoliday": false
+      }
+    ],
+    "2026-12-21": [
+      {
+        "summary": "(21日)各學制學生查詢列印期末考試考場座次開始",
+        "isHoliday": false
+      },
+      {
+        "summary": "(21日)期末教學意見調查開始",
+        "isHoliday": false
+      }
+    ],
+    "2026-12-25": [
+      {
+        "summary": "(25日)行憲紀念日放假一天、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2026-12-28": [
+      {
+        "summary": "(28-3日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2026-12-29": [
+      {
+        "summary": "(28-3日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2026-12-30": [
+      {
+        "summary": "(28-3日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2026-12-31": [
+      {
+        "summary": "(28-3日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2027-01-01": [
+      {
+        "summary": "(28-3日)各學制期末考試",
+        "isHoliday": false
+      },
+      {
+        "summary": "(1日)開國紀念日放假一天、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2027-01-02": [
+      {
+        "summary": "(28-3日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2027-01-03": [
+      {
+        "summary": "(28-3日)各學制期末考試",
+        "isHoliday": false
+      },
+      {
+        "summary": "(3日)各學制學生查詢列印期末考試考場座次結束",
+        "isHoliday": false
+      }
+    ],
+    "2027-01-04": [
+      {
+        "summary": "(4-17日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      },
+      {
+        "summary": "(4日)學生公假申請截止",
+        "isHoliday": false
+      }
+    ],
+    "2027-01-05": [
+      {
+        "summary": "(4-17日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-01-06": [
+      {
+        "summary": "(4-17日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-01-07": [
+      {
+        "summary": "(4-17日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-01-08": [
+      {
+        "summary": "(4-17日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-01-09": [
+      {
+        "summary": "(4-17日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-01-10": [
+      {
+        "summary": "(4-17日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-01-11": [
+      {
+        "summary": "(4-17日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-01-12": [
+      {
+        "summary": "(4-17日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-01-13": [
+      {
+        "summary": "(4-17日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-01-14": [
+      {
+        "summary": "(4-17日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-01-15": [
+      {
+        "summary": "(4-17日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-01-16": [
+      {
+        "summary": "(4-17日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-01-17": [
+      {
+        "summary": "(4-17日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-01-18": [
+      {
+        "summary": "(18日)寒假調整上班時間開始",
+        "isHoliday": false
+      }
+    ],
+    "2027-01-22": [
+      {
+        "summary": "(22日)學期成績公告，學士班學習成績提交截止",
+        "isHoliday": false
+      }
+    ],
+    "2027-01-29": [
+      {
+        "summary": "(29日)研究生學位考試結束（含論文定稿）",
+        "isHoliday": false
+      }
+    ],
+    "2027-01-31": [
+      {
+        "summary": "(31日)一一五學年度第一學期結束",
+        "isHoliday": false
+      }
+    ],
+    "2027-02-01": [
+      {
+        "summary": "(1日)一一五學年度第二學期開始",
+        "isHoliday": false
+      }
+    ],
+    "2027-02-04": [
+      {
+        "summary": "(4-10日)農曆春節放假、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2027-02-05": [
+      {
+        "summary": "(4-10日)農曆春節放假、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2027-02-06": [
+      {
+        "summary": "(4-10日)農曆春節放假、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2027-02-07": [
+      {
+        "summary": "(4-10日)農曆春節放假、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2027-02-08": [
+      {
+        "summary": "(4-10日)農曆春節放假、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2027-02-09": [
+      {
+        "summary": "(4-10日)農曆春節放假、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2027-02-10": [
+      {
+        "summary": "(4-10日)農曆春節放假、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2027-02-15": [
+      {
+        "summary": "(15日)恢復一般上班時間",
+        "isHoliday": false
+      }
+    ],
+    "2027-02-17": [
+      {
+        "summary": "(17日)學雜費減免、就學貸款申請收件截止",
+        "isHoliday": false
+      },
+      {
+        "summary": "(17日)註冊繳費截止日",
+        "isHoliday": false
+      }
+    ],
+    "2027-02-19": [
+      {
+        "summary": "(19日)全校導師暨專任教師會議",
+        "isHoliday": false
+      }
+    ],
+    "2027-02-22": [
+      {
+        "summary": "(22日)開學日，正式上課",
+        "isHoliday": false
+      }
+    ],
+    "2027-02-28": [
+      {
+        "summary": "(28日)和平紀念日放假一天",
+        "isHoliday": true
+      },
+      {
+        "summary": "（28-1日)圖書館休館",
+        "isHoliday": false
+      }
+    ],
+    "2027-03-01": [
+      {
+        "summary": "（28-1日)圖書館休館",
+        "isHoliday": false
+      },
+      {
+        "summary": "(1日) 和平紀念日遇假日補假",
+        "isHoliday": true
+      }
+    ],
+    "2027-03-03": [
+      {
+        "summary": "(3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2027-03-04": [
+      {
+        "summary": "(3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2027-03-05": [
+      {
+        "summary": "(3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2027-03-06": [
+      {
+        "summary": "(3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2027-03-07": [
+      {
+        "summary": "(3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2027-03-08": [
+      {
+        "summary": "(3-12日)轉系所申請",
+        "isHoliday": false
+      },
+      {
+        "summary": "(8日)學生團體保險加退保截止日",
+        "isHoliday": false
+      },
+      {
+        "summary": "(8日)期初暨期中教學建議調查開始",
+        "isHoliday": false
+      }
+    ],
+    "2027-03-09": [
+      {
+        "summary": "(3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2027-03-10": [
+      {
+        "summary": "(3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2027-03-11": [
+      {
+        "summary": "(3-12日)轉系所申請",
+        "isHoliday": false
+      },
+      {
+        "summary": "(11日) 校課程委員會會議、教務會議",
+        "isHoliday": false
+      }
+    ],
+    "2027-03-12": [
+      {
+        "summary": "(3-12日)轉系所申請",
+        "isHoliday": false
+      }
+    ],
+    "2027-03-29": [
+      {
+        "summary": "(29日)轉系所學生核定名單公告",
+        "isHoliday": false
+      }
+    ],
+    "2027-04-03": [
+      {
+        "summary": "(3-6日)圖書館休館",
+        "isHoliday": false
+      }
+    ],
+    "2027-04-04": [
+      {
+        "summary": "(3-6日)圖書館休館",
+        "isHoliday": false
+      },
+      {
+        "summary": "(4-5日)兒童節、民族掃墓節放假一天",
+        "isHoliday": true
+      }
+    ],
+    "2027-04-05": [
+      {
+        "summary": "(3-6日)圖書館休館",
+        "isHoliday": false
+      },
+      {
+        "summary": "(4-5日)兒童節、民族掃墓節放假一天",
+        "isHoliday": true
+      }
+    ],
+    "2027-04-06": [
+      {
+        "summary": "(3-6日)圖書館休館",
+        "isHoliday": false
+      },
+      {
+        "summary": "(6日)兒童節遇假日補假",
+        "isHoliday": true
+      }
+    ],
+    "2027-04-07": [
+      {
+        "summary": "(7日)授課教師上網登錄學生學習期中關懷開始",
+        "isHoliday": false
+      }
+    ],
+    "2027-04-12": [
+      {
+        "summary": "(12-18日)各學制期中考",
+        "isHoliday": false
+      },
+      {
+        "summary": "(12-23日)輔系、雙主修申請",
+        "isHoliday": false
+      }
+    ],
+    "2027-04-13": [
+      {
+        "summary": "(12-18日)各學制期中考",
+        "isHoliday": false
+      },
+      {
+        "summary": "(12-23日)輔系、雙主修申請",
+        "isHoliday": false
+      }
+    ],
+    "2027-04-14": [
+      {
+        "summary": "(12-18日)各學制期中考",
+        "isHoliday": false
+      },
+      {
+        "summary": "(12-23日)輔系、雙主修申請",
+        "isHoliday": false
+      }
+    ],
+    "2027-04-15": [
+      {
+        "summary": "(12-18日)各學制期中考",
+        "isHoliday": false
+      },
+      {
+        "summary": "(12-23日)輔系、雙主修申請",
+        "isHoliday": false
+      }
+    ],
+    "2027-04-16": [
+      {
+        "summary": "(12-18日)各學制期中考",
+        "isHoliday": false
+      },
+      {
+        "summary": "(12-23日)輔系、雙主修申請",
+        "isHoliday": false
+      }
+    ],
+    "2027-04-17": [
+      {
+        "summary": "(12-18日)各學制期中考",
+        "isHoliday": false
+      },
+      {
+        "summary": "(12-23日)輔系、雙主修申請",
+        "isHoliday": false
+      }
+    ],
+    "2027-04-18": [
+      {
+        "summary": "(12-18日)各學制期中考",
+        "isHoliday": false
+      },
+      {
+        "summary": "(12-23日)輔系、雙主修申請",
+        "isHoliday": false
+      }
+    ],
+    "2027-04-19": [
+      {
+        "summary": "(12-23日)輔系、雙主修申請",
+        "isHoliday": false
+      },
+      {
+        "summary": "(19日)各學制辦理停修課程開始",
+        "isHoliday": false
+      }
+    ],
+    "2027-04-20": [
+      {
+        "summary": "(12-23日)輔系、雙主修申請",
+        "isHoliday": false
+      }
+    ],
+    "2027-04-21": [
+      {
+        "summary": "(12-23日)輔系、雙主修申請",
+        "isHoliday": false
+      }
+    ],
+    "2027-04-22": [
+      {
+        "summary": "(12-23日)輔系、雙主修申請",
+        "isHoliday": false
+      }
+    ],
+    "2027-04-23": [
+      {
+        "summary": "(12-23日)輔系、雙主修申請",
+        "isHoliday": false
+      },
+      {
+        "summary": "(23日)期初暨期中教學建議調查結束、授課教師上網登錄學生學習期中關懷截止",
+        "isHoliday": false
+      }
+    ],
+    "2027-04-30": [
+      {
+        "summary": "(30日)研究生申請學位考試結束",
+        "isHoliday": false
+      }
+    ],
+    "2027-05-01": [
+      {
+        "summary": "(1日) 勞動節放假一天、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2027-05-04": [
+      {
+        "summary": "(3日)各學制辦理停修課程結束",
+        "isHoliday": false
+      }
+    ],
+    "2027-05-05": [
+      {
+        "summary": "(5日)輔系、雙主修學生核定名單公告",
+        "isHoliday": false
+      }
+    ],
+    "2027-05-10": [
+      {
+        "summary": "(10-14日)輔修申請",
+        "isHoliday": false
+      }
+    ],
+    "2027-05-11": [
+      {
+        "summary": "(10-14日)輔修申請",
+        "isHoliday": false
+      }
+    ],
+    "2027-05-12": [
+      {
+        "summary": "(10-14日)輔修申請",
+        "isHoliday": false
+      }
+    ],
+    "2027-05-13": [
+      {
+        "summary": "(10-14日)輔修申請",
+        "isHoliday": false
+      }
+    ],
+    "2027-05-14": [
+      {
+        "summary": "(10-14日)輔修申請",
+        "isHoliday": false
+      }
+    ],
+    "2027-05-27": [
+      {
+        "summary": "(27日)校課程委員會會議、教務會議",
+        "isHoliday": false
+      }
+    ],
+    "2027-05-28": [
+      {
+        "summary": "(28日)輔修學生核定名單公告",
+        "isHoliday": false
+      }
+    ],
+    "2027-05-29": [
+      {
+        "summary": "(29-30日)畢業典禮",
+        "isHoliday": false
+      }
+    ],
+    "2027-05-30": [
+      {
+        "summary": "(29-30日)畢業典禮",
+        "isHoliday": false
+      }
+    ],
+    "2027-05-31": [
+      {
+        "summary": "(31日)各學制學生查詢列印期末考試考場座次開始",
+        "isHoliday": false
+      },
+      {
+        "summary": "(31日)期末教學意見調查開始",
+        "isHoliday": false
+      }
+    ],
+    "2027-06-01": [
+      {
+        "summary": "(1日)暑修申請開始",
+        "isHoliday": false
+      }
+    ],
+    "2027-06-05": [
+      {
+        "summary": "(5日)畢業典禮",
+        "isHoliday": false
+      }
+    ],
+    "2027-06-07": [
+      {
+        "summary": "(7-13日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2027-06-08": [
+      {
+        "summary": "(7-13日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2027-06-09": [
+      {
+        "summary": "(7-13日)各學制期末考試",
+        "isHoliday": false
+      },
+      {
+        "summary": "(9日)端午節放假一天、圖書館休館",
+        "isHoliday": true
+      }
+    ],
+    "2027-06-10": [
+      {
+        "summary": "(7-13日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2027-06-11": [
+      {
+        "summary": "(7-13日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2027-06-12": [
+      {
+        "summary": "(7-13日)各學制期末考試",
+        "isHoliday": false
+      }
+    ],
+    "2027-06-13": [
+      {
+        "summary": "(7-13日)各學制期末考試",
+        "isHoliday": false
+      },
+      {
+        "summary": "(13日)各學制學生查詢列印期末考試考場座次結束",
+        "isHoliday": false
+      }
+    ],
+    "2027-06-14": [
+      {
+        "summary": "(14-27日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-06-15": [
+      {
+        "summary": "(14-27日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      },
+      {
+        "summary": "(15日)學生公假申請截止",
+        "isHoliday": false
+      }
+    ],
+    "2027-06-16": [
+      {
+        "summary": "(14-27日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-06-17": [
+      {
+        "summary": "(14-27日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-06-18": [
+      {
+        "summary": "(14-27日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-06-19": [
+      {
+        "summary": "(14-27日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-06-20": [
+      {
+        "summary": "(14-27日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-06-21": [
+      {
+        "summary": "(14-27日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-06-22": [
+      {
+        "summary": "(14-27日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-06-23": [
+      {
+        "summary": "(14-27日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-06-24": [
+      {
+        "summary": "(14-27日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-06-25": [
+      {
+        "summary": "(14-27日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-06-26": [
+      {
+        "summary": "(14-27日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-06-27": [
+      {
+        "summary": "(14-27日)彈性多元教學週，教師得運用多元形式進行補充教學",
+        "isHoliday": false
+      }
+    ],
+    "2027-06-28": [
+      {
+        "summary": "(28日)暑假調整上班時間開始",
+        "isHoliday": false
+      }
+    ],
+    "2027-07-02": [
+      {
+        "summary": "(2日)學期成績公告，學士班學期成績提交截止",
+        "isHoliday": false
+      }
+    ]
+  }
+}
