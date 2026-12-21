@@ -1176,6 +1176,8 @@
 
         .overview-table {
             width: 100%;
+            min-width: 740px;
+            table-layout: fixed;
             border-collapse: collapse;
             font-size: 13px;
         }
@@ -2612,6 +2614,14 @@
                     </div>
                     <div class="overview-table-wrap">
                         <table class="overview-table">
+                            <colgroup>
+                                <col style="width:118px;">
+                                <col>
+                                <col style="width:132px;">
+                                <col style="width:150px;">
+                                <col style="width:82px;">
+                                <col style="width:76px;">
+                            </colgroup>
                             <thead>
                                 <tr>
                                     <th>星期／節次</th>
