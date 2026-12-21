@@ -151,6 +151,40 @@ def fetch_syllabus(
                     "content": w_desc,
                 })
 
+        # 解析基本核心能力 / 系核心能力（紅字代表該課程對應之核心能力）
+        core_competencies = []
+        grd = soup.find("table", id="GRD_DataGrid")
+        if grd:
+            for tr in grd.find_all("tr")[1:]:
+                tds = tr.find_all("td")
+                if len(tds) < 2:
+                    continue
+                name_td, desc_td = tds[0], tds[1]
+                c_name = name_td.get_text(" ", strip=True)
+                c_desc = desc_td.get_text(" ", strip=True)
+                red_font = name_td.find("font", color=re.compile(r"red|#ff0000", re.I))
+                red_style = bool(re.search(r"color\s*:\s*(red|#ff0000)", str(name_td), re.I))
+                selected = bool(red_font or red_style)
+                if c_name or c_desc:
+                    core_competencies.append({
+                        "name": c_name,
+                        "description": c_desc,
+                        "selected": selected,
+                    })
+
+        # 解析聯合國永續發展目標 (SDGs)
+        sdgs: List[int] = []
+        sdg_wrap = soup.find(id="dl_ShowSDGS")
+        if sdg_wrap:
+            for inp in sdg_wrap.find_all(["input", "img"]):
+                src = inp.get("src", "")
+                m_sdg = re.search(r"SDG-[A-Z]-0*(\d+)", src, re.I)
+                if m_sdg:
+                    num = int(m_sdg.group(1))
+                    if num not in sdgs:
+                        sdgs.append(num)
+        sdgs.sort()
+
         syllabus = {
             "course_key": course_key,
             "url": url,
@@ -165,11 +199,13 @@ def fetch_syllabus(
             "teacher": extract_element_text(soup, "REC_teach_code"),
             "profile_zh": extract_element_text(soup, "REC_profile"),
             "profile_en": extract_element_text(soup, "REC_profile_eng"),
+            "core_competencies": core_competencies,
             "objectives": extract_element_text(soup, "REC_scenario1"),
             "methods": extract_element_text(soup, "REC_scenario2"),
             "grading": extract_element_text(soup, "REC_scenario3"),
             "references": extract_element_text(soup, "REC_scenario4"),
             "weekly": weekly,
+            "sdgs": sdgs,
         }
 
         with open(cache_file, "w", encoding="utf-8") as f:

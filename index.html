@@ -1712,6 +1712,26 @@
             return `星期${dayZh} 第${pLabel}節${timePart}`;
         }
 
+        const SDG_LABELS = {
+            1: '消除貧窮（No Poverty）',
+            2: '消除飢餓（Zero Hunger）',
+            3: '良好健康與福祉（Good Health and Well-Being）',
+            4: '優質教育（Quality Education）',
+            5: '性別平權（Gender Equality）',
+            6: '淨水及衛生（Clean Water and Sanitation）',
+            7: '可負擔的潔淨能源（Affordable and Clean Energy）',
+            8: '合適的工作及經濟成長（Decent Work and Economic Growth）',
+            9: '工業化、創新及基礎建設（Industry, Innovation and Infrastructure）',
+            10: '減少不平等（Reduced Inequalities）',
+            11: '永續城鄉（Sustainable Cities and Communities）',
+            12: '責任消費及生產（Responsible Consumption and Production）',
+            13: '氣候行動（Climate Action）',
+            14: '保育海洋生態（Life Below Water）',
+            15: '保育陸域生態（Life on Land）',
+            16: '和平、正義及健全制度（Peace, Justice and Strong Institutions）',
+            17: '多元夥伴關係（Partnerships for the Goals）'
+        };
+
         function buildCourseSyllabusMarkdown(c, syl) {
             const today = fmtDateISO(new Date());
             const sem = currentSemesterId || '';
@@ -1720,9 +1740,20 @@
             const nameEn = c.nameEn || '';
             const safeBase = `${sem}-${code || 'COURSE'}-${nameZh}`.replace(/[\\/:*?"<>|]+/g, '_').replace(/\s+/g, '');
             const filename = `${safeBase}.md`;
-            const reqLabel = (c.required ? '必修' : '選修') + (c.yearType === '全' ? '（全學年）' : c.yearType === '半' ? '（半學年）' : '');
+            const credits = (syl && syl.credits) || (c.credits !== undefined && c.credits !== '' ? c.credits : '');
+            const hours = (syl && syl.hours) || '';
+            const reqRaw = (syl && syl.yepg_sel) || ((c.required ? '必修' : '選修') + (c.yearType === '全' ? '（全學年）' : c.yearType === '半' ? '（半學年）' : ''));
+            const duration = (syl && syl.term) || (c.yearType === '全' ? '全學年' : c.yearType === '半' ? '半學年' : '');
+            const deptGroup = (syl && syl.class_group) || c.classCodeRaw || c.className || '';
+            const teacher = c.teacher || (syl && syl.teacher) || '';
             const schedule = formatCourseScheduleZh(c);
             const url = c.courseUrl || (syl && syl.url) || '';
+            const escTbl = s => String(s || '').replace(/\|/g, '\\|').replace(/\r?\n/g, '<br>').trim();
+
+            const selectedCores = (syl && Array.isArray(syl.core_competencies))
+                ? syl.core_competencies.filter(x => x.selected).map(x => x.name)
+                : [];
+            const sdgNums = (syl && Array.isArray(syl.sdgs)) ? syl.sdgs : [];
 
             const lines = [
                 '---',
@@ -1734,13 +1765,17 @@
                 `course_code: ${yamlQuote(code)}`,
                 `course_name: ${yamlQuote(nameZh)}`,
                 `course_name_en: ${yamlQuote(nameEn)}`,
-                `teacher: ${yamlQuote(c.teacher || '')}`,
-                `credits: ${c.credits !== undefined && c.credits !== '' ? c.credits : 0}`,
-                `required: ${yamlQuote(reqLabel)}`,
-                `class_group: ${yamlQuote(c.classCodeRaw || c.className || '')}`,
+                `teacher: ${yamlQuote(teacher)}`,
+                `credits: ${credits !== '' ? credits : 0}`,
+                `hours: ${hours !== '' ? hours : 0}`,
+                `required: ${yamlQuote(reqRaw)}`,
+                `duration: ${yamlQuote(duration)}`,
+                `class_group: ${yamlQuote(deptGroup)}`,
                 `schedule: ${yamlQuote(schedule)}`,
                 `room: ${yamlQuote(c.room || '')}`,
                 `course_url: ${yamlQuote(url)}`,
+                selectedCores.length ? 'core_competencies:\n' + selectedCores.map(x => `  - ${yamlQuote(x)}`).join('\n') : 'core_competencies: []',
+                sdgNums.length ? 'sdgs:\n' + sdgNums.map(n => `  - ${yamlQuote(`SDG ${n}`)}`).join('\n') : 'sdgs: []',
                 'area: SHU',
                 'tags:',
                 '  - SHU',
@@ -1749,48 +1784,75 @@
                 '',
                 `# ${sem} ${nameZh}`,
                 '',
-                '> [!info] 課程資訊',
-                `> - **課程名稱**：${nameZh}${nameEn ? `（${nameEn}）` : ''}`,
-                `> - **學期／課號**：${sem} ｜ ${code || '—'}`,
-                `> - **開課班級**：${c.classCodeRaw || c.className || '—'}（${c.credits ?? '—'} 學分，${reqLabel}）`,
-                `> - **授課教師**：${c.teacher || '—'}`,
-                `> - **時間／教室**：${schedule} ｜ ${c.room || '—'}`,
+                '## 基本資料 Course Information',
+                '',
+                '| 欄位 Field | 內容 Value |',
+                '| --- | --- |',
+                `| 科目名稱 Course Title | ${escTbl(nameZh)}${nameEn ? `<br>${escTbl(nameEn)}` : ''} |`,
+                `| 課程簡碼 Course No. | ${escTbl(code || '—')} |`,
+                `| 開課系級 Dept | ${escTbl(deptGroup || '—')} |`,
+                `| 學分數 Credit(s) | ${escTbl(credits || '—')} |`,
+                `| 時數 Hour(s) | ${escTbl(hours || '—')} |`,
+                `| 選別 Required or Elective | ${escTbl(reqRaw || '—')} |`,
+                `| 開課別 Duration | ${escTbl(duration || '—')} |`,
+                `| 授課教師 Instructor | ${escTbl(teacher || '—')} |`,
+                `| 上課時間／教室 Schedule & Room | ${escTbl(schedule)} ｜ ${escTbl(c.room || '—')} |`,
             ];
-            if (c.note) lines.push(`> - **備註**：${c.note}`);
-            if (url) lines.push(`> - **課務系統**：[課程大綱連結](${url})`);
+            if (c.note) lines.push(`| 備註 Note | ${escTbl(c.note)} |`);
+            if (url) lines.push(`| 課務系統 Syllabus URL | [校方課程大綱連結](${url}) |`);
             lines.push('');
 
             if (syl) {
                 if (syl.profile_zh) {
-                    lines.push('## 課程概要（中文）', '', syl.profile_zh, '');
+                    lines.push('## 中文課程概要 Chinese Course Description', '', syl.profile_zh, '');
                 }
                 if (syl.profile_en) {
-                    lines.push('## Course Description', '', syl.profile_en, '');
+                    lines.push('## 英文課程概要 English Course Description', '', syl.profile_en, '');
                 }
-                if (syl.objectives) {
-                    lines.push('## 教學目標', '', syl.objectives, '');
-                }
-                if (syl.methods) {
-                    lines.push('## 授課方式', '', syl.methods, '');
-                }
-                if (syl.grading) {
-                    lines.push('## 成績評定', '', syl.grading, '');
-                }
-                if (Array.isArray(syl.weekly) && syl.weekly.length > 0) {
-                    lines.push('## 每週進度表', '', '| 週次與日期 | 教學內容 |', '| --- | --- |');
-                    syl.weekly.forEach(w => {
-                        const rawDate = String(w.date_range || '').trim();
-                        const wkLabel = rawDate ? `${w.week} ${rawDate}` : `第 ${w.week} 週`;
-                        const wk = wkLabel.replace(/\|/g, '\\|').replace(/\r?\n/g, '<br>');
-                        const desc = String(w.content || '').replace(/\|/g, '\\|').replace(/\r?\n/g, '<br>');
-                        lines.push(`| ${wk} | ${desc} |`);
+                if (Array.isArray(syl.core_competencies) && syl.core_competencies.length > 0) {
+                    lines.push(
+                        '## 基本核心能力／系核心能力 Core Competency',
+                        '',
+                        '| 對應 | 核心能力 | 核心能力說明 |',
+                        '| :---: | --- | --- |'
+                    );
+                    syl.core_competencies.forEach(cc => {
+                        const mark = cc.selected ? '✅' : '';
+                        const cname = cc.selected ? `**${escTbl(cc.name)}**` : escTbl(cc.name);
+                        lines.push(`| ${mark} | ${cname} | ${escTbl(cc.description)} |`);
                     });
                     lines.push('');
                 }
+                if (syl.objectives) {
+                    lines.push('## 教學目標 Course Objectives', '', syl.objectives, '');
+                }
+                if (syl.methods) {
+                    lines.push('## 授課方式 Approach to Instruction', '', syl.methods, '');
+                }
+                if (syl.grading) {
+                    lines.push('## 成績評定 Grading', '', syl.grading, '');
+                }
                 if (syl.references) {
-                    lines.push('## 參考書目', '', '> [!apa]');
+                    lines.push('## 參考書目 Textbooks and References', '', '> [!apa]');
                     syl.references.split(/\r?\n/).forEach(l => {
                         lines.push(l.trim() ? `> ${l}` : '>');
+                    });
+                    lines.push('');
+                }
+                if (Array.isArray(syl.weekly) && syl.weekly.length > 0) {
+                    lines.push('## 週次進度表 Week / Syllabus', '', '| 週次 Week | 進度內容 Syllabus |', '| --- | --- |');
+                    syl.weekly.forEach(w => {
+                        const rawDate = String(w.date_range || '').trim();
+                        const wkLabel = rawDate ? `${w.week} ${rawDate}` : `${w.week}`;
+                        lines.push(`| ${escTbl(wkLabel)} | ${escTbl(w.content)} |`);
+                    });
+                    lines.push('');
+                }
+                if (sdgNums.length > 0) {
+                    lines.push('## 聯合國永續發展目標 SDGs', '');
+                    sdgNums.forEach(n => {
+                        const desc = SDG_LABELS[n] || '';
+                        lines.push(`- **SDG ${n}**${desc ? `：${desc}` : ''}`);
                     });
                     lines.push('');
                 }

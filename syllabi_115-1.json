@@ -5,7 +5,7 @@
     "199755": {
       "course_key": "199755",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199755",
-      "fetched_at": "2026-12-22T00:00:05+08:00",
+      "fetched_at": "2026-12-22T00:20:04+08:00",
       "name_raw": "資訊行銷\nInformation Marketing",
       "code": "INFO-116-01-A1",
       "class_group": "資傳一甲",
@@ -16,6 +16,23 @@
       "teacher": "江信昱",
       "profile_zh": "本課程旨在介紹行銷的內涵及理念，以及行銷執行的步驟。課程內容包含下列主題：infography、品牌區隔、消費者行為、數位通路、平台建置、資料庫。",
       "profile_en": "This course provides undergraduate students with a systematic treatment of many of the issues and problems encountered in the Information marketing, such as the nature of Information marketing, infography, brand distinguish, consumer behavior, digital channel, platform establish, and the application of database.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": false
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "讓同學了解：\n1. 資訊行銷的內涵及理念。\n2. 數位行銷策略規畫。\n3. 資訊行銷企畫。",
       "methods": "簡報、演講、個案分享、分組討論及企劃提案。",
       "grading": "出席（40%）\n個人學習反思作業（10%）\n一頁行銷企劃單（10%）\n期末結案報告+二篇社群文案+二支短影片（40%）",
@@ -111,12 +128,16 @@
           "date_range": "(1/10~1/16)",
           "content": "多元自主學習-個人學習反思作業"
         }
+      ],
+      "sdgs": [
+        4,
+        9
       ]
     },
     "199757": {
       "course_key": "199757",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199757",
-      "fetched_at": "2026-12-22T00:00:06+08:00",
+      "fetched_at": "2026-12-22T00:20:05+08:00",
       "name_raw": "0 AI藝術創作與攝影\nAI Art Creation and Photography",
       "code": "INFO-119-01-A1",
       "class_group": "資傳一甲",
@@ -127,6 +148,23 @@
       "teacher": "陳俊廷",
       "profile_zh": "本課程將以導讀美國現代美術館（MoMA）線上開放課程為基礎，為同學開啟當今攝影潮流與數位技術的發展概況，並融入人工智慧在影像藝術中的應用。課程將圍繞 內容/ 脈絡/ 構圖/ 媒介 四個影像創作的核心面向，結合AI輔助工具，帶領同學進行攝影與新媒體技術的跨領域探索。",
       "profile_en": "This course will be based on the online open course from the Museum of Modern Art (MoMA) in the United States, providing students with an overview of current photography trends and the development of digital technologies, while integrating the applications of Artificial Intelligence (AI) in visual arts. The course will revolve around the four core aspects of image creation—Content, Context, Composition, and Medium—and will incorporate AI-assisted tools to guide students in cross-disciplinary exploration of photography and new media technologies.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": false
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "培養更好地檢查和理解照片和攝影圖像之間差異的技能。\n背景與構圖如何影響攝影圖像的生產。\n了解攝影藝術和技術實驗與創新的不同模式。\n攝影在日益視覺化的文化中的作用。",
       "methods": "若遇緊急狀況 需線上授課 請使用連結 https://meet.google.com/sby-nmet-axu\n需輸入名字(請一定要輸入學號和本名 此為點名依據)和E-mail即可進入上課教室 上課前10分鐘老師會開線上教室\n另外可以加老師的FB和LINE ID是stt945 (也請訊息告訴我1.課程 2.學號 3. 姓名喔)\n\n課堂講述\n作品閱讀與評論\n校外參訪",
       "grading": "課堂參與 30%\n期中報告 30%\n期末報告40%",
@@ -222,12 +260,15 @@
           "date_range": "(1/10~1/16)",
           "content": "線上補充教學(二)"
         }
+      ],
+      "sdgs": [
+        4
       ]
     },
     "199768": {
       "course_key": "199768",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199768",
-      "fetched_at": "2026-12-22T00:00:08+08:00",
+      "fetched_at": "2026-12-22T00:20:06+08:00",
       "name_raw": "0剪輯技巧與敘事\nEditing and narrative",
       "code": "INFO-244-01-A1",
       "class_group": "資傳系二年級",
@@ -238,6 +279,23 @@
       "teacher": "陳中宇",
       "profile_zh": "本課程旨在接續一年級課程 - 影音數位處理，\n持續加強學生說故事的三項能力，達到溝通傳播的目的。\n一、剪輯實作，從軟體版面、快捷鍵、關鍵影格(幀)等由淺入深學習剪輯技術。\n二、獨立思考，蒐集網路免費課程影片，累積剪輯技術參考清單。\n三、提升美學，介紹業界後製工程流程如調光、調色等步驟，提升期末影片製作水準。",
       "profile_en": "This course is designed to be a continuation of the first year university course - Process of Audio-Visual Digitalization,\nContinue to strengthen students&#39; three storytelling abilities to achieve the purpose of communication.\n1. Editing practice, learning editing techniques from the simple to the deep from software interface, shortcut keys, key frames, etc.\n2. Think independently, collect free online course videos, and accumulate a list of editing techniques.\n3. Improve aesthetics, introduce the industry’s post-production engineering processes such as light adjustment, color grading and other steps to improve the production level of the final film.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": false
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "觀摩自媒體片段，認識影像敘事技巧，最後操作與模仿。",
       "methods": "講述法、上機/實務操作、個案討論、影片欣賞",
       "grading": "課堂出席60%、期末剪輯影像呈現40%、無補交。",
@@ -333,12 +391,15 @@
           "date_range": "(1/10~1/16)",
           "content": "自媒體敘事範例 觀賞自修"
         }
+      ],
+      "sdgs": [
+        4
       ]
     },
     "199769": {
       "course_key": "199769",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199769",
-      "fetched_at": "2026-12-22T00:00:09+08:00",
+      "fetched_at": "2026-12-22T00:20:07+08:00",
       "name_raw": "0資料庫系統\nDatabase Management System",
       "code": "INFO-342-01-A1",
       "class_group": "資傳三甲",
@@ -349,6 +410,23 @@
       "teacher": "劉立民",
       "profile_zh": "學習資料庫系統之理論、應用技術與資料庫架構之分析方法。\n1.實習Microsoft SQL Server 2000 資料庫系統之操作與資料存取、建置。2.資料分析與正規化基礎。3.UML系統分析概念。",
       "profile_en": "This course studies the theory of relational database, application technology, and database system analysis. Exercise operation, setup, turning based on the production which issued by Microsoft SQL Server. Familiarize with database analysis, normalize, and study how to draw database structure using UML.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": true
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "學習資料庫系統之理論、應用技術、架構設計與分析之方法。\n1.實習PostgreSQL 資料庫系統之操作與資料存取、建置\n2.資料分析與正規化基礎\n3.UML系統分析概念及資料庫架構之圖示\n4. 網頁程式與資料庫存取應用",
       "methods": "上課與實機操作\n\n>>每周上課進度依照實際狀況調整<<",
       "grading": "上課演練 80%\n期末報告 20%",
@@ -444,12 +522,15 @@
           "date_range": "(1/10~1/16)",
           "content": "多元教學 線上作品分享"
         }
+      ],
+      "sdgs": [
+        4
       ]
     },
     "199779": {
       "course_key": "199779",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199779",
-      "fetched_at": "2026-12-22T00:00:10+08:00",
+      "fetched_at": "2026-12-22T00:20:08+08:00",
       "name_raw": "資訊傳播專題（二）\nPracticum on Information & Communications II",
       "code": "INFO-365-02-A1",
       "class_group": "資傳三乙",
@@ -460,6 +541,23 @@
       "teacher": "黃昭謀",
       "profile_zh": "以資訊傳播四年課程內容為範圍，根據個人研究興趣主題，自選一個主題完成一份作品。本課程透過發現問題、蒐集資訊、過濾與組織資訊、記錄研究過程，以增進學生獨立解決與專案管理能力。",
       "profile_en": "This course is to teach college students to do a research project. Students are asked to select a research topic, to collect research materials, to organize information, and finally to finish a research paper. Its learning objectives are to build up students’ independent solving problems, and the ability on research project management.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": false
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "有效地運用手中有限的資源，激發出創意，選定可行方案，達成某一個目標或解決某一問題。資傳專題是讓學生懂得將想法、創意等「意圖或動機」轉化為具體目標與行動計畫的「規劃與執行」能力。\n（1）介紹專案管理基本理論與方法，做為資傳專題之知識基礎。\n（2）以專題式之題目實作方式，增進學生團隊之問題解決能力。\n（3）重拾團體動力學派對「團隊建立」（包含使命、認同、規範等）的軟技巧重視。\n（4）在多元化團隊中，建立「 共同心態」（Shared Mindset）的參考框架，使其幫助團隊成員理解彼此。",
       "methods": "採專題式學習方法，4-5人為團隊，透過邏輯思維訓練、團體溝通、團隊領導等方式，輔以議題練習，建構學生對專題式團隊之認識。",
       "grading": "出席與互動（40%）\n團隊契約自我檢視反思作業（10%）\n期末結案書面報告（50%）",
@@ -555,12 +653,16 @@
           "date_range": "(1/10~1/16)",
           "content": "多元自主學習"
         }
+      ],
+      "sdgs": [
+        4,
+        8
       ]
     },
     "199783": {
       "course_key": "199783",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199783",
-      "fetched_at": "2026-12-22T00:00:12+08:00",
+      "fetched_at": "2026-12-22T00:20:09+08:00",
       "name_raw": "資訊傳播專題（四）\nPracticum on Information & Communications IV",
       "code": "INFO-437-01-A1",
       "class_group": "資傳四甲",
@@ -571,6 +673,23 @@
       "teacher": "江信昱、郭冠麟",
       "profile_zh": "以資訊傳播四年課程內容為範圍，根據個人研究興趣主題，自選一個主題完成一份專題作品。本課程透過發現問題、蒐集資訊、過濾與組織資訊、記錄研究過程，以增進學生獨立解決與專案管理能力。",
       "profile_en": "This course is to teach college students to do a research project. Students are asked to select a research topic, to collect research materials, to organize information, and finally to finish a research paper. Its learning objectives are to build up students’ independent solving problems, and the ability on research project management.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": false
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "本課程為整合資訊傳播學之資訊設計，知識加值及網路傳播三種核心能力，故課堂內容涵蓋專案管理概念，核心能力分析、數位著作權、策展、網頁或資料庫等作品之建置規劃與行銷,並協助各指導老師及同學完成專作品、及於國內外展示。同學作品(如網站、APP、資料庫系統、電子書、影片、繪本、EDM及現有技術產品加值等)之設計，建置與行銷,除了展現同學四年來所學成果，同時可增進同學問題解決，協同合作及專案管理能力。",
       "methods": "課堂講授、專題演講、個案指導與討論互動。",
       "grading": "1)課程出席點名10%\n2)小組指導教師15%\n3)專題課程教師20%\n4)專題校內外展覽參與35%\n5)期末結案報告20%",
@@ -666,12 +785,16 @@
           "date_range": "(1/10~1/16)",
           "content": "18.多元補充教學"
         }
+      ],
+      "sdgs": [
+        8,
+        9
       ]
     },
     "199784": {
       "course_key": "199784",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199784",
-      "fetched_at": "2026-12-22T00:00:13+08:00",
+      "fetched_at": "2026-12-22T00:20:10+08:00",
       "name_raw": "資訊傳播專題（四）\nPracticum on Information & Communications IV",
       "code": "INFO-437-02-A1",
       "class_group": "資傳四乙",
@@ -682,6 +805,23 @@
       "teacher": "莊道明",
       "profile_zh": "以資訊傳播四年課程內容為範圍，根據個人研究興趣主題，自選一個主題完成一份專題作品。本課程透過發現問題、蒐集資訊、過濾與組織資訊、記錄研究過程，以增進學生獨立解決與專案管理能力。",
       "profile_en": "This course is to teach college students to do a research project. Students are asked to select a research topic, to collect research materials, to organize information, and finally to finish a research paper. Its learning objectives are to build up students’ independent solving problems, and the ability on research project management.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": false
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "本課程屬於整合實作課程，以資訊傳播課程所學內容，整合四年所學技能擬定畢業專題主題。透過專案管理PDCA精神，培養學生專案管理執行能力，提升學生對計畫的規劃、執行、檢核與改進的技巧，增進學生專案管理能力與完成校內外策展，以厚植未來就業能力與個人履歷。",
       "methods": "1.課程講授\n2.專案指導討論\n3.業師演講",
       "grading": "1)出席點名10%\n2)小組指導教師20%\n3)專題課程教師25%\n4)專題指導紀錄10%\n5)期末企畫書35%",
@@ -777,12 +917,16 @@
           "date_range": "(1/10~1/16)",
           "content": "多元教學檢討"
         }
+      ],
+      "sdgs": [
+        8,
+        9
       ]
     },
     "199780": {
       "course_key": "199780",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199780",
-      "fetched_at": "2026-12-22T00:00:14+08:00",
+      "fetched_at": "2026-12-22T00:20:12+08:00",
       "name_raw": "電子商務服務\nElectronic Commerce Services",
       "code": "INFO-367-01-A1",
       "class_group": "資傳系三年級",
@@ -793,6 +937,23 @@
       "teacher": "林頌堅",
       "profile_zh": "提供學生學習拓展電子商務客源、網路架構及科技，授課內容包括：電子商務邏輯與經營、電子傳播、電子行銷、企業家決策、電子商務法規與規範、革新管理、交易模式與資訊安全等。",
       "profile_en": "The course will introduce the student to the basic steps involved in the identification, design, and promotion of e-commerce services. Students will learn about the different types of e-commerce, the essential requirements to start an e-commerce service, the different possible solutions (e.g., portals, business communication on the Web, customer relationship management, on-line purchases, virtual communities,), and the factors that will determine how the service will be perceived by customers.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": true
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "本課程的目的在介紹電子商務與數位行銷的一些基本概念，並透過案例的研討，思考與設計電子商務平台的服務與行銷。\n課程內容包括：\n1. 電子商務與網路行銷\n2. 電子商務與大數據分析",
       "methods": "課堂講授、分組討論、專題報告",
       "grading": "出席情形：10%\n期中考：30%\n期末考：30%\n期末作業：30%",
@@ -888,12 +1049,17 @@
           "date_range": "(1/10~1/16)",
           "content": "多元形式補充教學"
         }
+      ],
+      "sdgs": [
+        1,
+        4,
+        10
       ]
     },
     "199782": {
       "course_key": "199782",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199782",
-      "fetched_at": "2026-12-22T00:00:15+08:00",
+      "fetched_at": "2026-12-22T00:20:13+08:00",
       "name_raw": "標示語言應用\nMarkup Language Application",
       "code": "INFO-435-01-A1",
       "class_group": "資傳系四年級",
@@ -904,6 +1070,23 @@
       "teacher": "余顯強",
       "profile_zh": "從認識標示語言的功能特性、應用範圍與現況，到學習XML相關的技術。主要內容包括標示語言的類型與定義、XML結構、DTD和XML Schema語法、編輯工具的使用，以及各種應用XML的衍生技術介紹。",
       "profile_en": "Introduce about markup language from the function, character, scope of application, and current situation. Major teaching include category and definition of markup language, XML structure, syntax of DTD and XML Schema, authority tools operation, and introduce other extend technologies which derived from XML.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": true
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "介紹資訊傳播最核心的技術－標示語言；\n瞭解跨平台數位匯流的運作原理；\n學習XML文件的相關理論與實作技術；\n探討標示語言的儲存與管理技巧；\n掌握後設資料設計的方法。",
       "methods": "課堂授課。\n講課、上機(自備筆電)、簡報\n提醒說明：\n1. 務必上課前於請假系統請假。\n2. 病假須提供正式就診收據方能核銷。\n3. 因課程環境與分組之準備說明，加選必須第一、二周均有到課，否則仍會記錄為曠課。",
       "grading": "作業與報告\n期中簡報：metadata規劃與設計\n期末作業：XSL編製\n\n\n額外加扣分計算方式包含出席率與授課問題詢答表現\n請假規則於第一周上課時說明。\n第一周後加選同學，若未於第一周到課，仍會以缺課登記。",
@@ -999,12 +1182,15 @@
           "date_range": "(1/10~1/16)",
           "content": "學期回顧與議題討論"
         }
+      ],
+      "sdgs": [
+        4
       ]
     },
     "199451": {
       "course_key": "199451",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199451",
-      "fetched_at": "2026-12-22T00:00:16+08:00",
+      "fetched_at": "2026-12-22T00:20:14+08:00",
       "name_raw": "生成式AI素養與傳播技能\nAI and Communication Skills",
       "code": "JCOM-116-01-A1",
       "class_group": "傳播學院一年級",
@@ -1015,6 +1201,7 @@
       "teacher": "邱志淳、秦琍琍、張佳賢、林亮竹、林嫻如",
       "profile_zh": "結合新聞技能、廣播電視電影技能、圖文傳播技能、口語傳播技能、傳播管理技能、資訊傳播技能、數位多媒體技能、公共關係廣告技能，以了解播專業之初階技能，以因應未來傳播產業巨變的應變能力，並藉由此學習提升對傳播產業的認識與努力斜槓的方向，最重要的是加入生成式AI原理與生成應用、法律素養與智財權等跨域知識。",
       "profile_en": "Combining journalism skills, radio, television and film skills, graphic communication skills, oral communication skills, communication management skills, information communication skills, digital multimedia skills, and public relations advertising skills to understand the primary skills of the communication profession in order to cope with the great changes in the communication industry in the future. Adaptability, and through this learning, improve the understanding of the communication industry and the direction of efforts. The most important thing is to add cross-domain knowledge such as generative AI principles and generative applications, legal literacy and intellectual property rights.",
+      "core_competencies": [],
       "objectives": "讓每位傳播學院的學生對傳播學院下所有學系的核心技術能取得基本的認識與簡單操作之能力，根據實際需要整合發揮。",
       "methods": "本課程授課方式為循環授課課程，特色技能教授以3週為1循環，上下學期30週10循環。技能授課以教授新聞傳播學院大一學生分組教授八大技能領域「新聞、廣播電視電影、口語傳播、公關廣告、圖文傳播、數位媒體設計、傳播管理、資訊傳播」並納入生成式AI素養技能，讓學生熟悉時勢趨勢、傳播實務技巧與基礎知識。",
       "grading": "1.本課程自第一週開始上課，倘若名字不在點名單中，請主動向任課老師登記姓名與學號。2.成績評定依各循環課程之授課老師訂定。3.重補修學生僅參與課程與課程作業，無需參與生成式AI素養與傳播技能班級成果競賽。",
@@ -1110,12 +1297,17 @@
           "date_range": "(1/10~1/16)",
           "content": "多元教學"
         }
+      ],
+      "sdgs": [
+        4,
+        8,
+        17
       ]
     },
     "199456": {
       "course_key": "199456",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199456",
-      "fetched_at": "2026-12-22T00:00:18+08:00",
+      "fetched_at": "2026-12-22T00:20:15+08:00",
       "name_raw": "生成式AI素養與傳播技能\nAI and Communication Skills",
       "code": "JCOM-116-02-A1",
       "class_group": "傳播學院一年級",
@@ -1126,6 +1318,7 @@
       "teacher": "胡紹嘉、孫瑋穜、梁德輝、陳中宇、陳彥青",
       "profile_zh": "結合新聞技能、廣播電視電影技能、圖文傳播技能、口語傳播技能、傳播管理技能、資訊傳播技能、數位多媒體技能、公共關係廣告技能，以了解播專業之初階技能，以因應未來傳播產業巨變的應變能力，並藉由此學習提升對傳播產業的認識與努力斜槓的方向，最重要的是加入生成式AI原理與生成應用、法律素養與智財權等跨域知識。",
       "profile_en": "Combining journalism skills, radio, television and film skills, graphic communication skills, oral communication skills, communication management skills, information communication skills, digital multimedia skills, and public relations advertising skills to understand the primary skills of the communication profession in order to cope with the great changes in the communication industry in the future. Adaptability, and through this learning, improve the understanding of the communication industry and the direction of efforts. The most important thing is to add cross-domain knowledge such as generative AI principles and generative applications, legal literacy and intellectual property rights.",
+      "core_competencies": [],
       "objectives": "讓每位傳播學院的學生對傳播學院下所有學系的核心技術能取得基本的認識與簡單操作之能力，根據實際需要整合發揮。",
       "methods": "本課程授課方式為循環授課課程，特色技能教授以3週為1循環，上下學期30週10循環。技能授課以教授新聞傳播學院大一學生分組教授八大技能領域「新聞、廣播電視電影、口語傳播、公關廣告、圖文傳播、數位媒體設計、傳播管理、資訊傳播」並納入生成式AI素養技能，讓學生熟悉時勢趨勢、傳播實務技巧與基礎知識。",
       "grading": "1.本課程自第一週開始上課，倘若名字不在點名單中，請主動向任課老師登記姓名與學號。2.成績評定依各循環課程之授課老師訂定。3.重補修學生僅參與課程與課程作業，無需參與生成式AI素養與傳播技能班級成果競賽。",
@@ -1221,12 +1414,17 @@
           "date_range": "(1/10~1/16)",
           "content": "多元教學"
         }
+      ],
+      "sdgs": [
+        4,
+        8,
+        17
       ]
     },
     "199460": {
       "course_key": "199460",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199460",
-      "fetched_at": "2026-12-22T00:00:19+08:00",
+      "fetched_at": "2026-12-22T00:20:16+08:00",
       "name_raw": "生成式AI素養與傳播技能\nAI and Communication Skills",
       "code": "JCOM-116-03-A1",
       "class_group": "傳播學院一年級",
@@ -1237,6 +1435,7 @@
       "teacher": "杜雅雯、吳陳祥、連英佑、黃詩琪、謝孟儒",
       "profile_zh": "結合新聞技能、廣播電視電影技能、圖文傳播技能、口語傳播技能、傳播管理技能、資訊傳播技能、數位多媒體技能、公共關係廣告技能，以了解播專業之初階技能，以因應未來傳播產業巨變的應變能力，並藉由此學習提升對傳播產業的認識與努力斜槓的方向，最重要的是加入生成式AI原理與生成應用、法律素養與智財權等跨域知識。",
       "profile_en": "Combining journalism skills, radio, television and film skills, graphic communication skills, oral communication skills, communication management skills, information communication skills, digital multimedia skills, and public relations advertising skills to understand the primary skills of the communication profession in order to cope with the great changes in the communication industry in the future. Adaptability, and through this learning, improve the understanding of the communication industry and the direction of efforts. The most important thing is to add cross-domain knowledge such as generative AI principles and generative applications, legal literacy and intellectual property rights.",
+      "core_competencies": [],
       "objectives": "讓每位傳播學院的學生對傳播學院下所有學系的核心技術能取得基本的認識與簡單操作之能力，根據實際需要整合發揮。",
       "methods": "本課程授課方式為循環授課課程，特色技能教授以3週為1循環，上下學期30週10循環。技能授課以教授新聞傳播學院大一學生分組教授八大技能領域「新聞、廣播電視電影、口語傳播、公關廣告、圖文傳播、數位媒體設計、傳播管理、資訊傳播」並納入生成式AI素養技能，讓學生熟悉時勢趨勢、傳播實務技巧與基礎知識。",
       "grading": "1.本課程自第一週開始上課，倘若名字不在點名單中，請主動向任課老師登記姓名與學號。2.成績評定依各循環課程之授課老師訂定。3.重補修學生僅參與課程與課程作業，無需參與生成式AI素養與傳播技能班級成果競賽。",
@@ -1332,12 +1531,17 @@
           "date_range": "(1/10~1/16)",
           "content": "多元教學"
         }
+      ],
+      "sdgs": [
+        4,
+        8,
+        17
       ]
     },
     "199465": {
       "course_key": "199465",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199465",
-      "fetched_at": "2026-12-22T00:00:20+08:00",
+      "fetched_at": "2026-12-22T00:20:17+08:00",
       "name_raw": "生成式AI素養與傳播技能\nAI and Communication Skills",
       "code": "JCOM-116-04-A1",
       "class_group": "傳播學院一年級",
@@ -1348,6 +1552,7 @@
       "teacher": "邱志淳、秦琍琍、何默真、林亮竹、林嫻如",
       "profile_zh": "結合新聞技能、廣播電視電影技能、圖文傳播技能、口語傳播技能、傳播管理技能、資訊傳播技能、數位多媒體技能、公共關係廣告技能，以了解播專業之初階技能，以因應未來傳播產業巨變的應變能力，並藉由此學習提升對傳播產業的認識與努力斜槓的方向，最重要的是加入生成式AI原理與生成應用、法律素養與智財權等跨域知識。",
       "profile_en": "Combining journalism skills, radio, television and film skills, graphic communication skills, oral communication skills, communication management skills, information communication skills, digital multimedia skills, and public relations advertising skills to understand the primary skills of the communication profession in order to cope with the great changes in the communication industry in the future. Adaptability, and through this learning, improve the understanding of the communication industry and the direction of efforts. The most important thing is to add cross-domain knowledge such as generative AI principles and generative applications, legal literacy and intellectual property rights.",
+      "core_competencies": [],
       "objectives": "讓每位傳播學院的學生對傳播學院下所有學系的核心技術能取得基本的認識與簡單操作之能力，根據實際需要整合發揮。",
       "methods": "本課程授課方式為循環授課課程，特色技能教授以3週為1循環，上下學期30週10循環。技能授課以教授新聞傳播學院大一學生分組教授八大技能領域「新聞、廣播電視電影、口語傳播、公關廣告、圖文傳播、數位媒體設計、傳播管理、資訊傳播」並納入生成式AI素養技能，讓學生熟悉時勢趨勢、傳播實務技巧與基礎知識。",
       "grading": "1.本課程自第一週開始上課，倘若名字不在點名單中，請主動向任課老師登記姓名與學號。2.成績評定依各循環課程之授課老師訂定。3.重補修學生僅參與課程與課程作業，無需參與生成式AI素養與傳播技能班級成果競賽。",
@@ -1443,12 +1648,17 @@
           "date_range": "(1/10~1/16)",
           "content": "多元教學"
         }
+      ],
+      "sdgs": [
+        4,
+        8,
+        17
       ]
     },
     "199470": {
       "course_key": "199470",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199470",
-      "fetched_at": "2026-12-22T00:00:21+08:00",
+      "fetched_at": "2026-12-22T00:20:18+08:00",
       "name_raw": "生成式AI素養與傳播技能\nAI and Communication Skills",
       "code": "JCOM-116-05-A1",
       "class_group": "傳播學院一年級",
@@ -1459,6 +1669,7 @@
       "teacher": "胡紹嘉、孫瑋穜、邱耀弘、陳中宇、陳彥青",
       "profile_zh": "結合新聞技能、廣播電視電影技能、圖文傳播技能、口語傳播技能、傳播管理技能、資訊傳播技能、數位多媒體技能、公共關係廣告技能，以了解播專業之初階技能，以因應未來傳播產業巨變的應變能力，並藉由此學習提升對傳播產業的認識與努力斜槓的方向，最重要的是加入生成式AI原理與生成應用、法律素養與智財權等跨域知識。",
       "profile_en": "Combining journalism skills, radio, television and film skills, graphic communication skills, oral communication skills, communication management skills, information communication skills, digital multimedia skills, and public relations advertising skills to understand the primary skills of the communication profession in order to cope with the great changes in the communication industry in the future. Adaptability, and through this learning, improve the understanding of the communication industry and the direction of efforts. The most important thing is to add cross-domain knowledge such as generative AI principles and generative applications, legal literacy and intellectual property rights.",
+      "core_competencies": [],
       "objectives": "讓每位傳播學院的學生對傳播學院下所有學系的核心技術能取得基本的認識與簡單操作之能力，根據實際需要整合發揮。",
       "methods": "本課程授課方式為循環授課課程，特色技能教授以3週為1循環，上下學期30週10循環。技能授課以教授新聞傳播學院大一學生分組教授八大技能領域「新聞、廣播電視電影、口語傳播、公關廣告、圖文傳播、數位媒體設計、傳播管理、資訊傳播」並納入生成式AI素養技能，讓學生熟悉時勢趨勢、傳播實務技巧與基礎知識。",
       "grading": "1.本課程自第一週開始上課，倘若名字不在點名單中，請主動向任課老師登記姓名與學號。2.成績評定依各循環課程之授課老師訂定。3.重補修學生僅參與課程與課程作業，無需參與生成式AI素養與傳播技能班級成果競賽。",
@@ -1554,12 +1765,17 @@
           "date_range": "(1/10~1/16)",
           "content": "多元教學"
         }
+      ],
+      "sdgs": [
+        4,
+        8,
+        17
       ]
     },
     "199474": {
       "course_key": "199474",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199474",
-      "fetched_at": "2026-12-22T00:00:22+08:00",
+      "fetched_at": "2026-12-22T00:20:19+08:00",
       "name_raw": "生成式AI素養與傳播技能\nAI and Communication Skills",
       "code": "JCOM-116-06-A1",
       "class_group": "傳播學院一年級",
@@ -1570,6 +1786,7 @@
       "teacher": "杜雅雯、吳陳祥、連英佑、黃詩琪、鄭清元",
       "profile_zh": "結合新聞技能、廣播電視電影技能、圖文傳播技能、口語傳播技能、傳播管理技能、資訊傳播技能、數位多媒體技能、公共關係廣告技能，以了解播專業之初階技能，以因應未來傳播產業巨變的應變能力，並藉由此學習提升對傳播產業的認識與努力斜槓的方向，最重要的是加入生成式AI原理與生成應用、法律素養與智財權等跨域知識。",
       "profile_en": "Combining journalism skills, radio, television and film skills, graphic communication skills, oral communication skills, communication management skills, information communication skills, digital multimedia skills, and public relations advertising skills to understand the primary skills of the communication profession in order to cope with the great changes in the communication industry in the future. Adaptability, and through this learning, improve the understanding of the communication industry and the direction of efforts. The most important thing is to add cross-domain knowledge such as generative AI principles and generative applications, legal literacy and intellectual property rights.",
+      "core_competencies": [],
       "objectives": "讓每位傳播學院的學生對傳播學院下所有學系的核心技術能取得基本的認識與簡單操作之能力，根據實際需要整合發揮。",
       "methods": "本課程授課方式為循環授課課程，特色技能教授以3週為1循環，上下學期30週10循環。技能授課以教授新聞傳播學院大一學生分組教授八大技能領域「新聞、廣播電視電影、口語傳播、公關廣告、圖文傳播、數位媒體設計、傳播管理、資訊傳播」並納入生成式AI素養技能，讓學生熟悉時勢趨勢、傳播實務技巧與基礎知識。",
       "grading": "1.本課程自第一週開始上課，倘若名字不在點名單中，請主動向任課老師登記姓名與學號。2.成績評定依各循環課程之授課老師訂定。3.重補修學生僅參與課程與課程作業，無需參與生成式AI素養與傳播技能班級成果競賽。",
@@ -1665,12 +1882,17 @@
           "date_range": "(1/10~1/16)",
           "content": "多元教學"
         }
+      ],
+      "sdgs": [
+        4,
+        8,
+        17
       ]
     },
     "199773": {
       "course_key": "199773",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199773",
-      "fetched_at": "2026-12-22T00:00:23+08:00",
+      "fetched_at": "2026-12-22T00:20:20+08:00",
       "name_raw": "資訊傳播產業概論\nIntroduction to Information and Communication Industries",
       "code": "INFO-350-02-A1",
       "class_group": "資傳系三年級",
@@ -1681,6 +1903,23 @@
       "teacher": "阮明淑",
       "profile_zh": "資訊傳播產業乃指從事資訊及通訊傳播之行業。資傳產業是以數位內容為核心，透過數位化的技術進行數位資訊加值服務，並藉由資訊通訊科技傳遞訊息與達成各項資訊服務。產業內容含出版業、影音製作產業、數位節目播送業、電信產業、電腦軟體設計業、網路服務產業等。本課程介紹國內外資訊傳播產業概況、政府資訊傳播產業政策，主要企業公司與重要產品、服務與發展趨勢之介紹。",
       "profile_en": "The information and communication industries contain publishing industry, audio and video production industry, digital program broadcasting industry, telecommunications industry, computer software design industry, and network service industry. The course introduces the information and communication technology (ICT) industries in Taiwan and other countries, the ICT industrial policy of the government, major ICT companies, and the developing trends of ICT products and services.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": false
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "目標一、讓學生了解國內外資訊傳播產業概況。\n目標二、讓學生認識政府資訊傳播產業重要政策。\n目標三、讓學生熟悉資傳主要企業公司與重要產品、服務與發展趨勢。\n目標四、協助學生應用資傳產業相關知識、資源與產品，利於學生未來創業與就業。",
       "methods": "授課方式課堂講授、企業參訪、專題演講與課堂實作",
       "grading": "出席率20%\n平時作業30%\n期中報告20%\n期末報告30%",
@@ -1776,12 +2015,16 @@
           "date_range": "(1/10~1/16)",
           "content": "多元學習"
         }
+      ],
+      "sdgs": [
+        4,
+        9
       ]
     },
     "199761": {
       "course_key": "199761",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199761",
-      "fetched_at": "2026-12-22T00:00:24+08:00",
+      "fetched_at": "2026-12-22T00:20:21+08:00",
       "name_raw": "社群經營\nCommunity Management",
       "code": "INFO-231-01-A1",
       "class_group": "資傳系二年級",
@@ -1792,6 +2035,23 @@
       "teacher": "黃昭謀",
       "profile_zh": "網路社群是由使用者、資訊內容和群體互動所構成的有機體，如何透過內容和關係進行長期經營，並從中發掘與創造影響力，正是社群經營重要議題之一。本課程之學習目標著重使用者與社群定位，以及內容主題和互動關係的經營維繫，首先介紹基本概念，從個案研討分析比較差異，再藉平台實際操作以深化經驗，為後續相關課程建立先備知識。",
       "profile_en": "Virtual communities are organism consist of users, content and groups interaction. Therefore, main issues of community management are developing and creating influence to users by content and relationships long-term to manage. The course introduces students to mapping users and communities, as well organizing content topics and interaction relationships. The teaching methods include discussing basic concepts and case studies to got types difference and then through platform practice deepen the experience for related courses set up prior knowledge.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": false
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "網路社群是由使用者、資訊內容和群體互動所構成的有機體，如何透過內容和關係進行長期經營，並從中發掘與創造影響力，正是社群經營重要議題。本課程之學習目標，先著重社群定位和內容規劃，再由資訊的設計擴散，結合平台實例分析與受眾互動關係的經營維繫，以及社群數據評估效益，為後續相關課程建立先備知識。",
       "methods": "課堂講授/討論\n期中/期末報告",
       "grading": "一、個人學習心得20%\n1.\t請就本學期學習社群經營的過程撰寫1,500字心得，說明妳/你個人這學期的主要收穫和想法為何。請於12/17繳交\n二、期中企劃報告30%(每組3~5人)\n1.\t請任擇一有興趣的產品、服務、或品牌，蒐集和分析其現有的社群內容經營方式(網路競品分析)\n2.\t提出本組的企劃方向，說明：產品、服務或品牌定位、內容規劃、目標受眾\n三、期末報告 40%(請以期中企劃所提出的產品、服務、或品牌，繳交完整企劃報告)\n1.\t上台報告請繳交完整書面，報告內容包含：企劃主題、內容規劃、資訊呈現、平台宣傳、效益評估五大部分\n2.\t報告組請於課前準備簡報電子檔，於周一2400前給我上傳elearn\n3.\t未報告組須對每個報告組至少提問一個問題，並對報告內容進行評分\n四、出席率10%",
@@ -1887,12 +2147,15 @@
           "date_range": "(1/10~1/16)",
           "content": "01/07  多元學習"
         }
+      ],
+      "sdgs": [
+        4
       ]
     },
     "199762": {
       "course_key": "199762",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199762",
-      "fetched_at": "2026-12-22T00:00:26+08:00",
+      "fetched_at": "2026-12-22T00:20:22+08:00",
       "name_raw": "分類學原理與應用\nPrinciples and  Application of Classification",
       "code": "INFO-233-01-A1",
       "class_group": "資傳系二年級",
@@ -1903,6 +2166,23 @@
       "teacher": "阮明淑",
       "profile_zh": "分類是生活的基礎，也是資訊與知識組織不可或缺的技術，透過本課程希望讓同學熟悉分類學原理及各種分類法之應用並學會製作各種分類表。",
       "profile_en": "Classification is not only the fundamental of our daily life,  but also an important part in information/knowledge organization. Topics include principle of classification, applying classification schemes, and how to construct classification schemes.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": false
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "分類是生活的基礎，也是資訊與知識組織不可或缺的技術，本課程屬知識加值系列課程，透過本課程設計希望讓同學熟悉分類學原理及各種分類法之應用並學會如何製作各種分類表，可應用於諸多領域。",
       "methods": "上課、演講、小組討論、實作",
       "grading": "期中報告25 %；平時作業25 %；期末作業35 %；出席10 %；互動5 %",
@@ -1998,12 +2278,16 @@
           "date_range": "(1/10~1/16)",
           "content": "多元學習"
         }
+      ],
+      "sdgs": [
+        4,
+        11
       ]
     },
     "199772": {
       "course_key": "199772",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199772",
-      "fetched_at": "2026-12-22T00:00:27+08:00",
+      "fetched_at": "2026-12-22T00:20:23+08:00",
       "name_raw": "資訊傳播產業概論\nIntroduction to Information and Communication Industries",
       "code": "INFO-350-01-A1",
       "class_group": "資傳系三年級",
@@ -2014,6 +2298,23 @@
       "teacher": "莊道明",
       "profile_zh": "資訊傳播產業乃指從事資訊及通訊傳播之行業。資傳產業是以數位內容為核心，透過數位化的技術進行數位資訊加值服務，並藉由資訊通訊科技傳遞訊息與達成各項資訊服務。產業內容含出版業、影音製作產業、數位節目播送業、電信產業、電腦軟體設計業、網路服務產業等。本課程介紹國內外資訊傳播產業概況、政府資訊傳播產業政策，主要企業公司與重要產品、服務與發展趨勢之介紹。",
       "profile_en": "The information and communication industries contain publishing industry, audio and video production industry, digital program broadcasting industry, telecommunications industry, computer software design industry, and network service industry. The course introduces the information and communication technology (ICT) industries in Taiwan and other countries, the ICT industrial policy of the government, major ICT companies, and the developing trends of ICT products and services.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": false
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "資訊傳播產業乃指從事資訊及通訊傳播之行業。資傳產業是以數位內容為核心，透過數位化的技術進行數位資訊加值服務，並藉由資訊通訊科技傳遞訊息與達成各項資訊服務。本課程新科技與創業，介紹產業發展內容包新創產業類型、創業計畫、產品服務規劃、市場競爭分析、財務規劃、營運分析等完成創業計畫書與資訊傳播綜合分析進行創業報告與診斷。",
       "methods": "授課方式課堂講授、企業參訪、與課堂實作",
       "grading": "出席率15%\n期末考試20%\n平時作業30%\n實作練習40%",
@@ -2109,12 +2410,16 @@
           "date_range": "(1/10~1/16)",
           "content": "18.補充教學"
         }
+      ],
+      "sdgs": [
+        4,
+        9
       ]
     },
     "199786": {
       "course_key": "199786",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199786",
-      "fetched_at": "2026-12-22T00:00:28+08:00",
+      "fetched_at": "2026-12-22T00:20:24+08:00",
       "name_raw": "大型語言模型應用與傳播\nThe Application of Large Language Models in the Field of Communication",
       "code": "INFO-440-01-A1",
       "class_group": "資傳系四年級",
@@ -2125,6 +2430,23 @@
       "teacher": "林頌堅",
       "profile_zh": "本課程將介紹大型語言模型 (LLMs) 的概念、提示工程、檢索增強生成等技術，並探討 LLMs 在傳播領域的案例與應用。 課程內容包括： 1) LLMs 基礎；2) 提示工程；3) LLMs 應用：文本生成、資訊檢索、問答、對話、創意內容；4) LLMs在傳播領域的案例；5) LLMs 的未來趨勢。",
       "profile_en": "This course will introduce the concepts of Large Language Models (LLMs), prompt engineering, retrieval-augmented generation, and explore the cases and applications of LLMs in the field of communication.\nThe course content includes: 1) LLMs fundamentals; 2) Prompt engineering design; 3) LLMs applications: text generation, information retrieval, question answering, dialogue, creative content; 4) Case studies of LLMs in the field of communication; 5) Future trends of LLMs.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": false
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "本課程將從人工智慧的基本概念談起，並說明其應用方向與方式，然後簡單介紹實現人工智慧的程式語言python和相關套件，最終透過程式設計，開發合適的應用。\n課程目標包括：\n1. 能夠說明大型語言模型簡介與在傳播的應用。\n2. 能夠開發簡單大型語言模型應用。",
       "methods": "課堂講授、實務演練、學期專題\n修課同學須自行攜帶筆電",
       "grading": "課程參與 30%\n作業 30%\n學期專題 40%",
@@ -2220,12 +2542,16 @@
           "date_range": "(1/10~1/16)",
           "content": "1/12 多元形式補充教學"
         }
+      ],
+      "sdgs": [
+        4,
+        10
       ]
     },
     "199314": {
       "course_key": "199314",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199314",
-      "fetched_at": "2026-12-22T00:00:29+08:00",
+      "fetched_at": "2026-12-22T00:20:25+08:00",
       "name_raw": "0數位圖像製作實務\nPractical Digital Image Production",
       "code": "JCOM-130-02-A1",
       "class_group": "傳播學院",
@@ -2236,6 +2562,7 @@
       "teacher": "吳林展",
       "profile_zh": "本課程著重數位圖像製作與視覺創意表現，內容包括圖像編修、合成設計、插畫應用及數位繪圖技巧。透過案例分析與實作訓練，培養學生運用數位工具進行圖像創作與視覺設計之能力，強化作品表現與創意思維。",
       "profile_en": "This course focuses on digital image creation, including image editing, compositing, and illustration techniques. Students will enhance creative thinking and visual design skills through practical exercises.",
+      "core_competencies": [],
       "objectives": "透過影像處理、平面設計軟體，教授資傳系學生有關在資訊傳播上設計、應用能力，及讓學生提前準備大四時畢業製作所需之相關設計品能力。並透過作品集的建立讓學生習得編輯能力。",
       "methods": "電腦上機教學\n輔以影片教學",
       "grading": "出席20%\n課堂互動10%\n平時、期中、期末作業報告70%",
@@ -2341,12 +2668,15 @@
           "date_range": "",
           "content": "多元形式補充教學"
         }
+      ],
+      "sdgs": [
+        4
       ]
     },
     "199770": {
       "course_key": "199770",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199770",
-      "fetched_at": "2026-12-22T00:00:30+08:00",
+      "fetched_at": "2026-12-22T00:20:26+08:00",
       "name_raw": "0資料庫系統\nDatabase Management System",
       "code": "INFO-342-02-A1",
       "class_group": "資傳三乙",
@@ -2357,6 +2687,23 @@
       "teacher": "余顯強",
       "profile_zh": "學習資料庫系統之理論、應用技術與資料庫架構之分析方法。\n1.實習Microsoft SQL Server 2000 資料庫系統之操作與資料存取、建置。2.資料分析與正規化基礎。3.UML系統分析概念。",
       "profile_en": "This course studies the theory of relational database, application technology, and database system analysis. Exercise operation, setup, turning based on the production which issued by Microsoft SQL Server. Familiarize with database analysis, normalize, and study how to draw database structure using UML.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": true
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "學習資料庫系統之理論、應用技術、架構設計與分析之方法。\n1.實習Microsoft SQL Server 2015 資料庫系統之操作與資料存取、建置\n2.資料分析與正規化基礎\n3.UML系統分析概念及資料庫架構之圖示\n4. 網頁程式與資料庫存取應用",
       "methods": "上課與實機操作\n提醒說明：\n1. 務必上課前於請假系統請假。\n2. 病假須提供正式就診收據方能核銷。\n3. 因課程環境與分組之準備說明，加選必須第一、二周均有到課，否則仍會記錄為曠課。",
       "grading": "成績包括：出席率、期中與期末報告。\n1. 出席率(20%)：每堂到課以1分計算，遲到 (包含請假)該堂課則不予計分，缺課每堂扣兩分。學期出席率未達1/3(以實際上課堂數計算)成績以不及格計算。\n2. 期初線上測驗(20%)\n2. 期中線上考試(40%)\n3. 期末線上考試(40%)\n\n\n提醒說明：\n1. 務必上課前於請假系統請假。\n2. 病假須提供正式就診收據方能核銷。\n3. 因上課方式之說明、請假規則，與座位分配，加選必須第一、二周均有到課，否則會記錄為曠課。",
@@ -2452,12 +2799,15 @@
           "date_range": "(1/10~1/16)",
           "content": "課程回顧"
         }
+      ],
+      "sdgs": [
+        4
       ]
     },
     "199357": {
       "course_key": "199357",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199357",
-      "fetched_at": "2026-12-22T00:00:31+08:00",
+      "fetched_at": "2026-12-22T00:20:27+08:00",
       "name_raw": "傳播理論\nCommunication Theories",
       "code": "JCOM-202-06-A1",
       "class_group": "傳播學院二年級",
@@ -2468,6 +2818,7 @@
       "teacher": "江信昱",
       "profile_zh": "本課程之教學目標為：完整介紹傳播理論各主要領域，讓學生對傳播之學理和研究成果有具體且全面之瞭解，並且和其他相關課程如資訊素養、媒體識讀銜接，以及為傳播文化與進階之其他傳播學理課程及各領域之進階理論與研究方法課程奠定基礎。\n本課程初擬為四大領域如下(各領域授課主題依週次、班級及學生學習狀況作調整)：(一)理論與方法、(二)語言與符號、(三)大眾傳播理論、(四)科技與資訊。",
       "profile_en": "This course introduces different communication theories to aid students’ understanding of communication studies and important communication issues. There are several main topics: 1.Theories and methods; 2.language and symbols (human communication approaches);3. Mass communication approaches;4. Technology and information.",
+      "core_competencies": [],
       "objectives": "本課程的目的，在於引領同學認識基礎的傳播理論和傳播研究。其目標如下：\n1. 理解何謂傳播、從研究過程所累積建構的理論\n2. 藉由理論建構過程探討，了解方法、研究與理論三者關聯\n3. 運用理論以分析檢視當前社會情境的傳播現象，並培養反思與批判能力\n4. 著重導論與大眾傳播理論，並結合量化研究設計的基本概念與常用方法介紹",
       "methods": "課堂講授為主，討論為輔",
       "grading": "出席（採數字點名，每週必點名）：25%\n個人Theory Card（約10張）上網填寫：20%\n個人期末報告（上傳word）：45%\n第18週個人指定閱讀作業（上傳word） ：10%",
@@ -2563,12 +2914,16 @@
           "date_range": "(1/10~1/16)",
           "content": "多元自主學習-指定閱讀心得"
         }
+      ],
+      "sdgs": [
+        4,
+        16
       ]
     },
     "199756": {
       "course_key": "199756",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199756",
-      "fetched_at": "2026-12-22T00:00:33+08:00",
+      "fetched_at": "2026-12-22T00:20:28+08:00",
       "name_raw": "探索資訊傳播\nExploring Information and Communications",
       "code": "INFO-118-01-A1",
       "class_group": "資傳一甲",
@@ -2579,6 +2934,23 @@
       "teacher": "黃昭謀",
       "profile_zh": "本課程主要協助大一新生能夠全面了解資訊傳播領域。課程詳細介紹資訊與傳播產業相關領域之特色與發展方向，學習進入各個資傳產業先備知識。透過介紹最新的資傳產業動向與就業管道，學生從大一建立起對資訊、新媒體與傳播領域深度理解，透過全面性的課程學習地圖規劃，多元課程選課設計，讓學生能為未來的學習做好規劃和職涯超前部署的準備。",
       "profile_en": "The purpose of the course is to assist freshmen in their first year to gain a comprehensive understanding of information communication industries. The course provides a detailed introduction to the up-to-date trends of relative sectors of information and communication industries for facilitating students in acquiring foundational knowledge. Students can develop a profound understanding of information, new media, and communication fields in their freshman year by visiting companies of the information communication industries and alumni speeches. Through comprehensive curriculum map guides and multiple course selection designs, students are empowered to plan for their future learning and career preparation.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": false
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "本課程主要協助大一新生能夠全面了解資訊傳播領域。課程詳細介紹資訊與傳播產業相關領域之特色與發展方向，學習進入各個資傳產業先備知識。透過介紹最新的資傳產業動向與就業管道，學生從大一建立起對資訊、新媒體與傳播領域深度理解，透過全面性的課程學習地圖規劃，多元課程選課設計，讓學生能為未來的學習做好規劃和職涯超前部屬的準備。",
       "methods": "1.校友演講、2.校內外畢展參訪、3.晤談、4.課堂講解",
       "grading": "通過與不通過",
@@ -2674,12 +3046,15 @@
           "date_range": "(1/10~1/16)",
           "content": "01/08  多元學習"
         }
+      ],
+      "sdgs": [
+        4
       ]
     },
     "199764": {
       "course_key": "199764",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199764",
-      "fetched_at": "2026-12-22T00:00:34+08:00",
+      "fetched_at": "2026-12-22T00:20:29+08:00",
       "name_raw": "數位內容設計\nDigital Content Design",
       "code": "INFO-239-01-A1",
       "class_group": "資傳二甲",
@@ -2690,6 +3065,23 @@
       "teacher": "林頌堅",
       "profile_zh": "本課程旨在介紹設計數位內容的相關知識與技能。由於數位內容的傳播大多經由網際網路，因此也將說明各種網路平臺的特性。",
       "profile_en": "This course is designed to introduce the knowledge and skills related to designing digital content. Since most digital content is disseminated via the Internet, the characteristics of various Internet platforms will also be described.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": false
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "本課程將從生成式AI內容的理論與應用出發，帶領學生掌握生成式AI在自媒體內容製作中的運用，涵蓋企劃構思、腳本與視覺設計、生成技術實作、與現實素材整合，並最終完成兼具敘事性與創意的數位內容作品。課程強調創作倫理、使用者體驗與內容傳播效益，培養學生以AI為創作夥伴的整合性實務能力。",
       "methods": "口授、討論與小組實作",
       "grading": "出席與課堂參與 (30%)\n期中考(10%)\n期中企劃案與呈現(30%)\n期末作品與口頭發表(30%)",
@@ -2785,12 +3177,17 @@
           "date_range": "(1/10~1/16)",
           "content": "1/7 多元形式補充教學"
         }
+      ],
+      "sdgs": [
+        4,
+        9,
+        10
       ]
     },
     "199778": {
       "course_key": "199778",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199778",
-      "fetched_at": "2026-12-22T00:00:35+08:00",
+      "fetched_at": "2026-12-22T00:20:31+08:00",
       "name_raw": "資訊傳播專題（二）\nPracticum on Information & Communications II",
       "code": "INFO-365-01-A1",
       "class_group": "資傳三甲",
@@ -2801,6 +3198,23 @@
       "teacher": "阮明淑",
       "profile_zh": "以資訊傳播四年課程內容為範圍，根據個人研究興趣主題，自選一個主題完成一份作品。本課程透過發現問題、蒐集資訊、過濾與組織資訊、記錄研究過程，以增進學生獨立解決與專案管理能力。",
       "profile_en": "This course is to teach college students to do a research project. Students are asked to select a research topic, to collect research materials, to organize information, and finally to finish a research paper. Its learning objectives are to build up students’ independent solving problems, and the ability on research project management.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": false
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "本課程的目的在透過專題實作，整合資傳系所學各項專業知識與技能。\n課程內容包括專案規劃、需求分析、系統設計與提案、專案行銷、展場規劃等。",
       "methods": "講解、分組討論與報告、計畫書撰寫",
       "grading": "課程參與10%\n個人線上履歷作業10%\n資傳前瞻技術研讀10%\n觀展心得10%\n比賽成果60%(兩項比賽各30%)",
@@ -2896,12 +3310,16 @@
           "date_range": "(1/10~1/16)",
           "content": "多元自主學習"
         }
+      ],
+      "sdgs": [
+        4,
+        8
       ]
     },
     "199754": {
       "course_key": "199754",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199754",
-      "fetched_at": "2026-12-22T00:00:37+08:00",
+      "fetched_at": "2026-12-22T00:20:32+08:00",
       "name_raw": "資訊傳播概論\nIntroduction to Information and Communication",
       "code": "INFO-115-01-A1",
       "class_group": "資傳一甲",
@@ -2912,6 +3330,23 @@
       "teacher": "莊道明",
       "profile_zh": "隨著網際網路服務功能多元發展，Internet將逐漸取代傳統媒體，成為一股新興大媒體。如何透過網際網路通路，將各種資訊內容從事有意義的規劃、組織、編輯與傳播，即成為當今各網站重要的課題。本課程主要介紹資訊內容設計、加值、整理、傳播與行銷等概念，為後續課程奠立基本概念。本課程學習目標將採取個案研討方式，將實際個案引用到課堂討論當中。",
       "profile_en": "The Internet has become a powerful big-media which quickly and easily transfer digital information between people to people, people to company, and company to company. How to quickly access relevant information from the Internet, how to do business on the Internet, and how to inform citizens of government policies are important issues in information society. The course introduces students to the content development issues on the Internet, including webpage’s design, web information value adding, information collection, and information marketing. The teaching methods include oral speech, case studies, and on-site visiting.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": false
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "網際網路整合電腦與傳播技術，已將傳統媒體數位轉型到數位匯流趨勢。網際網路通路將訊息內容有意義企劃、組織、整理與選擇傳播途徑，不但改變大眾使用媒體行為，且是資訊社會主要趨勢。\n本概論課程介紹資訊媒體核心理論，建立同學對資訊設計、知識加值與網路傳播概念。課程將透過節目企劃、學校設備進行直播操作，分析後台數據等實務操作，以整合課程知識。在理論實務並重下達到學習目標。",
       "methods": "課堂講授\n線上直播實作\n企業參訪(選擇性)",
       "grading": "出席率15％\n日常成績40%\n期中考20%\n線上直播實作25%",
@@ -3007,12 +3442,15 @@
           "date_range": "(1/10~1/16)",
           "content": "18.多元補充教學\n*同學課程個別諮詢與線上教材學習參考"
         }
+      ],
+      "sdgs": [
+        4
       ]
     },
     "199774": {
       "course_key": "199774",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199774",
-      "fetched_at": "2026-12-22T00:00:38+08:00",
+      "fetched_at": "2026-12-22T00:20:33+08:00",
       "name_raw": "使用者研究與服務設計\nUser Studies and service design",
       "code": "INFO-360-01-A1",
       "class_group": "資傳三甲",
@@ -3023,6 +3461,23 @@
       "teacher": "凃佩君",
       "profile_zh": "本課程在理論部分，試圖讓同學了解使用者經驗在產品、網站、訊息設計的重要性，以及如何進行使用者經驗探索，並融入產品和服務設計中。使用者研究和服務設計是產品與服務系統間的整體解決方案，它整合產品、策略、服務與設計，在使用者導向的顧客體驗上，創新企業服務模式，以設計推升服務能量。在實務部分，將帶領同學應用服務設計的方法和工具，實際進行服務設計的規劃和模擬，以創造組織新思維。",
       "profile_en": "The aim of this course is to provide understanding the importance and methods of user study, service design and confidence with its application (how to investigate users&#39; wants, needs, contexts, motivations, expectations and tasks) and limitations.   Broadly the objectives are for students to appreciate the purpose and role of service design in the marketing process; understand the limitations of service design in regard to management; know the administration and procedures that apply in the marketing; understand the purpose of developing follow-up procedures, and the options for designing these procedures.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": false
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": true
+        }
+      ],
       "objectives": "一、培養學生從市場與使用者的角度進行使用者研究，包括目標受眾分析、行為脈絡理解與關鍵痛點的發掘。\n二、訓練學生熟練設計思考與服務設計的完整方法鏈：從利害關係人地圖、脈絡調查、人物誌、同理心地圖、顧客旅程圖，到價值主張、商業模式、服務藍圖、原型設計與驗證，能將使用者洞察一棒接一棒地轉化為具吸引力且可溝通的服務與體驗方案。\n三、強化學生的品牌洞察能力，透過接觸點稽核與落差分析，發現服務接觸點上真正發生的事，並理解品牌如何藉由使用者洞察與服務設計，提升消費者參與、商業可行性與品牌影響力。\n四、提升學生跨領域協作、將創意概念轉化為具體服務方案與傳播策略，並能有效傳達設計理念的綜合能力，於遊戲化學習情境中激發主動探索的精神。",
       "methods": "講授與實作各半。\n以一個貫穿學期的服務設計專案為主軸，並搭配《專案練習手冊》（14 張作業單，從利害關係人地圖到服務藍圖逐棒練習）。\n學期前段安排一次課堂乾跑，於壓縮時程內走過完整方法鏈以建立路徑感；正式專案再深入演練一次，使方法鏈經兩輪反覆達到熟練。\n另搭配業界講師分享真實市場案例。",
       "grading": "期中專案（定義段成果：人物誌、顧客旅程圖與觀點陳述）：30%\n期末專案（服務方案、原型驗證與傳播策略發表）：40%\n接觸點田野作業（品牌洞察）：10%\n課程參與表現：10%\n課堂出勤：10%",
@@ -3118,12 +3573,15 @@
           "date_range": "(1/10~1/16)",
           "content": "多元補充教學週"
         }
+      ],
+      "sdgs": [
+        9
       ]
     },
     "199763": {
       "course_key": "199763",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199763",
-      "fetched_at": "2026-12-22T00:00:39+08:00",
+      "fetched_at": "2026-12-22T00:20:34+08:00",
       "name_raw": "資訊檢索與創意寫作\nInformation Search and Creative Writing",
       "code": "INFO-234-01-A1",
       "class_group": "資傳系二年級",
@@ -3134,6 +3592,23 @@
       "teacher": "阮明淑",
       "profile_zh": "本課程介紹媒體資料庫與網路資訊類型、使用特點和查詢方式，導引學生以創意發想方式，進行研究專題計畫書、行銷企畫書、網站企劃案、微影片企劃撰寫。",
       "profile_en": "This object of the course is to introduce the types, usage, and search methods of media databases and digital information, and to guides students to write research proposals, marketing plans, website development plans, and short film-making projects in an innovative strategy.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": false
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "本課程在引導學生發展創意寫作表達技能，課程目標如下：\n1.培養分析資訊需求與擬定檢索策略能力\n2.瞭解資訊的產出與傳播歴程，學習建立個人有效、長期且有品質的資訊資源\n3.透過寫作激發創意思考，增進溝通表達與解決問題的能力",
       "methods": "授課過程中將依課程主題提供不同型式的教學方式，\n包含課堂講授與閱讀筆記、討論、團體書寫與報告分享、\n及影片與主題講座等",
       "grading": "課堂出席與表現30%、個人作業35%、團體作業35%",
@@ -3229,12 +3704,16 @@
           "date_range": "(1/10~1/16)",
           "content": "Final"
         }
+      ],
+      "sdgs": [
+        4,
+        17
       ]
     },
     "199373": {
       "course_key": "199373",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199373",
-      "fetched_at": "2026-12-22T00:00:40+08:00",
+      "fetched_at": "2026-12-22T00:20:35+08:00",
       "name_raw": "傳播與文化\nCommunication and Culture",
       "code": "JCOM-301-01-A1",
       "class_group": "傳播學院",
@@ -3245,6 +3724,7 @@
       "teacher": "黃昭謀",
       "profile_zh": "本課程嘗試介紹各種關於文化的論述，以使學生們瞭解到與之相關的整個知識架構與思維方式，並藉著討論社會現象來深化過往學習到的理論，以激發他們在傳播實務方面的感受與製作能力。這種對於文化與媒介的關懷極為廣泛，包含了文化創意產業，以及源自於歐美各國的文化研究觀點。在「現代與後現代」、「東方與西方」、「殖民與後殖民」，以及「全球化與本土化」的語境中，學生們將會關注到資訊社會中傳播科技與流行文化的共構關係。",
       "profile_en": "This course examines cultural discourses, including economics of creativity and ideas of cultural study which was originated and developed in the West nations. The course is designed to give the student an understanding of the major theoretical positions employed by scholars concerning culture and media. It also deals with communications associated with the various theoretical positions. Students are reminded of the co-construction relationship between communication technology and popular culture in information society. A wide range of phenomena are addressed in the course, including the context of modernism and post-modernism, the East and the West, colonialism and post-colonialism, globalization and localization.",
+      "core_competencies": [],
       "objectives": "本課程是大一「媒體識讀」、大二「傳播理論」的延伸，但更著重學習者對於日常生活現象的檢視與省思，並借助「文化研究」的理論視域，培養具批判性問題意識。\n這門課不全然只為學術目的，更希望學習者能關懷周遭日常的文化樣態；因此在課程設計會以影視文本為例引發討論，而後結合理論分析，藉以能從更廣泛的視野，來理解傳播與文化的關聯。",
       "methods": "課堂討論講授",
       "grading": "一、個人課堂導讀報告20%\n1.\t為利於討論分享，從第六周起每周會安排6~7位同學分別擔任課堂例子報告與提問\n(1).\t上台報告者請用圖片、影像或文字...等各種素材呈現說明例子，但勿超過5張ppt\n(2).\t未上台者請負責回應或提問報告同學問題\n(3).\t兩者皆應於報告當周，繳交繳交書面作業\n2.\t報告內容請就所抽中當週上課之文化專題，試著說明：所挑選例子和本周主題以及與妳/你日常生活的關聯；請將主題撰寫成約1000字報告、逾期不候\n3.\t勿抄襲、也不要從網路抓文章來貼，違者這部份零分。\n二、出席率、課堂討論 20%\n1.\t請帶著問題來，課堂討論是對妳/你思考與表達能力的訓練。\n2.\t每位同學至少得在學期間，針對課堂導讀報告提問一次\n3.\t遲到、上課睡覺、玩電腦、手機等列入課堂考評，請勿無故缺席，有事請假請出示文件證明。\n三、影像教學心得： 20%\n1.\t《馬克思：時代青年》心得請於隔週(1005)繳交，逾期不候。\n2.\t是心得，不是影評，勿抄襲、也不要從網路貼文，違者這部份零分。\n四、期末報告40%\n1.\t每組約3~5人，請於班代收齊分組名單\n2.\t各組應於期末報告前，就報告主題與內容方向，至少與我討論兩次\n3.\t期末報告內容包含「案例介紹」與「本組觀點」兩部分，並撰寫成完整的書面報告\n4.\t報告組請於課前準備簡報電子檔，於周日2400前給我上傳elearn；課後請繳交完整書面資料(包含同學提問與答案整理)\n5.\t未報告組別需擔任評分與課堂提問：未報告組須對每個報告組至少提問一個問題，並對報告內容進行評分",
@@ -3340,12 +3820,16 @@
           "date_range": "(1/10~1/16)",
           "content": "多元學習"
         }
+      ],
+      "sdgs": [
+        4,
+        16
       ]
     },
     "199766": {
       "course_key": "199766",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199766",
-      "fetched_at": "2026-12-22T00:00:42+08:00",
+      "fetched_at": "2026-12-22T00:20:36+08:00",
       "name_raw": "生成式AI的內容核實\nContent Verification for Generative AI",
       "code": "INFO-242-01-A1",
       "class_group": "資傳系二年級",
@@ -3356,6 +3840,23 @@
       "teacher": "江信昱、郭冠麟",
       "profile_zh": "「我們在資訊上成長茁壯，但我們也可能被它扼殺」，當下時代既是科技社會變遷的必然，也是形塑全球「數據衝擊」（Data Shock）的主因。與前網路時代相比，資訊或數據爆炸增長是一種巨大的負擔，尤其當人們越來越難區分其真假（如假新聞、社群帳號反串等）與從中提取正確訊息時，由「資訊解釋障礙」引發的數據失真、數據欺騙、真相操弄等新議題迫切需要關注。本課程主要從人工智慧哲學與證據真實角度出發，帶領同學認識AI互動中的真實與幻覺，與此同時，如何強化使用者的判斷技能或基礎素養，更是驅使雙方共學的動力。課程內容包含認識人工智慧哲學、人的認知誤差、證據真實與查核技巧、數據欺騙到AI幻覺、AI溝通與提示協作等主題。預期學生修完此課程後，一是利於銜接後續資料分析相關課程，二是培力具數據素養基礎能力的AI溝通師，避免結果誤判的同時，也再次呼籲人們正視全球數據衝擊下的證據真實必要性。",
       "profile_en": "“We are flourishing in the realm of information, but we also run the risk of being strangled by it.” The current era is not only an inevitable result of technology and social change but also the main cause of shaping the global &#39;Data Shock.&#39; Compared to the pre-internet age, the explosive growth of information or data is a tremendous burden, especially when people find it increasingly difficult to distinguish truth from falsehood (such as fake news, impersonation on social media, etc.) and extract accurate information from it. Issues such as data distortion, data deception, and manipulation of truth caused by the &#39;information interpretation barrier&#39; urgently require attention. This course starts from the perspective of artificial intelligence philosophy and evidence reality, leading students to understand reality and hallucination in AI interaction. At the same time, how to strengthen users&#39; judgment skills or basic literacy is what drives both parties to learn together. The course content includes understanding the philosophy of artificial intelligence, human cognitive errors, true evidence and verification, from data deception to AI hallucination, AI communication, and collaborative prompting, among other topics. Upon completing this course, it is expected that students will, firstly, be better equipped to connect to subsequent courses related to data analysis. Secondly, they will be empowered as AI communicators with foundational data literacy. Furthermore, it is reiterated that people must acknowledge the necessity of evidence authenticity in the face of global data shock.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": false
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "本課程主要從人工智慧哲學與證據真實角度出發，帶領同學認識AI互動中的真實與幻覺，與此同時，如何強化使用者的判斷技能或基礎素養，更是驅使雙方共學的動力。課程內容包含認識人工智慧哲學、人的認知誤差、證據真實與查核技巧、數據欺騙到AI幻覺、AI溝通與提示協作等主題。預期學生修完此課程後，一是利於銜接後續資料分析相關課程，二是培力具數據素養基礎能力的AI溝通師，避免結果誤判的同時，也再次呼籲人們正視全球數據衝擊下的證據真實必要性。",
       "methods": "講授、案例演練",
       "grading": "出席（30%）\n小組期中-生成式AI內容核實技能書（20%）\n小組期末-生成式AI內容查核報告（40%）\n個人自主學習-反思作業（10%）",
@@ -3451,12 +3952,16 @@
           "date_range": "(1/10~1/16)",
           "content": "多元自主學習－個人學習反思作業"
         }
+      ],
+      "sdgs": [
+        10,
+        12
       ]
     },
     "199775": {
       "course_key": "199775",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199775",
-      "fetched_at": "2026-12-22T00:00:43+08:00",
+      "fetched_at": "2026-12-22T00:20:37+08:00",
       "name_raw": "使用者研究與服務設計\nUser Studies and service design",
       "code": "INFO-360-02-A1",
       "class_group": "資傳三乙",
@@ -3467,6 +3972,23 @@
       "teacher": "陳俊廷",
       "profile_zh": "本課程在理論部分，試圖讓同學了解使用者經驗在產品、網站、訊息設計的重要性，以及如何進行使用者經驗探索，並融入產品和服務設計中。使用者研究和服務設計是產品與服務系統間的整體解決方案，它整合產品、策略、服務與設計，在使用者導向的顧客體驗上，創新企業服務模式，以設計推升服務能量。在實務部分，將帶領同學應用服務設計的方法和工具，實際進行服務設計的規劃和模擬，以創造組織新思維。",
       "profile_en": "The aim of this course is to provide understanding the importance and methods of user study, service design and confidence with its application (how to investigate users&#39; wants, needs, contexts, motivations, expectations and tasks) and limitations.   Broadly the objectives are for students to appreciate the purpose and role of service design in the marketing process; understand the limitations of service design in regard to management; know the administration and procedures that apply in the marketing; understand the purpose of developing follow-up procedures, and the options for designing these procedures.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": false
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": true
+        }
+      ],
       "objectives": "本課程在理論部分，讓同學瞭解為何要進行使用者研究，使用者研究的方法，透過理論說明與實作，讓同學瞭解使用者研究的重要性，並學習將研究結果融入產品和服務設計中。\n使用者研究和服務設計是產品與服務系統間的整體解決方案，其整合產品、策略、服務與設計，在以使用者為導向的顧客體驗上，創新企業服務模式，以設計推升服務能量。\n實務部分，帶領同學應用服務設計的方法和工具，實際進行服務設計的規劃和模擬，以創造組織新思維。",
       "methods": "如遇學校宣布線上上課 網址與說明如下\n1.線上上課時會使用Google Meet 原則上上課前10分鐘會開啟 中途若斷線了 請再連線 網址是一樣的\n2.請準備耳Mic和有攝影機的電腦或直接用平板或手機也可以\n3.請在要上課的電腦或行動裝置上先安裝Google Meet軟體或使用線上版 若不是學校Google帳號登入 請打［學號+姓名］上課前10分鐘老師會開教室喔 網址如下\nhttps://meet.google.com/sby-nmet-axu\n可以加我的Line: stt945 請先告訴我你是誰\n若無法登錄 或是其他問題 可以問同學或直接跟我聯絡喔\n\n教師授課\n分組實作\n校內或校外參訪",
       "grading": "專題創意30%\n企業之服務設計40%\n課堂參與討論30%",
@@ -3562,12 +4084,15 @@
           "date_range": "(1/10~1/16)",
           "content": "多元補充教學週(二)"
         }
+      ],
+      "sdgs": [
+        9
       ]
     },
     "199758": {
       "course_key": "199758",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199758",
-      "fetched_at": "2026-12-22T00:00:44+08:00",
+      "fetched_at": "2026-12-22T00:20:38+08:00",
       "name_raw": "0程式設計概論\nIntroduction to Programming Language",
       "code": "INFO-222-01-A1",
       "class_group": "資傳二甲",
@@ -3578,6 +4103,23 @@
       "teacher": "余顯強",
       "profile_zh": "以Java程式語言為主，學習發展工具的使用、程式語法，並著重在如何從程序導向語言轉換至物件導向語言之理論與方法。",
       "profile_en": "Based on the JAVA programming language, study how to use the JAVA System Development Kit (SDK), coding skill, and learn the theory and method from procedure programming to object-oriented language.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": false
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "學習Java語言、以及物件導向程式設計之理論與方法\n1. Java技術導覽\n2. 物件導向觀念\n3. 程式語法與應用\n4. 類別設計\n5. Code reading & Vibe coding",
       "methods": "課堂授課與上機練習\n提醒說明：\n1. 務必上課前於請假系統請假。\n2. 病假須提供正式就診收據方能核銷。\n3. 因課程環境與分組之準備說明，加選必須第一、二周均有到課，否則仍會記錄為曠課。",
       "grading": "實體上課時採取教室筆試：\n出席加分(36%) + 期中考試(45%) + 期末考試(45%) + 加扣分遲到扣總分一分；曠課每堂扣總分兩分。\n若違反上課規範(多次講話、玩手機等非關授課活動事項)則不給予出席加分分數。\n務必上課前於請假系統請假。\n病假須提供正式就診收據方能核銷。\n因課程環境與分組之準備說明，\n加選必須第一、二周均有到課，否則仍會記錄為曠課。",
@@ -3673,12 +4215,15 @@
           "date_range": "(1/10~1/16)",
           "content": "課程回顧"
         }
+      ],
+      "sdgs": [
+        4
       ]
     },
     "201620": {
       "course_key": "201620",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=201620",
-      "fetched_at": "2026-12-22T00:00:45+08:00",
+      "fetched_at": "2026-12-22T00:20:39+08:00",
       "name_raw": "校外專業實習(一)\nOff-Campus Professional Internship I",
       "code": "JCOM-407-02-A1",
       "class_group": "傳播學院",
@@ -3689,6 +4234,7 @@
       "teacher": "吳林展",
       "profile_zh": "培養傳播學院所屬系所學生利用學期間或寒、暑假，投入業界、實作現場的學習訓練，並期使同學得以將理論與實務相互結合。",
       "profile_en": "To cultivate students  from the departments under the School of Communication to engage in industry internships and hands-on practical training during the academic term or winter and summer breaks, with the goal of helping them integrate theory with practice.",
+      "core_competencies": [],
       "objectives": "本課程提供修習同學於校外的傳播機構，進行校外實務工作經驗之培養，期使同學得以認識\n傳播工作的實際工作環境，並期使同學得以將理論與實務相互結合\n本課程鼓勵大三、大四同學修習，以使同學認識校外實務工作環境，體認理論與實務之關連\n性；相關資訊請有興趣修習課程之同學及早規劃，或與指導老師、助教詳談，並可上網路教\n學平台，點選「校外實習」以獲取更多關於本課程的資訊。",
       "methods": "實習地點由申請之修習學生與指導教授商議後決定\n實習規則依本系訂定之「校內外實習手冊」辦理。\n修習課程同學需於實習單位進行實習達140~160小時，於期末與同學分享實習心得及成\n果，並與授課老師檢視回顧實習狀況。",
       "grading": "撰寫實習日誌，含工作內容、心得、觀念分享、新知分享、檢討與建議，以週為單位，每週\n至少300字。\n實習日誌20%\n實習心得分享20%\n實習單位60%",
@@ -3784,12 +4330,19 @@
           "date_range": "(1/10~1/16)",
           "content": "實習資料補充"
         }
+      ],
+      "sdgs": [
+        4,
+        5,
+        8,
+        9,
+        17
       ]
     },
     "199759": {
       "course_key": "199759",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199759",
-      "fetched_at": "2026-12-22T00:00:46+08:00",
+      "fetched_at": "2026-12-22T00:20:40+08:00",
       "name_raw": "0程式設計概論\nIntroduction to Programming Language",
       "code": "INFO-222-02-A1",
       "class_group": "資傳二乙",
@@ -3800,6 +4353,23 @@
       "teacher": "陳俊廷",
       "profile_zh": "以Java程式語言為主，學習發展工具的使用、程式語法，並著重在如何從程序導向語言轉換至物件導向語言之理論與方法。",
       "profile_en": "Based on the JAVA programming language, study how to use the JAVA System Development Kit (SDK), coding skill, and learn the theory and method from procedure programming to object-oriented language.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": false
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "學習Java語言、物件導向程式設計之理論與實作，包括：\n1.Java技術導覽\n2.物件導向觀念\n3.程式語法與應用\n4. 類別設計",
       "methods": "如遇學校宣布線上上課 網址與說明如下\n1.線上上課時會使用Google Meet 原則上上課前10分鐘會開啟 中途若斷線了 請再連線 網址是一樣的\n2.請準備耳Mic和有攝影機的電腦或直接用平板或手機也可以\n3.請在要上課的電腦或行動裝置上先安裝Google Meet軟體或使用線上版 若不是學校Google帳號登入 請打［學號+姓名］上課前10分鐘老師會開教室喔 網址如下\nhttps://meet.google.com/sby-nmet-axu\n可以加我的Line: stt945 請先告訴我你是誰\n若無法登錄 或是其他問題 可以問同學或直接跟我聯絡喔\n教師授課與上機實習",
       "grading": "期中考(30%)\n期末考(30%)\n作業(40%)\n分數計算方式於第一周上課時說明",
@@ -3895,12 +4465,15 @@
           "date_range": "(1/10~1/16)",
           "content": "多元補充教學週(二)"
         }
+      ],
+      "sdgs": [
+        4
       ]
     },
     "199781": {
       "course_key": "199781",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199781",
-      "fetched_at": "2026-12-22T00:00:48+08:00",
+      "fetched_at": "2026-12-22T00:20:41+08:00",
       "name_raw": "0AI協作程式設計\nAI Collaborative Programming",
       "code": "INFO-369-01-A1",
       "class_group": "資傳系三年級",
@@ -3911,6 +4484,23 @@
       "teacher": "劉立民",
       "profile_zh": "現代的人工智慧工具統整了大量網路上各個程式語言的官方文件與答問片段，可以協助我們迅速地解決程式問題，大幅度降低程式設計解決問題的門檻。本課程介紹AI協作程式設計，讓同學可以具備使用各項強大AI協作工具的能力。本課程介紹以下主題：\n* 大語言模型簡介與其限制\n* AI程設開發工具\n* AI協作測試分析與案例\n* AI協作Problem-solving實作\n* AI協作資料庫邏輯設計\n* AI協作資料庫實體設計\n* AI協作資料樣本生成\n* AI協作資料查詢命令生成。",
       "profile_en": "Modern artificial intelligence tools integrate a large number of official documents and Q&amp;A program snippets of various programming languages on the Internet, which can help us solve problems quickly and greatly lower the threshold for programming to solve problems. This course provides a complete introduction to AI collaboration programming, allowing students to have the ability to use various powerful AI collaboration tools. This course introduces: Large Language Models and their limitations, AI programming development tools, AI collaboration test analysis and cases, JavaScript, Java programming collaboration case descriptions. AI collaboration database logical design, entity design, sample generation, query command generation.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": false
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "本課程教學目標在引導學生如何使用現代化AI語言模型，協助各方面的程式設計。\n\n主題包含四個方面：\n1: 程式設計相關的提示工程\n2: JavaScript程式設計與AI協作\n3: Java與AI協作\n4: 資料庫程式設計與AI協作",
       "methods": "講授，上機\n\n進度依照實際上課狀況調整",
       "grading": "實作，報告。",
@@ -4006,12 +4596,15 @@
           "date_range": "(1/10~1/16)",
           "content": "多元學習作品分享"
         }
+      ],
+      "sdgs": [
+        4
       ]
     },
     "199776": {
       "course_key": "199776",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199776",
-      "fetched_at": "2026-12-22T00:00:49+08:00",
+      "fetched_at": "2026-12-22T00:20:43+08:00",
       "name_raw": "資訊資源與組織\nInformation Resources and Organization",
       "code": "INFO-363-01-A1",
       "class_group": "資傳三甲",
@@ -4022,6 +4615,23 @@
       "teacher": "江思嫺",
       "profile_zh": "在許多環境中，如圖書館、檔案管、博物館、網路及辦公室，都需要將各種組織的資訊或知識資源進行整理，以提供檢索、應用及保存。\n本課程將介紹資訊(知識)資源組織的理論與方法，及組織資訊(知識)資源之各種工具與應用，俾使學生在修畢本課程後，具備為資訊服務單位或企業組織規劃量身訂作資訊(知識)資源組織策略及執行之能力。",
       "profile_en": "In many environments such as libraries, archives, museums, networks, and offices, it is necessary to organize information or knowledge resources of various organizations to provide retrieval, application and preservation.\nThis course will introduce the theories and methods of information (knowledge) resource organization, as well as various tools and applications for organizing information (knowledge) resources, so that the students will be able to tailor-made planning for information service units or corporate organizations to organize strategies and implement information (knowledge) resources after completing the course.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": true
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "網路與實體皆充斥難以計數的資訊知識資源，對於知識組織概念、方法與實務應用已成為現在知識工作者需要認知並加以應用之技能範疇。\n有鑑於此，本系提供一門概論性課程，讓同學熟悉不同資訊源與資訊環境下的知識組織之理論與實務，\n培養同學具備數位資訊鑑別、檢索、組織、分析與管理之基礎能力及實務操作技巧。",
       "methods": "每週主題文章討論、練習；專題演講；\n小組報告",
       "grading": "1. 平時出席及課堂互動 （50% ）\n2. 期中報告 (20%)\n3. 期末報告 (30%)",
@@ -4117,12 +4727,16 @@
           "date_range": "(1/10~1/16)",
           "content": "多元學習"
         }
+      ],
+      "sdgs": [
+        4,
+        12
       ]
     },
     "199777": {
       "course_key": "199777",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199777",
-      "fetched_at": "2026-12-22T00:00:50+08:00",
+      "fetched_at": "2026-12-22T00:20:44+08:00",
       "name_raw": "資訊資源與組織\nInformation Resources and Organization",
       "code": "INFO-363-02-A1",
       "class_group": "資傳三乙",
@@ -4133,6 +4747,23 @@
       "teacher": "阮明淑",
       "profile_zh": "在許多環境中，如圖書館、檔案管、博物館、網路及辦公室，都需要將各種組織的資訊或知識資源進行整理，以提供檢索、應用及保存。\n本課程將介紹資訊(知識)資源組織的理論與方法，及組織資訊(知識)資源之各種工具與應用，俾使學生在修畢本課程後，具備為資訊服務單位或企業組織規劃量身訂作資訊(知識)資源組織策略及執行之能力。",
       "profile_en": "In many environments such as libraries, archives, museums, networks, and offices, it is necessary to organize information or knowledge resources of various organizations to provide retrieval, application and preservation.\nThis course will introduce the theories and methods of information (knowledge) resource organization, as well as various tools and applications for organizing information (knowledge) resources, so that the students will be able to tailor-made planning for information service units or corporate organizations to organize strategies and implement information (knowledge) resources after completing the course.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": true
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "網路與實體皆充斥難以計數的資訊知識資源，對於知識組織概念、方法與實務應用已成為現在知識工作者需要認知並加以應用之技能範疇。有鑑於此，本系提供一門概論性課程，讓同學熟悉不同資訊源與資訊環境下的知識組織之理論與實務，培養同學具備數位資訊鑑別、檢索、組織、分析與管理之基礎能力及實務操作技巧。",
       "methods": "每週主題文章討論、練習；專題演講；小組報告",
       "grading": "期中報告30%、期末作業35%、作業互動25%、出席10%",
@@ -4228,12 +4859,16 @@
           "date_range": "(1/10~1/16)",
           "content": "多元學習"
         }
+      ],
+      "sdgs": [
+        4,
+        12
       ]
     },
     "199765": {
       "course_key": "199765",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=199765",
-      "fetched_at": "2026-12-22T00:00:52+08:00",
+      "fetched_at": "2026-12-22T00:20:45+08:00",
       "name_raw": "數位內容設計\nDigital Content Design",
       "code": "INFO-239-02-A1",
       "class_group": "資傳二乙",
@@ -4244,6 +4879,23 @@
       "teacher": "江信昱",
       "profile_zh": "本課程旨在介紹設計數位內容的相關知識與技能。由於數位內容的傳播大多經由網際網路，因此也將說明各種網路平臺的特性。",
       "profile_en": "This course is designed to introduce the knowledge and skills related to designing digital content. Since most digital content is disseminated via the Internet, the characteristics of various Internet platforms will also be described.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": false
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "本課程將從AI生成內容談起，然後利用當前的AI生成內容技術編寫與製作各種自媒體所需的內容，並與現實產物結合為一順暢可讀的作品。",
       "methods": "講授、作業演練",
       "grading": "出席（30%）：請依照學校規定進行線上請假，不接受其他形式請假（心理調適假為例外情況）\n小組期中企劃（20%）：腳本+分鏡圖，並依照規定製作3分鐘PPT\n小組期末作品（40%）：完成一支解釋/評論型的橫式影片，時長為20分鐘內（不可低於10分鐘），採現實素材＋生成式AI素材混和，其素材數量要求請見第一周簡報\n個人學習反思作業（10%）",
@@ -4339,12 +4991,17 @@
           "date_range": "(1/10~1/16)",
           "content": "多元自主學習－個人學習反思作業"
         }
+      ],
+      "sdgs": [
+        4,
+        9,
+        10
       ]
     },
     "201435": {
       "course_key": "201435",
       "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=201435",
-      "fetched_at": "2026-12-22T00:00:53+08:00",
+      "fetched_at": "2026-12-22T00:20:46+08:00",
       "name_raw": "專案企畫與管理\nProject Planning & Management",
       "code": "INFO-371-01-A1",
       "class_group": "資傳系三年級",
@@ -4355,6 +5012,23 @@
       "teacher": "余顯強",
       "profile_zh": "本課程旨在培養學生具備專案企劃與專案管理的基礎知識與實務能力。課程內容涵蓋專案企畫流程、企畫書結構與撰寫技巧，並導入符合 PMBOK 架構的專案管理核心概念，包括專案範疇、時程、成本、風險與品質管理等。透過案例分析與實作練習，學生將學習如何從需求分析、目標設定到計畫執行與成果評估，完整規劃與管理專案。課程強調理論與實務結合，培養學生系統化思考、團隊合作與專案執行能力，以提升未來在各領域推動專案的專業素養。",
       "profile_en": "This course aims to equip students with fundamental knowledge and practical skills in project planning and project management. The course covers the project planning process, the structure and writing of project proposals, and introduces core project management concepts aligned with the PMBOK framework, including scope, schedule, cost, risk, and quality management. Through case studies and hands-on exercises, students will learn how to plan and manage projects from needs analysis and goal setting to implementation and outcome evaluation. The course emphasizes the integration of theory and practice, fostering systematic thinking, teamwork, and project execution skills to enhance students’ professional capacity to manage projects in various fields.",
+      "core_competencies": [
+        {
+          "name": "資訊設計能力",
+          "description": "資訊設計能力是指為提升資訊傳播的效能與效率，擁有將資料與訊息從事規劃、構思、製作與呈現的專業知識與技能。包括各種網頁圖文設計與製作，並能整合的基礎網頁編製技巧；具備影音媒體的製作以及傳播能力；掌握網站的規劃與設計能力，以及擁有數位內容產品企劃能力。",
+          "selected": false
+        },
+        {
+          "name": "知識加值能力",
+          "description": "知識加值能力旨在促進知識的有效利用，訓練學生具備能將各種資料、資訊或知識進行描述、分析、分類、組織、表達及管理的專業知識與技能。學習了解各種知識原件、及其知識特性，進而具備基礎知識處理能力，進而能夠規劃及操作知識組織及知識管理系統之知識與技能，以及知識整合的能力。",
+          "selected": false
+        },
+        {
+          "name": "網路傳播能力",
+          "description": "網路傳播能力是指運用網路和他人產生對話溝通的能力。必須善用網路平台，進行訊息規劃設計，並能掌握、解讀訊息內容，進而從對話過程，反思網路文化經驗。掌握基本傳播技能，能夠運用傳播理論思考網路資訊呈現方式，以及透過傳播文化了解資訊使用行為，且結合行銷企劃能力從事網路傳播。",
+          "selected": false
+        }
+      ],
       "objectives": "1.\t理解專案企畫與管理之基本概念與流程。\n2.\t培養企畫書撰寫能力與提案表達能力。\n3.\t學習專案規畫、進度控制、風險管理與成果評估。\n4.\t建立團隊合作與問題解決能力。",
       "methods": "課堂授課、案例分析、分組討論、小組報告",
       "grading": "成績包括：出席率、期中與期末報告。\n1. 出席率(20%)：每堂到課以1分計算，遲到 (包含請假)該堂課則不予計分，缺課每堂扣兩分。學期出席率未達1/3(以實際上課堂數計算)成績以不及格計算。\n2. 若違反上課規範(多次講話、玩手機等非關授課活動事項)則不給予出席加分分數。\n3. 小組企劃書（期中報告）：30%\n4. 專案規畫與管理（期末報告）：30%\n5. 同儕互評：10%\n6. 課堂作業與詢答：10%\n\n\n提醒說明：\n1. 務必上課前於請假系統請假。\n2. 病假須提供正式就診收據方能核銷。\n3. 因上課方式之說明，請第一周需進行分組，加選必須第一、二周均有到課，否則會記錄為曠課並無法給予與小組有關之成績。",
@@ -4450,7 +5124,8 @@
           "date_range": "(1/10~1/16)",
           "content": "課程總結與反思"
         }
-      ]
+      ],
+      "sdgs": []
     }
   }
 }
