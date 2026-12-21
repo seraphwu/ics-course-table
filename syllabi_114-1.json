@@ -1,0 +1,4183 @@
+{
+  "semester": "114-1",
+  "count": 37,
+  "syllabi": {
+    "192792": {
+      "course_key": "192792",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192792",
+      "fetched_at": "2026-12-22T00:01:44+08:00",
+      "name_raw": "資訊傳播概論\nIntroduction to Information and Communication",
+      "code": "INFO-115-02-A1",
+      "class_group": "資傳一乙",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "4-系必",
+      "term": "半年 第一學期",
+      "teacher": "黃昭謀",
+      "profile_zh": "隨著網際網路服務功能多元發展，Internet將逐漸取代傳統媒體，成為一股新興大媒體。如何透過網際網路通路，將各種資訊內容從事有意義的規劃、組織、編輯與傳播，即成為當今各網站重要的課題。本課程主要介紹資訊內容設計、加值、整理、傳播與行銷等概念，為後續課程奠立基本概念。本課程學習目標將採取個案研討方式，將實際個案引用到課堂討論當中。",
+      "profile_en": "The Internet has become a powerful big-media which quickly and easily transfer digital information between people to people, people to company, and company to company. How to quickly access relevant information from the Internet, how to do business on the Internet, and how to inform citizens of government policies are important issues in information society. The course introduces students to the content development issues on the Internet, including webpage’s design, web information value adding, information collection, and information marketing. The teaching methods include oral speech, case studies, and on-site visiting.",
+      "objectives": "網際網路整合電腦與傳播技術，資訊服務推動社會發展。隨著網際網路服務功能多元發展，傳統媒體面臨數位化，帶動數位匯流發展趨勢。透過網際網路通路可將各種資訊內容從事有意義的規劃、組織、編輯與傳播是現今社會重要發展趨勢。本課程透過資訊蒐集整理，進行內容設計、加值與傳播，建立同學資訊傳播基本技能，應用影像製作與行動裝置應用。",
+      "methods": "課程教學方式包括理論簡介、課堂互動活動、實務演作、線上學習與參訪多元方式。",
+      "grading": "課堂討論與出席30%；個人心得作業30%；期中和期末報告40%\n\t課堂討論與出席30%：\n1.\t請帶著問題來，課堂討論是對妳/你思考與表達能力的訓練\n2.\t遲到、缺席、上課睡覺、玩電腦、手機等列入課堂考評，有事請假請出示文件證明\n\t個人心得作業30%：\n1.\t請用一項AI工具，生成文字報告/圖像/影音內容(如何問問題/使用的指令，如何判斷內容可用或是令你滿意的--說明合理性，以及使用過程中帶來何種經驗反思)，請於10/21繳交\n2.\t演講心得(兩者可任選其一)隔週繳交\n3.\t個人學習心得：請就本學期學習過程撰寫1,500字心得，說明妳/你個人這學期的主要收穫和想法為何。請於12/23繳交\n\t期中和期末報告40%：每組3~5人，請任選一項資訊應用主題(直播、Vtuber、短影音…)，說明其中主要應用技術(podcast、AR、VR、AI…)發展歷程、目前市場現況、並預測未來可能走向\n1.\t期中報告：\n(1)、\t概略說明所要報告的主題、發展現況及應用實例\n(2)、\t請以5張簡報為限、10/21和10/28上台報告\n2.\t期末報告：12/16和12/23上台報告，同時繳交完整的書面內容\n(1)、\t根據期中主題繳交完整書面報告，內容包括：技術背景、市場概況、預測未來可能走向(著重說明本組的觀點看法和理由)\n(2)、\t報告組請於課前準備簡報電子檔，於周六2400前給我上傳elearn、未報告組須對報告組至少提問一個問題，並對報告內容進行評分",
+      "references": "1.\tE-learn 數位學習平台\n2.\tYoutube創作學院數位教材。\n3.\t中澤良直(2020)。如何在FB、YouTube、IG做出爆紅影片。新北市:財經傳訊。\n4.\t文淵閣工作室(2019)。我也要當YouTuber!台北市:基峰資訊。\n5.\t王維菁編(2023)。《AI時代的數位傳播素養教育》。台北：五南。\n6.\t武傳翔(2020)。直播主不能說的秘密。台北市:遠流。\n7.\t柯舜智編(2017)。《資訊傳播概說》。台北：翰蘆。\n8.\t陳炳宏、柯舜智(2021)。《媒體與資訊素養：數位公民培力》。台北：五南。\n9.\t蔡念中、邱慧仙、董素蘭、康力平(2017)。《變遷中的傳播媒介：從類比到數位匯流》。台北：五南。",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "開學 課程介紹"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "0915資訊傳播科技的演進\n閱讀內容：\n李文森(Levinson, P.) (2000)。數位麥克魯漢 (Digital McLuhan)(宋偉航譯)。台北：貓頭鷹。\n蔡念中、邱慧仙、董素蘭、康力平(2017)。變遷中的傳播媒介：從類比到數位匯流。台北：五南。"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "0922內容匯流：從類比到數位\n閱讀內容：\nJoseph Straubhaar, Robert LaRose, Lucinda Davenport (2014)。《媒體ING：認識媒體、文化與科技(林日璇、李育豪、王茜穎譯)》。台北：雙葉書廊。第三章，書與雜誌，頁59-98。\n黃哲斌(2017/03/29)。「雙向互動  讓讀者黏著你」。《天下雜誌》619期。檢自https://www.cw.com.tw/article/article.action?id=5081670\n蔡念中、江亦瑄、劉敦瑞(2010)。數位媒體匯流。台北：五南。"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "0929數位傳播生態\n閱讀內容：\n天下雜誌(2023)。2023天下數位轉型報告，https://www.cw.com.tw/digital-transformation-report/2023/preface/\n文化內容策進院(2023/06/09)。2022年臺灣文化內容產業調查報告I：圖書、雜誌、漫畫、原創圖像產業，https://taicca.tw/article/5354e3f2\n文化內容策進院(2023/07/07)。2022年臺灣文化內容消費趨勢調查報告，https://taicca.tw/article/0c49e8f8\n蔡念中、江亦瑄、劉敦瑞(2010)。 數位媒體匯流。台北：五南。\n蔡念中、邱慧仙、董素蘭、康力平(2017)。變遷中的傳播媒介：從類比到數位匯流。台北：五南。\n羅玫玲(2022/12/26)。書店觀察》走過台灣書店30年，接下來的路在哪？資深書店人的回望，https://www.openbook.org.tw/article/p-67134"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "1006中秋節放假一天"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "1013理論觀點介紹\n閱讀內容：\n林文剛編(2010)。《媒介環境學：思想沿革與多維視野》，何道寬(譯)。台北：巨流。(原書Lum, C. M. K. (Eds.). [2006]. Perspective on culture, technology and communication: The media ecology tradition. New York, NY: Hampton Press.）\n許貴運譯。(2021)。《宣傳機器：注意力是貨幣，人人都是數位市場商人》。台北：天下。原著A. Sinan：The Hype Machine：How Social Media Disrupts Our Elections, Our Economy, and Our Health -- and How We Must Adapt."
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "1020期中報告(一)"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "1027期中報告(二)"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "1103使用者的參與創造：數位內容策展\n閱讀內容：\n佐佐木俊尚 (2012)。CURATION策展的時代：「串聯」的資訊革命已經開始！(郭菀琪譯)。台北市：經濟新潮社\n羅森鮑姆(Steven Rosenbaum) (2012)。為什麼搜尋將被淘汰：在內容被淹沒的網路世界，策展才是王道(黃貝玲譯)。台北市：美商麥格羅希爾"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "1110使用者的參與創造：探索直播\n閱讀內容：\n文淵閣工作室(2021)。我也要當 YouTuber(第二版)：百萬粉絲網紅不能說的秘密 - 拍片、剪輯、直播與宣傳實戰大揭密。台北市:基峰資訊。"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "1117虛擬主播/Vtuber\n閱讀內容：\n修修咻(2023)。可愛就是賣點！超可愛虛擬直播主VTuber如何在全球創造百億營收。新北市: 真文化。"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "1124社群媒體數據分析\n閱讀內容：\n楊立偉(2020)。社群大數據：網路聲量、口碑及輿情分析。新北市：前程文化。"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "1201跨越虛實：AR/VR/MR\n閱讀內容：\nGrau, O. (2004). Virtual Art: from illusion to immersion. MIT press.\nGriffiths, A. (2013). Shivers down your spine: Cinema, museums, and the immersive view. Columbia University Press.\nLombard, M., & Ditton, T. (1997). At the heart of it all: The concept of presence. Journal of computer-mediated communication, 3(2), JCMC321.\n林照真(2019)。360°的新聞聚合: 沉浸敘事與記者角色。中華傳播學刊, (36), 237-271."
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "1208生成式AI內容\n閱讀內容：\n丁磊(2023)。生成式人工智慧：AIGC的邏輯與應用。新北市：金尉。\n牟怡、彭蘭、龐建新(2023)。聽，機器在說話：生成式A.I.傳播進化-人工智慧重塑人類的交流。台北市：沐燁文化。"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "1215期末報告(一)"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "1222期末報告(二)"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "多元學習"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "多元學習"
+        }
+      ]
+    },
+    "196102": {
+      "course_key": "196102",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=196102",
+      "fetched_at": "2026-12-22T00:01:45+08:00",
+      "name_raw": "0 AI藝術創作與攝影\nAI Art Creation and Photography",
+      "code": "INFO-119-02-A1",
+      "class_group": "資傳系一年級",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "7-選修",
+      "term": "半年 第一學期",
+      "teacher": "林亮竹",
+      "profile_zh": "本課程將以導讀美國現代美術館（MoMA）線上開放課程為基礎，為同學開啟當今攝影潮流與數位技術的發展概況，並融入人工智慧在影像藝術中的應用。課程將圍繞 內容/ 脈絡/ 構圖/ 媒介 四個影像創作的核心面向，結合AI輔助工具，帶領同學進行攝影與新媒體技術的跨領域探索。",
+      "profile_en": "This course will be based on the online open course from the Museum of Modern Art (MoMA) in the United States, providing students with an overview of current photography trends and the development of digital technologies, while integrating the applications of Artificial Intelligence (AI) in visual arts. The course will revolve around the four core aspects of image creation—Content, Context, Composition, and Medium—and will incorporate AI-assisted tools to guide students in cross-disciplinary exploration of photography and new media technologies.",
+      "objectives": "本課程旨在引導學生認識AI藝術與攝影的融合應用，掌握生成式AI與修圖工具的基本操作，培養跨媒材創作能力，並思辨AI創作的倫理與原創性議題，最終完成具敘事性的藝術作品與展演發表。",
+      "methods": "本課程採講授、實作與討論並重的方式進行，包含AI工具操作示範、創作練習、個別與小組作品指導，以及期末展演發表。課堂中穿插案例分析、同儕回饋與創作分享，鼓勵學生跨領域實驗與批判思考。",
+      "grading": "出席與課堂參與：25%\n每週實作與作業：25%\n期中報告：20%\n期末創作作品與展演：30%",
+      "references": "",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "課程介紹"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "AI生成藝術技術初探"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "圖像生成工具實作I"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "圖像生成工具實作II"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "攝影基礎與AI介入"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "AI影像後製與修圖應用"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "創作計畫發想與提案"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "期中成果交流"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "AI藝術與創作"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "敘事構圖與角色設計"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "攝影實作與混合創作"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "動態影像與AI影片工具"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "整合創作與展演規劃"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "創作討論"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "展演準備與作品完稿"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "課程成果分享"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "彈性學習"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "彈性學習"
+        }
+      ]
+    },
+    "192829": {
+      "course_key": "192829",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192829",
+      "fetched_at": "2026-12-22T00:01:46+08:00",
+      "name_raw": "生成式AI的內容核實\nContent Verification for Generative AI",
+      "code": "INFO-242-01-A1",
+      "class_group": "資傳系二年級",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "7-選修",
+      "term": "半年 第一學期",
+      "teacher": "江信昱",
+      "profile_zh": "「我們在資訊上成長茁壯，但我們也可能被它扼殺」，當下時代既是科技社會變遷的必然，也是形塑全球「數據衝擊」（Data Shock）的主因。與前網路時代相比，資訊或數據爆炸增長是一種巨大的負擔，尤其當人們越來越難區分其真假（如假新聞、社群帳號反串等）與從中提取正確訊息時，由「資訊解釋障礙」引發的數據失真、數據欺騙、真相操弄等新議題迫切需要關注。本課程主要從人工智慧哲學與證據真實角度出發，帶領同學認識AI互動中的真實與幻覺，與此同時，如何強化使用者的判斷技能或基礎素養，更是驅使雙方共學的動力。課程內容包含認識人工智慧哲學、人的認知誤差、證據真實與查核技巧、數據欺騙到AI幻覺、AI溝通與提示協作等主題。預期學生修完此課程後，一是利於銜接後續資料分析相關課程，二是培力具數據素養基礎能力的AI溝通師，避免結果誤判的同時，也再次呼籲人們正視全球數據衝擊下的證據真實必要性。",
+      "profile_en": "“We are flourishing in the realm of information, but we also run the risk of being strangled by it.” The current era is not only an inevitable result of technology and social change but also the main cause of shaping the global &#39;Data Shock.&#39; Compared to the pre-internet age, the explosive growth of information or data is a tremendous burden, especially when people find it increasingly difficult to distinguish truth from falsehood (such as fake news, impersonation on social media, etc.) and extract accurate information from it. Issues such as data distortion, data deception, and manipulation of truth caused by the &#39;information interpretation barrier&#39; urgently require attention. This course starts from the perspective of artificial intelligence philosophy and evidence reality, leading students to understand reality and hallucination in AI interaction. At the same time, how to strengthen users&#39; judgment skills or basic literacy is what drives both parties to learn together. The course content includes understanding the philosophy of artificial intelligence, human cognitive errors, true evidence and verification, from data deception to AI hallucination, AI communication, and collaborative prompting, among other topics. Upon completing this course, it is expected that students will, firstly, be better equipped to connect to subsequent courses related to data analysis. Secondly, they will be empowered as AI communicators with foundational data literacy. Furthermore, it is reiterated that people must acknowledge the necessity of evidence authenticity in the face of global data shock.",
+      "objectives": "本課程主要從人工智慧哲學與證據真實角度出發，帶領同學認識AI互動中的真實與幻覺，與此同時，如何強化使用者的判斷技能或基礎素養，更是驅使雙方共學的動力。課程內容包含認識人工智慧哲學、人的認知誤差、證據真實與查核技巧、數據欺騙到AI幻覺、AI溝通與提示協作等主題。預期學生修完此課程後，一是利於銜接後續資料分析相關課程，二是培力具數據素養基礎能力的AI溝通師，避免結果誤判的同時，也再次呼籲人們正視全球數據衝擊下的證據真實必要性。",
+      "methods": "講授、案例演練",
+      "grading": "出席（20%）\n小組期中-生成式AI內容核實技能書（25%）\n小組期末-生成式AI內容查核報告（45%）\n個人自主學習-反思作業（10%）",
+      "references": "自編教材",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "課程說明（2人一組）"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "AI的科技哲學觀"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "造假、編造或欺騙到AI幻覺"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "教師節補假一天"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "中秋節放假一天"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "決策誤區與證據真實"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "從事實查核到查證策略與技巧（提供期中範本）"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "期中作業製作"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "期中作業匯報（一組3分鐘）"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "AI賦能內容核實案例-國際"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "AI賦能內容核實案例-台灣"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "對話提示技巧與演練-文字型"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "對話提示技巧與演練-圖像型（說明期末出題）"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "期末報告製作"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "期末報告I"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "期末報告II"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "多元自主學習"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "多元自主學習－個人學習反思作業"
+        }
+      ]
+    },
+    "192791": {
+      "course_key": "192791",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192791",
+      "fetched_at": "2026-12-22T00:01:48+08:00",
+      "name_raw": "資訊傳播概論\nIntroduction to Information and Communication",
+      "code": "INFO-115-01-A1",
+      "class_group": "資傳一甲",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "4-系必",
+      "term": "半年 第一學期",
+      "teacher": "莊道明",
+      "profile_zh": "隨著網際網路服務功能多元發展，Internet將逐漸取代傳統媒體，成為一股新興大媒體。如何透過網際網路通路，將各種資訊內容從事有意義的規劃、組織、編輯與傳播，即成為當今各網站重要的課題。本課程主要介紹資訊內容設計、加值、整理、傳播與行銷等概念，為後續課程奠立基本概念。本課程學習目標將採取個案研討方式，將實際個案引用到課堂討論當中。",
+      "profile_en": "The Internet has become a powerful big-media which quickly and easily transfer digital information between people to people, people to company, and company to company. How to quickly access relevant information from the Internet, how to do business on the Internet, and how to inform citizens of government policies are important issues in information society. The course introduces students to the content development issues on the Internet, including webpage’s design, web information value adding, information collection, and information marketing. The teaching methods include oral speech, case studies, and on-site visiting.",
+      "objectives": "網際網路整合電腦與傳播技術，已將傳統媒體數位轉型到數位匯流趨勢。網際網路通路將訊息內容有意義企劃、組織、整理與選擇傳播途徑，不但改變大眾使用媒體行為，且是資訊社會主要趨勢。\n本概論課程介紹資訊媒體核心理論，建立同學對資訊設計、知識加值與網路傳播概念。課程將透過節目企劃、學校設備進行直播操作，分析後台數據等實務操作，以整合課程知識。在理論實務並重下達到學習目標。",
+      "methods": "課堂講授\n線上直播實作\n企業參訪(選擇性)",
+      "grading": "出席率15％\n日常成績40%\n期中考20%\n線上直播實作25%",
+      "references": "中澤良直(2020)。如何在FB、YouTube、IG做出爆紅影片。新北市:財經傳訊。\n文淵閣工作室(2019)。我也要當YouTuber!台北市:基峰資訊。\n武傳翔(2020)。直播主不能說的秘密。台北市:遠流。\nE-learn 數位學習平台\nYoutube創作學院數位教材。",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "1.課程簡介\n*提供本學期課程大綱\n*成績盤點單樣張範例\n*請假規則說明"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "2.媒體概論:知識推動力量"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "3.資訊理論:從類比到數位"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "4.媒體即訊息:媒體是什麼?"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "5.使用滿足理論:節目如何定位?"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "6.創新傳播理論:行為改變不易?"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "7.破壞式創新:找出需求破口"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "8.直播企劃分組討論\n*直播實作分組與直播實景空間設備操作"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "9.期中考試\n*期中考試1小時\n*直播企劃分組初步簡報"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "10.直播企劃簡報\n*外審委員聽取簡報企劃並提供意見\n*期中考試成績檢討"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "11.網路直播實習(一)\n*直播小組進直播棚排演\n*周三中午直播30分鐘"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "12.網路直播實習(二)\n*直播小組進直播棚排演\n*周三中午直播30分鐘"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "13.網路直播實習(三)\n*直播小組進直播棚排演\n*周四中午直播30分鐘"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "14.直播後台數據分析與行銷\n*直播數據分析解析與網路行銷"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "15.直播數據小組評比/成績檢討\n*各小組直播數據評比\n*提供這學期個人成績盤點單"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "16.期末考週\n*個人直播節目檢討心得上傳系統"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "17.多元補充教學\n*同學課程個別諮詢與線上教材學習參考"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "18.多元補充教學\n*同學課程個別諮詢與線上教材學習參考"
+        }
+      ]
+    },
+    "192830": {
+      "course_key": "192830",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192830",
+      "fetched_at": "2026-12-22T00:01:49+08:00",
+      "name_raw": "0剪輯技巧與敘事\nEditing and narrative",
+      "code": "INFO-244-01-A1",
+      "class_group": "資傳系二年級",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "7-選修",
+      "term": "半年 第一學期",
+      "teacher": "陳中宇",
+      "profile_zh": "本課程旨在接續一年級課程 - 影音數位處理，\n持續加強學生說故事的三項能力，達到溝通傳播的目的。\n一、剪輯實作，從軟體版面、快捷鍵、關鍵影格(幀)等由淺入深學習剪輯技術。\n二、獨立思考，蒐集網路免費課程影片，累積剪輯技術參考清單。\n三、提升美學，介紹業界後製工程流程如調光、調色等步驟，提升期末影片製作水準。",
+      "profile_en": "This course is designed to be a continuation of the first year university course - Process of Audio-Visual Digitalization,\nContinue to strengthen students&#39; three storytelling abilities to achieve the purpose of communication.\n1. Editing practice, learning editing techniques from the simple to the deep from software interface, shortcut keys, key frames, etc.\n2. Think independently, collect free online course videos, and accumulate a list of editing techniques.\n3. Improve aesthetics, introduce the industry’s post-production engineering processes such as light adjustment, color grading and other steps to improve the production level of the final film.",
+      "objectives": "觀摩自媒體片段，認識影像敘事技巧，最後操作與模仿。",
+      "methods": "講述法、上機/實務操作、個案討論、影片欣賞",
+      "grading": "課堂出席60%、期末剪輯影像呈現40%、無補交。",
+      "references": "攝影師之路：世界級金獎攝影指導告訴你怎麼用光影和色彩說故事\n剪接師之路：世界級金獎剪接師怎麼建構說故事的結構與節奏，成就一部好電影的風格與情感",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "教學目標、作業要求及課程進度說明。\n本課程若受疫情影像改遠距授課，將減少技巧教學並適當調整部分課程為觀摩與討論經典電影"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "自媒體敘事範例分析 1。"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "認識Premiere的製作流程與控制面板操作。\n分析及說明圖像、文字、特效、匯入、整合的流程及檔案輸出"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "專訪與對話編輯。"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "圖像、字幕的動態設定"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "認識遮罩、路徑、色彩調整"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "認識與操作多機剪輯"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "物件去背、合成"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "自媒體敘事範例分析 2。"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "深入研究剪輯素材，尋找關聯性。"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "匹配剪輯"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "反覆嘗試，找出再隱藏剪接點。"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "節奏剪輯"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "自媒體敘事範例分析 3。"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "期末自媒體影像呈現 試映1"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "期末自媒體影像呈現 放映"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "自媒體敘事範例 觀賞自修"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "自媒體敘事範例 觀賞自修"
+        }
+      ]
+    },
+    "192848": {
+      "course_key": "192848",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192848",
+      "fetched_at": "2026-12-22T00:01:50+08:00",
+      "name_raw": "大型語言模型應用與傳播\nThe Application of Large Language Models in the Field of Communication",
+      "code": "INFO-440-01-A1",
+      "class_group": "資傳系四年級",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "7-選修",
+      "term": "半年 第一學期",
+      "teacher": "林頌堅",
+      "profile_zh": "本課程將介紹大型語言模型 (LLMs) 的概念、提示工程、檢索增強生成等技術，並探討 LLMs 在傳播領域的案例與應用。 課程內容包括： 1) LLMs 基礎；2) 提示工程；3) LLMs 應用：文本生成、資訊檢索、問答、對話、創意內容；4) LLMs在傳播領域的案例；5) LLMs 的未來趨勢。",
+      "profile_en": "This course will introduce the concepts of Large Language Models (LLMs), prompt engineering, retrieval-augmented generation, and explore the cases and applications of LLMs in the field of communication.\nThe course content includes: 1) LLMs fundamentals; 2) Prompt engineering design; 3) LLMs applications: text generation, information retrieval, question answering, dialogue, creative content; 4) Case studies of LLMs in the field of communication; 5) Future trends of LLMs.",
+      "objectives": "本課程將從人工智慧的基本概念談起，並說明其應用方向與方式，然後簡單介紹實現人工智慧的程式語言python和相關套件，最終透過程式設計，開發合適的應用。\n課程目標包括：\n1. 同學能夠說明大型語言模型簡介與在傳播的應用。\n2. 同學能夠運用python程式語言與相關套件。\n3. 同學能夠開發簡單大型語言模型應用。",
+      "methods": "課堂講授、實務演練、學期作業",
+      "grading": "出席情形10%\n影像辨識操作作業 25%\n期中考 25%\n學期專題報告 40%",
+      "references": "教科書\n羅光志。「生成式⇄AI」：52 個零程式互動體驗，打造新世代人工智慧素養。旗標出版。2025年7月初版。\n其他參考書目\n施威銘研究室著。ChatGPT開發手冊。旗標出版。2023年初版。\nPrompt Engineering Guide https://www.promptingguide.ai/\nPrompt Engineering Guide https://learnprompting.org/docs/introduction",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "9/8 課程介紹"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "9/15 AI的基本概念"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "9/22 機器學習"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "9/29 教師節補假"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "10/6 中秋節"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "10/13 影像辨識操作作業"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "10/20 神經網路"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "10/27 CNNs和RNNs"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "11/3 期中考"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "11/10 自然語言處理與聊天機器人"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "11/17 生成式AI"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "11/24 推理模型"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "12/1 提示工程"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "12/8 AI Agent與Agentic AI"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "12/15 AI倫理與社會影響"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "12/22 學期專題報告"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "12/29 多元形式補充教學"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "1/5 多元形式補充教學"
+        }
+      ]
+    },
+    "196050": {
+      "course_key": "196050",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=196050",
+      "fetched_at": "2026-12-22T00:01:51+08:00",
+      "name_raw": "社群經營\nCommunity Management",
+      "code": "INFO-231-02-A1",
+      "class_group": "資傳系二年級",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "7-選修",
+      "term": "半年 第一學期",
+      "teacher": "黃昭謀",
+      "profile_zh": "網路社群是由使用者、資訊內容和群體互動所構成的有機體，如何透過內容和關係進行長期經營，並從中發掘與創造影響力，正是社群經營重要議題之一。本課程之學習目標著重使用者與社群定位，以及內容主題和互動關係的經營維繫，首先介紹基本概念，從個案研討分析比較差異，再藉平台實際操作以深化經驗，為後續相關課程建立先備知識。",
+      "profile_en": "Virtual communities are organism consist of users, content and groups interaction. Therefore, main issues of community management are developing and creating influence to users by content and relationships long-term to manage. The course introduces students to mapping users and communities, as well organizing content topics and interaction relationships. The teaching methods include discussing basic concepts and case studies to got types difference and then through platform practice deepen the experience for related courses set up prior knowledge.",
+      "objectives": "網路社群是由使用者、資訊內容和群體互動所構成的有機體，如何透過內容和關係進行長期經營，並從中發掘與創造影響力，正是社群經營重要議題。本課程之學習目標，先著重社群定位和內容規劃，再由資訊的設計擴散，結合平台實例分析與受眾互動關係的經營維繫，以及社群數據評估效益，為後續相關課程建立先備知識。",
+      "methods": "課堂講授/討論\n期中/期末報告",
+      "grading": "一、個人學習心得20%\n1.\t請就本學期學習社群經營的過程撰寫1,500字心得，說明妳/你個人這學期的主要收穫和想法為何。請於12/17繳交\n二、期中企劃報告30%(每組3~5人)\n1.\t請任擇一有興趣的產品、服務、或品牌，蒐集和分析其現有的社群內容經營方式(網路競品分析)\n2.\t提出本組的企劃方向，說明：產品、服務或品牌定位、內容規劃、目標受眾\n三、期末報告 40%(請以期中企劃所提出的產品、服務、或品牌，繳交完整企劃報告)\n1.\t上台報告請繳交完整書面，報告內容包含：企劃主題、內容規劃、資訊呈現、平台宣傳、效益評估五大部分\n2.\t報告組請於課前準備簡報電子檔，於周一2400前給我上傳elearn\n3.\t未報告組須對每個報告組至少提問一個問題，並對報告內容進行評分\n四、出席率10%",
+      "references": "文淵閣工作室(2023)。《超人氣FB+IG+LINE社群經營與行銷力(第二版)：用235招快速聚粉，飆升流量變業績》。台北：碁峰。\n王美娟譯、坂本翔著(2020)。《Instagram社群經營致富術》。台北：東販出版。\n吳燦銘(2023)。《AI 行銷新利器！ChatGPT × YT × FB × IG 社群媒體經營術》。新北：博碩。\n沈宇庭(2024)。《網紅經濟學，利用網路社交平臺的無限潛力改寫商業規則》。台北：財經錢線文化。\n辛亞蓓譯、David Meerman Scott & Reiko Scott著(2020)。《讓訂閱飆升、引爆商機的圈粉法則：流量世代，競爭力來自圈粉力》。台北：采實文化。\n洳冰(2023)。《直播變現關鍵三力：3個核心能力 🞨 82個成交策略，帶你從0到直播帶貨達人》。台北：寶鼎。\n郭欣怡譯、林雅之著(2019)。《社群推播》。台北：方言文化。\n陳雪濤、張子燁(2025)。《AIGC未來式，當人工智慧成為共創者》。台北：崧燁文化。\n潘慕平(2024)。《玩轉 AI 新視界｜文案、繪圖、簡報、社群自動化經營全能實戰》。台北：碁峰。\n鄭苑鳳(2024)。《AI集客力！FB+IG+Threads+LINE+ChatGPT全效社群行銷術》。新北：博碩。",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "09/10  課程介紹"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "09/17  生成式AI與社群經營\n指定閱讀：\n文淵閣工作室(2023)。《超人氣FB+IG+LINE社群經營與行銷力(第二版)：用235招快速聚粉，飆升流量變業績》。台北：碁峰。"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "09/24  內容規劃 (一)：設定目標\n指定閱讀：\n吳燦銘(2023)。《AI 行銷新利器！ChatGPT × YT × FB × IG 社群媒體經營術》。新北：博碩。"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "10/01  內容規劃 (二)：策略定位\n指定閱讀：\n吳燦銘(2023)。《AI 行銷新利器！ChatGPT × YT × FB × IG 社群媒體經營術》。新北：博碩。"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "10/08  內容規劃 (三)：受眾persona分析\n指定閱讀：\n吳燦銘(2023)。《AI 行銷新利器！ChatGPT × YT × FB × IG 社群媒體經營術》。新北：博碩。"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "10/15  內容切入點與貼文執行\n指定閱讀：\n潘慕平(2024)。《玩轉 AI 新視界｜文案、繪圖、簡報、社群自動化經營全能實戰》。台北：碁峰。"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "10/22  網紅的直播經營\n指定閱讀：\n沈宇庭(2024)。《網紅經濟學，利用網路社交平臺的無限潛力改寫商業規則》。台北：財經錢線文化。"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "10/29  期中企劃主題報告(主題方向、網路競品分析、內容定位)"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "11/05  資訊擴散行銷術\n指定閱讀：\n鄭苑鳳(2024)。《AI集客力！FB+IG+Threads+LINE+ChatGPT全效社群行銷術》。新北：博碩。"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "11/12  資訊視覺設計與風格\n指定閱讀：\n潘慕平(2024)。《玩轉 AI 新視界｜文案、繪圖、簡報、社群自動化經營全能實戰》。台北：碁峰。"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "11/19  平台篇：臉書經營\n指定閱讀：\n鄭苑鳳(2024)。《AI集客力！FB+IG+Threads+LINE+ChatGPT全效社群行銷術》。新北：博碩。"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "11/26  平台篇：IG經營\n指定閱讀：\n鄭苑鳳(2024)。《AI集客力！FB+IG+Threads+LINE+ChatGPT全效社群行銷術》。新北：博碩。"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "12/03  粉絲的經營與管理\n指定閱讀：\n吳燦銘(2023)。《AI 行銷新利器！ChatGPT × YT × FB × IG 社群媒體經營術》。新北：博碩。"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "12/10  社群數據解讀\n指定閱讀：\n文淵閣工作室(2023)。《超人氣FB+IG+LINE社群經營與行銷力(第二版)：用235招快速聚粉，飆升流量變業績》。台北：碁峰。"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "12/17  期末社群經營企劃報告（一）"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "12/24  期末社群經營企劃報告（二）"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "12/31  多元學習"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "01/07  多元學習"
+        }
+      ]
+    },
+    "192821": {
+      "course_key": "192821",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192821",
+      "fetched_at": "2026-12-22T00:01:53+08:00",
+      "name_raw": "0程式設計概論\nIntroduction to Programming Language",
+      "code": "INFO-222-01-A1",
+      "class_group": "資傳系二年級",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "4-系必",
+      "term": "半年 第一學期",
+      "teacher": "劉立民",
+      "profile_zh": "以Java程式語言為主，學習發展工具的使用、程式語法，並著重在如何從程序導向語言轉換至物件導向語言之理論與方法。",
+      "profile_en": "Based on the JAVA programming language, study how to use the JAVA System Development Kit (SDK), coding skill, and learn the theory and method from procedure programming to object-oriented language.",
+      "objectives": "學習Java語言、以及物件導向程式設計之理論與方法\n1. Java技術導覽\n2. 物件導向觀念\n3. 程式語法與應用\n4. 類別設計",
+      "methods": "課堂授課與上機練習\n上課：使用MS Teams (@live.shu.edu.tw帳號)\n答問：meet.google.com/vtx-tbqx-fpf\n三 8-9, 四 8, 五 5\nhttps://teams.microsoft.com/l/team/19%3ahVRl7B2w7TyKwFCAwAtlOMledDD0_EalIy79FnwIAvY1%40thread.tacv2/conversations?groupId=a22a02f1-726b-4c1b-913f-f65afae808d5&tenantId=4a28fc97-b766-4520-8a32-79999f14dfcb",
+      "grading": "出席點名/隨堂演練(測驗) 50分\n程式作業/專案報告\t50分",
+      "references": "教科書：動態網頁程式開發精粹\n(ISBN: 978-986-500-170-4)\n參考書:\n最新Java程式設計入門與實作/黃國欽著.—台北市：松崗，民91(書號：7205057)\nJAVA入門： Java2語言入門：基礎篇/游志男.—台北市:松崗，2001\nJAVA入門&進階:Java程式建構的思維/周正宏.—台北市:文魁，2002\n技術論壇網站：http://www.javaworld.com.tw/jute/\n線上電子書：The Java Tutorial http://java.sun.com/docs/books/tutorial/",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "JAVA環境介紹、物件導向概念"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "JDK環境準備"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "類別與程式結構說明；\n編譯與執行練習"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "程式結構說明(建立物件與建構子)"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "變數與型別"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "運算子與宣告練習"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "流程控制－判斷"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "流程控制－for迴圈"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "流程控制－while, do-while 迴圈"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "流程控制－while, do-while 迴圈"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "字串運用"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "陣列、字串與外覆類別"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "例外、自訂例外的處理"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "實作練習：猜數字遊戲"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "類別修飾元；\n類別、屬性與方法的宣告。"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "期末考"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "多元學習（佳作分享）"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "多元學習（佳作分享）"
+        },
+        {
+          "week": 19,
+          "date_range": "",
+          "content": "-"
+        },
+        {
+          "week": 20,
+          "date_range": "",
+          "content": "-"
+        }
+      ]
+    },
+    "192834": {
+      "course_key": "192834",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192834",
+      "fetched_at": "2026-12-22T00:01:54+08:00",
+      "name_raw": "資訊傳播產業概論\nIntroduction to Information and Communication Industries",
+      "code": "INFO-350-01-A1",
+      "class_group": "資傳系三年級",
+      "credits": "3",
+      "hours": "3",
+      "yepg_sel": "7-選修",
+      "term": "半年 第一學期",
+      "teacher": "阮明淑",
+      "profile_zh": "資訊傳播產業乃指從事資訊及通訊傳播之行業。資傳產業是以數位內容為核心，透過數位化的技術進行數位資訊加值服務，並藉由資訊通訊科技傳遞訊息與達成各項資訊服務。產業內容含出版業、影音製作產業、數位節目播送業、電信產業、電腦軟體設計業、網路服務產業等。本課程介紹國內外資訊傳播產業概況、政府資訊傳播產業政策，主要企業公司與重要產品、服務與發展趨勢之介紹。",
+      "profile_en": "The information and communication industries contain publishing industry, audio and video production industry, digital program broadcasting industry, telecommunications industry, computer software design industry, and network service industry. The course introduces the information and communication technology (ICT) industries in Taiwan and other countries, the ICT industrial policy of the government, major ICT companies, and the developing trends of ICT products and services.",
+      "objectives": "目標一、讓學生了解國內外資訊傳播產業概況。\n目標二、讓學生認識政府資訊傳播產業重要政策。\n目標三、讓學生熟悉資傳主要企業公司與重要產品、服務與發展趨勢。\n目標四、協助學生應用資傳產業相關知識、資源與產品，利於學生未來創業與就業。",
+      "methods": "授課方式課堂講授、企業參訪、專題演講與課堂實作",
+      "grading": "出席率20%\n平時作業30%\n期中報告20%\n期末報告30%",
+      "references": "資策會產業情報研究所（MIC）https://mic.iii.org.tw\n經濟部產業發展署 https://www.ida.gov.tw/\n台經院產經資料庫  https://tie.tier.org.tw/\n國研院科政中心 https://www.stpi.narl.org.tw/",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "課程簡介"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "AI對資訊傳播產業發展影響"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "產業概論/產業分析"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "產業分析資源"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "企業資訊系統服務業erp/crm/KMS"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "通訊服務業/企業財務分析"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "演講：企業財務分析實務"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "期中報告/我感興趣的產業分析報告心得分享"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "電⼦商務業"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "企業參訪"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "電⼦書產業"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "社群服務產業"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "⼤眾傳播業/新媒體/自媒體"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "資訊軟體業(含AI)/設計服務業"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "期末產業報告/由課程介紹的產業中自選企業或產業做研究報告"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "期末檢討與反饋/演講"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "多元學習"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "多元學習"
+        }
+      ]
+    },
+    "192819": {
+      "course_key": "192819",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192819",
+      "fetched_at": "2026-12-22T00:01:55+08:00",
+      "name_raw": "探索資訊傳播\nExploring Information and Communications",
+      "code": "INFO-118-02-A1",
+      "class_group": "資傳一乙",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "4-系必",
+      "term": "半年 第一學期",
+      "teacher": "黃昭謀",
+      "profile_zh": "本課程主要協助大一新生能夠全面了解資訊傳播領域。課程詳細介紹資訊與傳播產業相關領域之特色與發展方向，學習進入各個資傳產業先備知識。透過介紹最新的資傳產業動向與就業管道，學生從大一建立起對資訊、新媒體與傳播領域深度理解，透過全面性的課程學習地圖規劃，多元課程選課設計，讓學生能為未來的學習做好規劃和職涯超前部署的準備。",
+      "profile_en": "The purpose of the course is to assist freshmen in their first year to gain a comprehensive understanding of information communication industries. The course provides a detailed introduction to the up-to-date trends of relative sectors of information and communication industries for facilitating students in acquiring foundational knowledge. Students can develop a profound understanding of information, new media, and communication fields in their freshman year by visiting companies of the information communication industries and alumni speeches. Through comprehensive curriculum map guides and multiple course selection designs, students are empowered to plan for their future learning and career preparation.",
+      "objectives": "本課程主要協助大一新生能夠全面了解資訊傳播領域。課程詳細介紹資訊與傳播產業相關領域之特色與發展方向，學習進入各個資傳產業先備知識。透過介紹最新的資傳產業動向與就業管道，學生從大一建立起對資訊、新媒體與傳播領域深度理解，透過全面性的課程學習地圖規劃，多元課程選課設計，讓學生能為未來的學習做好規劃和職涯超前部屬的準備。",
+      "methods": "1.校友演講、2.校內外畢展參訪、3.晤談、4.課堂講解",
+      "grading": "通過與不通過",
+      "references": "1.\t學校簡介\n2.\t網路影片\n3.\tE-learn 數位學習平台",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "09/11  課堂說明簡介"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "09/18  資訊傳播產業新趨勢"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "09/25  校友演講(一)"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "10/02  定位晤談(一)"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "10/09  定位晤談(二)"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "10/16  校內畢展"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "10/23  校友演講(二)--鄭棋文學長"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "10/30  資傳核心能力"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "11/06  定位晤談(三)"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "11/13  定位晤談(四)"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "11/20  定位晤談(五)"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "11/27  定位晤談(六)"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "12/04  定位晤談(七)"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "12/11  校外畢展參訪"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "12/18  校友演講(三)--陳詩云學姊"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "12/25  期末檢討"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "01/01  多元學習"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "01/08  多元學習"
+        }
+      ]
+    },
+    "192822": {
+      "course_key": "192822",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192822",
+      "fetched_at": "2026-12-22T00:01:56+08:00",
+      "name_raw": "0程式設計概論\nIntroduction to Programming Language",
+      "code": "INFO-222-02-A1",
+      "class_group": "資傳系二年級",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "4-系必",
+      "term": "半年 第一學期",
+      "teacher": "陳俊廷",
+      "profile_zh": "以Java程式語言為主，學習發展工具的使用、程式語法，並著重在如何從程序導向語言轉換至物件導向語言之理論與方法。",
+      "profile_en": "Based on the JAVA programming language, study how to use the JAVA System Development Kit (SDK), coding skill, and learn the theory and method from procedure programming to object-oriented language.",
+      "objectives": "學習Java語言、物件導向程式設計之理論與實作，包括：\n1.Java技術導覽\n2.物件導向觀念\n3.程式語法與應用\n4. 類別設計",
+      "methods": "如遇學校宣布線上上課 網址與說明如下\n1.線上上課時會使用Google Meet 原則上上課前10分鐘會開啟 中途若斷線了 請再連線 網址是一樣的\n2.請準備耳Mic和有攝影機的電腦或直接用平板或手機也可以\n3.請在要上課的電腦或行動裝置上先安裝Google Meet軟體或使用線上版 若不是學校Google帳號登入 請打［學號+姓名］上課前10分鐘老師會開教室喔 網址如下\nhttps://meet.google.com/sby-nmet-axu\n可以加我的Line: stt945 請先告訴我你是誰\n若無法登錄 或是其他問題 可以問同學或直接跟我聯絡喔\n教師授課與上機實習",
+      "grading": "期中考(30%)\n期末考(30%)\n作業(40%)\n分數計算方式於第一周上課時說明",
+      "references": "授課圖書：圖解Java物件導向程式語言/余顯強，五南出版(ISBN：978-626-366-675-7)\n參考書：\n掌握Java程式設計：使用長期支援版本JDK11/17/陳錦輝著，博碩，2024/07 (ISBN：9786263338968)\n最新Java程式設計入門與實作/黃國欽著，松崗，2002 (書號：7205057)\nJAVA入門：Java2語言入門：基礎篇/游志男，松崗，2001\nJAVA入門&進階：Java程式建構的思維/周正宏，文魁，2002\n技術論壇網站：http://www.javaworld.com.tw/jute/\n線上電子書：The Java Tutorial http://java.sun.com/docs/books/tutorial/",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "課程說明\nJAVA環境介紹、物件導向概念"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "JDK環境準備\nDOS指令介紹"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "類別與程式結構說明\n編譯與執行練習"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "程式結構說明(建立物件與建構子)"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "變數與型別"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "運算子與宣告練習"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "流程控制－判斷"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "流程控制－for迴圈"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "流程控制－while, do-while 迴圈"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "期中考"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "期中檢討與練習\n字串運用"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "陣列"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "字串與外覆類別"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "物件的建立\n方法的資料傳遞：引數與參數"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "整合練習"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "期末考"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "多元補充教學週(一)"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "多元補充教學週(二)"
+        }
+      ]
+    },
+    "192831": {
+      "course_key": "192831",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192831",
+      "fetched_at": "2026-12-22T00:01:58+08:00",
+      "name_raw": "0資料庫系統\nDatabase Management System",
+      "code": "INFO-342-01-A1",
+      "class_group": "資傳三甲",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "4-系必",
+      "term": "半年 第一學期",
+      "teacher": "劉立民",
+      "profile_zh": "學習資料庫系統之理論、應用技術與資料庫架構之分析方法。\n1.實習Microsoft SQL Server 2000 資料庫系統之操作與資料存取、建置。2.資料分析與正規化基礎。3.UML系統分析概念。",
+      "profile_en": "This course studies the theory of relational database, application technology, and database system analysis. Exercise operation, setup, turning based on the production which issued by Microsoft SQL Server. Familiarize with database analysis, normalize, and study how to draw database structure using UML.",
+      "objectives": "學習資料庫系統之理論、應用技術、架構設計與分析之方法。\n1.實習PostgreSQL 資料庫系統之操作與資料存取、建置\n2.資料分析與正規化基礎\n3.UML系統分析概念及資料庫架構之圖示\n4. 網頁程式與資料庫存取應用",
+      "methods": "上課與實機操作\n\n>>每周上課進度依照實際狀況調整<<",
+      "grading": "上課演練 80%\n期末報告 20%",
+      "references": "PostgreSQL官方網站\n資料庫系統：理論與設計實務 作者： 余顯強\n 新功能介紹 出版社：全華圖書",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "課程簡介 (8)   Azure雲端實驗環境"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "DBS簡介 (31)\t Azure雲端實驗環境"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "資料庫系統角色與生命週期"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "實體關係模型-1"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "實體關係模型-2"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "關聯模型"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "Azure雲端資料庫系統"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "DBeaver/資料庫定義語言(CREATE TABLE)"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "樣本資料庫建置"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "基礎查詢SQL實務 (1)"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "基礎查詢SQL實務 (2)"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "基礎查詢SQL實務 (3)"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "基礎查詢SQL實務 (4)"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "基礎查詢SQL實務 (5)"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "基礎SQL實務"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "期末報告"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "多元教學 線上作品分享"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "多元教學 線上作品分享"
+        }
+      ]
+    },
+    "192846": {
+      "course_key": "192846",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192846",
+      "fetched_at": "2026-12-22T00:01:59+08:00",
+      "name_raw": "資訊傳播專題（四）\nPracticum on Information & Communications IV",
+      "code": "INFO-437-01-A1",
+      "class_group": "資傳四甲",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "4-系必",
+      "term": "半年 第一學期",
+      "teacher": "阮明淑、黃昭謀",
+      "profile_zh": "以資訊傳播四年課程內容為範圍，根據個人研究興趣主題，自選一個主題完成一份專題作品。本課程透過發現問題、蒐集資訊、過濾與組織資訊、記錄研究過程，以增進學生獨立解決與專案管理能力。",
+      "profile_en": "This course is to teach college students to do a research project. Students are asked to select a research topic, to collect research materials, to organize information, and finally to finish a research paper. Its learning objectives are to build up students’ independent solving problems, and the ability on research project management.",
+      "objectives": "本課程為整合資訊傳播學之資訊設計，知識加值及網路傳播三種核心能力，故課堂內容涵蓋專案管理概念，核心能力分析、數位著作權、策展、網頁或資料庫等作品之建置規劃與行銷,並協助各指導老師及同學完成專作品、及於國內外展示。同學作品(如網站、APP、資料庫系統、電子書、影片、繪本、EDM及現有技術產品加值等)之設計，建置與行銷,除了展現同學四年來所學成果，同時可增進同學問題解決，協同合作及專案管理能力。",
+      "methods": "課堂講授、專題演講、個案指導與討論互動。",
+      "grading": "出席10%；個案指導文件20%；課堂討論30%；期末專案報告40%",
+      "references": "依實際上課的指定閱讀書目為主",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "0909  各組報告--目前進度(網站/APP功能展示、行銷、美術)"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "0916  各組報告--目前進度(網站/APP功能展示、行銷、美術)"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "0923  專題討論(一)：與各專題指導老師互動"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "0930  校內展進度報告：核心功能展示、布展及行銷簡報"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "1007  專題討論(二)：與各專題指導老師互動"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "1014  校內展進度報告：展場規劃、問題協調"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "1021  校內展(10/21~10/23)"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "1028  各組報告：校內展問題檢討"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "1104  專題討論(三)：與各專題指導老師互動"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "1111  校外展展場規劃"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "1118  專題討論(四)：與各專題指導老師互動"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "1125  校外展進度報告：新增改善功能、行銷規劃"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "1202  專題討論(五)：與各專題指導老師互動"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "1209  校外展預備"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "1216  校外展(12/19~12/21展出)"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "1223  期末繳交專題結案報告"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "1230  多元學習"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "0106  多元學習"
+        }
+      ]
+    },
+    "192832": {
+      "course_key": "192832",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192832",
+      "fetched_at": "2026-12-22T00:02:00+08:00",
+      "name_raw": "0資料庫系統\nDatabase Management System",
+      "code": "INFO-342-02-A1",
+      "class_group": "資傳三乙",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "4-系必",
+      "term": "半年 第一學期",
+      "teacher": "劉立民",
+      "profile_zh": "學習資料庫系統之理論、應用技術與資料庫架構之分析方法。\n1.實習Microsoft SQL Server 2000 資料庫系統之操作與資料存取、建置。2.資料分析與正規化基礎。3.UML系統分析概念。",
+      "profile_en": "This course studies the theory of relational database, application technology, and database system analysis. Exercise operation, setup, turning based on the production which issued by Microsoft SQL Server. Familiarize with database analysis, normalize, and study how to draw database structure using UML.",
+      "objectives": "學習資料庫系統之理論、應用技術、架構設計與分析之方法。\n1.實習PostgreSQL 資料庫系統之操作與資料存取、建置\n2.資料分析與正規化基礎\n3.UML系統分析概念及資料庫架構之圖示\n4. 網頁程式與資料庫存取應用",
+      "methods": "上課與實機操作\n\n>>每周上課進度依照實際狀況調整<<",
+      "grading": "上課演練 80%\n期末報告 20%",
+      "references": "PostgreSQL官方網站\n資料庫系統：理論與設計實務 作者： 余顯強\n 新功能介紹 出版社：全華圖書",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "課程簡介 (8)   Azure雲端實驗環境"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "DBS簡介 (31)\t Azure雲端實驗環境"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "資料庫系統角色與生命週期"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "實體關係模型-1"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "實體關係模型-2"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "關聯模型"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "Azure雲端資料庫系統"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "DBeaver/資料庫定義語言(CREATE TABLE)"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "樣本資料庫建置"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "基礎查詢SQL實務 (1)"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "基礎查詢SQL實務 (2)"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "基礎查詢SQL實務 (3)"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "基礎查詢SQL實務 (4)"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "基礎查詢SQL實務 (5)"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "基礎SQL實務"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "期末報告"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "多元教學 線上作品分享"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "多元教學 線上作品分享"
+        }
+      ]
+    },
+    "192844": {
+      "course_key": "192844",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192844",
+      "fetched_at": "2026-12-22T00:02:01+08:00",
+      "name_raw": "資訊傳播機構實習\nPracticum on Information/Communications Institutes",
+      "code": "INFO-436-01-A1",
+      "class_group": "資傳四甲",
+      "credits": "3",
+      "hours": "3",
+      "yepg_sel": "7-選修",
+      "term": "半年 第一學期",
+      "teacher": "江信昱、吳林展",
+      "profile_zh": "「資訊傳播機構實習」協助學生在學期間獲得專業實務運作經驗。實習課程提供學生在具有專業實際工作經驗者指導的環境裡，配合學校系所教授督導下，將課堂所學之理論付諸實務，整合應用所學在工作環境中有所發揮。 本課程期望學生能學習項目包括：1) 在工作環境中應用所學的理論知識，取得實務經驗； 2) 在專業實務中，觀察及分析及尋求解決問題之道； 3) 在工作環境中學習處世之道； 4) 在工作環境中參與指標性專業活動 ； 5)發展專業自我認知； 6)建立人際網絡 ； 7)探索就業機會。",
+      "profile_en": "“Practicum on Information/Communications Institutes” aims at assisting students to have hands-on working experiences in information institutes during the school years.  The practicum allows students of the Department to gain a professional field experience program designed to provide the student with the opportunity to work in a professional environment under the supervision of an experienced specialist with the guidance of a Department’s faculty member.  This opportunity allows students to integrate the theory and knowledge of course content with the application of principles and practices in a work environment.  The objectives include: 1) To gain practical experience based on the understanding and application of theoretical knowledge; 2) To observe the analysis of and solutions to problems arising in professional work settings; 3) To interact with colleagues in a professional work environment; 4) To participate in a representative range of professional activities in the work setting; 5) To develop a professional self-awareness. 6) To develop network of interpersonal relations; 7) To explore career options in a wide variety of professional settings.",
+      "objectives": "提供學生在具有專業實際工作經驗者指導的環境裡，配合學校系所教授督導下，將課堂所學之理論付諸實務，整合應用所學在工作環境中有所發揮。",
+      "methods": "1.實習講授\n2.演講與參訪\n3.校外實習時數（1學分為80小時）至少180小時，至多240小時",
+      "grading": "實習單位50% + 學校指導老師審閱每週實習工作日誌50%",
+      "references": "Trujillow, T. (2016). Intern Insider. New York: Rotlege.",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "課程簡介"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "校友求職經驗座談"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "實習機構參訪(1)"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "實習參訪檢討"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "實習機構參訪(2)"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "實習參訪檢討"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "實習檢討"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "校友求職經驗座談"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "實習檢討"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "企業訪視"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "企業訪視"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "個別輔導"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "個別輔導"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "個別輔導"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "個別輔導"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "個別輔導"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "實習檢討"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "期末檢討"
+        }
+      ]
+    },
+    "192835": {
+      "course_key": "192835",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192835",
+      "fetched_at": "2026-12-22T00:02:02+08:00",
+      "name_raw": "使用者研究與服務設計\nUser Studies and service design",
+      "code": "INFO-360-01-A1",
+      "class_group": "資傳三甲",
+      "credits": "3",
+      "hours": "3",
+      "yepg_sel": "4-系必",
+      "term": "半年 第一學期",
+      "teacher": "陳俊廷",
+      "profile_zh": "本課程在理論部分，試圖讓同學了解使用者經驗在產品、網站、訊息設計的重要性，以及如何進行使用者經驗探索，並融入產品和服務設計中。使用者研究和服務設計是產品與服務系統間的整體解決方案，它整合產品、策略、服務與設計，在使用者導向的顧客體驗上，創新企業服務模式，以設計推升服務能量。在實務部分，將帶領同學應用服務設計的方法和工具，實際進行服務設計的規劃和模擬，以創造組織新思維。",
+      "profile_en": "The aim of this course is to provide understanding the importance and methods of user study, service design and confidence with its application (how to investigate users&#39; wants, needs, contexts, motivations, expectations and tasks) and limitations.   Broadly the objectives are for students to appreciate the purpose and role of service design in the marketing process; understand the limitations of service design in regard to management; know the administration and procedures that apply in the marketing; understand the purpose of developing follow-up procedures, and the options for designing these procedures.",
+      "objectives": "本課程在理論部分，讓同學瞭解為何要進行使用者研究，使用者研究的方法，透過理論說明與實作，讓同學瞭解使用者研究的重要性，並學習將研究結果融入產品和服務設計中。\n使用者研究和服務設計是產品與服務系統間的整體解決方案，其整合產品、策略、服務與設計，在以使用者為導向的顧客體驗上，創新企業服務模式，以設計推升服務能量。\n實務部分，帶領同學應用服務設計的方法和工具，實際進行服務設計的規劃和模擬，以創造組織新思維。",
+      "methods": "如遇學校宣布線上上課 網址與說明如下\n1.線上上課時會使用Google Meet 原則上上課前10分鐘會開啟 中途若斷線了 請再連線 網址是一樣的\n2.請準備耳Mic和有攝影機的電腦或直接用平板或手機也可以\n3.請在要上課的電腦或行動裝置上先安裝Google Meet軟體或使用線上版 若不是學校Google帳號登入 請打［學號+姓名］上課前10分鐘老師會開教室喔 網址如下\nhttps://meet.google.com/sby-nmet-axu\n可以加我的Line: stt945 請先告訴我你是誰\n若無法登錄 或是其他問題 可以問同學或直接跟我聯絡喔\n\n教師授課\n分組實作\n校內或校外參訪",
+      "grading": "專題創意30%\n企業之服務設計40%\n課堂參與討論30%",
+      "references": "王婉卉譯，亞當．J．柏克, 傑拉德．喬治。商業模式設計書(二版)：你的最強營運思考工具。臺北市：本事出版社。\n許恬寧譯，莎拉‧史坦‧葛林伯格(2023)。史丹佛設計學院：把好奇心化為點子的81個創意練習。臺北市：大塊文化。\n江宓蓁譯，玉樹真一郎(2021)。「體驗設計」創意思考術。臺北市：平安文化。\n陳宜秀譯(2014)。設計心理學。臺北市：遠流。\n趙慧芬等譯(2012)。設計的方法。臺北市：原點。\n謝靜玫譯(2015)。了解人你才知道怎麼設計。臺北市：旗標。\n尤傳莉(2017)。設計一門好生意。臺北市：早安財經。\n獲利世代：自己動手，畫出你的商業模式(2012)。臺北市：早安財經。\n一個人的獲利模式：用這張圖，探索你未來要走的路。(2017)。臺北市：早安財經。",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "課程介紹與相關規定"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "使用者研究與服務設計概述"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "易用性評估"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "觀查服務設計機構"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "設計思考"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "企業的願景與利害關係人及其競爭者"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "人本與問題解決設計"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "期中報告"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "使用者需求與脈絡調查"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "人物誌、使用者的故事"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "顧客觀察、素描與流程圖繪製"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "創意發想與整理"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "故事模擬和商業模式、服務藍圖"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "原型訪談與設計"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "期末報告(一)"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "期末報告(二)"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "多元補充教學週(一)"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "多元補充教學週(二)"
+        }
+      ]
+    },
+    "192818": {
+      "course_key": "192818",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192818",
+      "fetched_at": "2026-12-22T00:02:04+08:00",
+      "name_raw": "探索資訊傳播\nExploring Information and Communications",
+      "code": "INFO-118-01-A1",
+      "class_group": "資傳一甲",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "4-系必",
+      "term": "半年 第一學期",
+      "teacher": "阮明淑",
+      "profile_zh": "本課程主要協助大一新生能夠全面了解資訊傳播領域。課程詳細介紹資訊與傳播產業相關領域之特色與發展方向，學習進入各個資傳產業先備知識。透過介紹最新的資傳產業動向與就業管道，學生從大一建立起對資訊、新媒體與傳播領域深度理解，透過全面性的課程學習地圖規劃，多元課程選課設計，讓學生能為未來的學習做好規劃和職涯超前部署的準備。",
+      "profile_en": "The purpose of the course is to assist freshmen in their first year to gain a comprehensive understanding of information communication industries. The course provides a detailed introduction to the up-to-date trends of relative sectors of information and communication industries for facilitating students in acquiring foundational knowledge. Students can develop a profound understanding of information, new media, and communication fields in their freshman year by visiting companies of the information communication industries and alumni speeches. Through comprehensive curriculum map guides and multiple course selection designs, students are empowered to plan for their future learning and career preparation.",
+      "objectives": "本課程主要協助大一新生能夠全面了解資訊傳播領域。課程詳細介紹資訊與傳播產業相關領域之特色與發展方向，學習進入各個資傳產業先備知識。透過介紹最新的資傳產業動向與就業管道，學生從大一建立起對資訊、新媒體與傳播領域深度理解，透過全面性的課程學習地圖規劃，多元課程選課設計，讓學生能為未來的學習做好規劃和職涯超前部屬的準備。",
+      "methods": "1.企業參訪、2.校友演講、3.校內外畢展參訪、4.課堂簡介",
+      "grading": "通過與不通過",
+      "references": "1. 學校簡介\n2. 網路影片\n3. E-learn 數位學習平台",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "課堂說明簡介"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "資訊傳播產業新趨勢"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "校友演講(一)"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "企業實地參訪(一) / 定位晤談(一)"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "校內設備參訪(全媒體中心) / 定位晤談(二)"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "校慶放假"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "校友演講(二)\n校內畢展"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "企業實地參訪(二)"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "校內設備參訪(智能攝影棚) / 定位晤談(三)1/2組"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "校內媒體設施借用簡介/ 定位晤談(四)3/4組"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "資傳核心能力/ 定位晤談(五)5/6/7/8/9組(系週會)"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "企業實地參訪(三) / 定位晤談(六) 5/6/7/8/9組"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "資傳核心學習地圖簡介"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "校友演講(三)"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "校外展參訪"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "期末檢討"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "多元學習"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "多元學習"
+        },
+        {
+          "week": 19,
+          "date_range": "",
+          "content": "."
+        },
+        {
+          "week": 20,
+          "date_range": "",
+          "content": "."
+        }
+      ]
+    },
+    "192828": {
+      "course_key": "192828",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192828",
+      "fetched_at": "2026-12-22T00:02:05+08:00",
+      "name_raw": "數位內容設計\nDigital Content Design",
+      "code": "INFO-239-02-A1",
+      "class_group": "資傳二乙",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "4-系必",
+      "term": "半年 第一學期",
+      "teacher": "林頌堅",
+      "profile_zh": "本課程旨在介紹設計數位內容的相關知識與技能。由於數位內容的傳播大多經由網際網路，因此也將說明各種網路平臺的特性。",
+      "profile_en": "This course is designed to introduce the knowledge and skills related to designing digital content. Since most digital content is disseminated via the Internet, the characteristics of various Internet platforms will also be described.",
+      "objectives": "本課程將從生成式AI內容的理論與應用出發，帶領學生掌握生成式AI在自媒體內容製作中的運用，涵蓋企劃構思、腳本與視覺設計、生成技術實作、與現實素材整合，並最終完成兼具敘事性與創意的數位內容作品。課程強調創作倫理、使用者體驗與內容傳播效益，培養學生以AI為創作夥伴的整合性實務能力。",
+      "methods": "口授、討論與小組實作",
+      "grading": "出席與課堂參與 (10%)\n期中考(30%)\n期中企劃案與呈現(30%)\n期末作品與口頭發表(30%)",
+      "references": "自編講義",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "9/10 【課程介紹】"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "9/17 【AI的基本概念】\n什麼是人工智慧 (AI)？\nhttps://cloud.google.com/learn/what-is-artificial-intelligence?hl=zh_tw"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "9/24 【生成式AI的原理與演進】\nWhat is generative AI?\nhttps://www.mckinsey.com/featured-insights/mckinsey-explainers/what-is-generative-ai"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "10/1 【生成式AI的原理與演進】\nIntroduction to Generative AI\nhttps://www.cloudskillsboost.google/course_templates/536"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "10/8 【提示工程學基礎與應用技巧】\nAI的提示工程指南\nhttps://cloud.google.com/discover/what-is-prompt-engineering?hl=zh_tw"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "10/15 【多模態生成工具實作】\n提示和圖像屬性指南\nhttps://cloud.google.com/vertex-ai/generative-ai/docs/image/img-gen-prompt-guide?hl=zh-tw"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "10/22 【AI輔助的創意發想與內容規劃】"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "10/29 【生成內容的法律與AI著作權】"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "11/5 【生成內容的倫理問題（偏誤與虛假資訊）】"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "11/12 【期中考】"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "11/19 【企劃書編製（含目標受眾、平台策略、內容目標等）】"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "11/26 【分組提案】"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "12/3 【腳本與分鏡設計】"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "12/10 【創意內容製作(文字轉語音、圖像編修、動畫生成)】"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "12/17 【創意內容製作(剪輯合成與後製)】"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "12/24 【作品整合發表與回饋討論】"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "12/31 多元形式補充教學"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "1/7 多元形式補充教學"
+        }
+      ]
+    },
+    "192824": {
+      "course_key": "192824",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192824",
+      "fetched_at": "2026-12-22T00:02:06+08:00",
+      "name_raw": "社群經營\nCommunity Management",
+      "code": "INFO-231-01-A1",
+      "class_group": "資傳系二年級",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "7-選修",
+      "term": "半年 第一學期",
+      "teacher": "黃昭謀",
+      "profile_zh": "網路社群是由使用者、資訊內容和群體互動所構成的有機體，如何透過內容和關係進行長期經營，並從中發掘與創造影響力，正是社群經營重要議題之一。本課程之學習目標著重使用者與社群定位，以及內容主題和互動關係的經營維繫，首先介紹基本概念，從個案研討分析比較差異，再藉平台實際操作以深化經驗，為後續相關課程建立先備知識。",
+      "profile_en": "Virtual communities are organism consist of users, content and groups interaction. Therefore, main issues of community management are developing and creating influence to users by content and relationships long-term to manage. The course introduces students to mapping users and communities, as well organizing content topics and interaction relationships. The teaching methods include discussing basic concepts and case studies to got types difference and then through platform practice deepen the experience for related courses set up prior knowledge.",
+      "objectives": "網路社群是由使用者、資訊內容和群體互動所構成的有機體，如何透過內容和關係進行長期經營，並從中發掘與創造影響力，正是社群經營重要議題。本課程之學習目標，先著重社群定位和內容規劃，再由資訊的設計擴散，結合平台實例分析與受眾互動關係的經營維繫，以及社群數據評估效益，為後續相關課程建立先備知識。",
+      "methods": "課堂講授/討論\n期中/期末報告",
+      "grading": "一、個人學習心得20%\n1.\t請就本學期學習社群經營的過程撰寫1,500字心得，說明妳/你個人這學期的主要收穫和想法為何。請於12/17繳交\n二、期中企劃報告30%(每組3~5人)\n1.\t請任擇一有興趣的產品、服務、或品牌，蒐集和分析其現有的社群內容經營方式(網路競品分析)\n2.\t提出本組的企劃方向，說明：產品、服務或品牌定位、內容規劃、目標受眾\n三、期末報告 40%(請以期中企劃所提出的產品、服務、或品牌，繳交完整企劃報告)\n1.\t上台報告請繳交完整書面，報告內容包含：企劃主題、內容規劃、資訊呈現、平台宣傳、效益評估五大部分\n2.\t報告組請於課前準備簡報電子檔，於周一2400前給我上傳elearn\n3.\t未報告組須對每個報告組至少提問一個問題，並對報告內容進行評分\n四、出席率10%",
+      "references": "文淵閣工作室(2023)。《超人氣FB+IG+LINE社群經營與行銷力(第二版)：用235招快速聚粉，飆升流量變業績》。台北：碁峰。\n王美娟譯、坂本翔著(2020)。《Instagram社群經營致富術》。台北：東販出版。\n吳燦銘(2023)。《AI 行銷新利器！ChatGPT × YT × FB × IG 社群媒體經營術》。新北：博碩。\n沈宇庭(2024)。《網紅經濟學，利用網路社交平臺的無限潛力改寫商業規則》。台北：財經錢線文化。\n辛亞蓓譯、David Meerman Scott & Reiko Scott著(2020)。《讓訂閱飆升、引爆商機的圈粉法則：流量世代，競爭力來自圈粉力》。台北：采實文化。\n洳冰(2023)。《直播變現關鍵三力：3個核心能力 🞨 82個成交策略，帶你從0到直播帶貨達人》。台北：寶鼎。\n郭欣怡譯、林雅之著(2019)。《社群推播》。台北：方言文化。\n陳雪濤、張子燁(2025)。《AIGC未來式，當人工智慧成為共創者》。台北：崧燁文化。\n潘慕平(2024)。《玩轉 AI 新視界｜文案、繪圖、簡報、社群自動化經營全能實戰》。台北：碁峰。\n鄭苑鳳(2024)。《AI集客力！FB+IG+Threads+LINE+ChatGPT全效社群行銷術》。新北：博碩。",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "09/10  課程介紹"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "09/17  生成式AI與社群經營\n指定閱讀：\n文淵閣工作室(2023)。《超人氣FB+IG+LINE社群經營與行銷力(第二版)：用235招快速聚粉，飆升流量變業績》。台北：碁峰。"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "09/24  內容規劃 (一)：設定目標\n指定閱讀：\n吳燦銘(2023)。《AI 行銷新利器！ChatGPT × YT × FB × IG 社群媒體經營術》。新北：博碩。"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "10/01  內容規劃 (二)：策略定位\n指定閱讀：\n吳燦銘(2023)。《AI 行銷新利器！ChatGPT × YT × FB × IG 社群媒體經營術》。新北：博碩。"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "10/08  內容規劃 (三)：受眾persona分析\n指定閱讀：\n吳燦銘(2023)。《AI 行銷新利器！ChatGPT × YT × FB × IG 社群媒體經營術》。新北：博碩。"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "10/15  內容切入點與貼文執行\n指定閱讀：\n潘慕平(2024)。《玩轉 AI 新視界｜文案、繪圖、簡報、社群自動化經營全能實戰》。台北：碁峰。"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "10/22  網紅的直播經營\n指定閱讀：\n沈宇庭(2024)。《網紅經濟學，利用網路社交平臺的無限潛力改寫商業規則》。台北：財經錢線文化。"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "10/29  期中企劃主題報告(主題方向、網路競品分析、內容定位)"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "11/05  資訊擴散行銷術\n指定閱讀：\n鄭苑鳳(2024)。《AI集客力！FB+IG+Threads+LINE+ChatGPT全效社群行銷術》。新北：博碩。"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "11/12  資訊視覺設計與風格\n指定閱讀：\n潘慕平(2024)。《玩轉 AI 新視界｜文案、繪圖、簡報、社群自動化經營全能實戰》。台北：碁峰。"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "11/19  平台篇：臉書經營\n指定閱讀：\n鄭苑鳳(2024)。《AI集客力！FB+IG+Threads+LINE+ChatGPT全效社群行銷術》。新北：博碩。"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "11/26  平台篇：IG經營\n指定閱讀：\n鄭苑鳳(2024)。《AI集客力！FB+IG+Threads+LINE+ChatGPT全效社群行銷術》。新北：博碩。"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "12/03  粉絲的經營與管理\n指定閱讀：\n吳燦銘(2023)。《AI 行銷新利器！ChatGPT × YT × FB × IG 社群媒體經營術》。新北：博碩。"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "12/10  社群數據解讀\n指定閱讀：\n文淵閣工作室(2023)。《超人氣FB+IG+LINE社群經營與行銷力(第二版)：用235招快速聚粉，飆升流量變業績》。台北：碁峰。"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "12/17  期末社群經營企劃報告（一）"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "12/24  期末社群經營企劃報告（二）"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "12/31  多元學習"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "01/07  多元學習"
+        }
+      ]
+    },
+    "192841": {
+      "course_key": "192841",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192841",
+      "fetched_at": "2026-12-22T00:02:07+08:00",
+      "name_raw": "電子商務服務\nElectronic Commerce Services",
+      "code": "INFO-367-01-A1",
+      "class_group": "資傳系三年級",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "7-選修",
+      "term": "半年 第一學期",
+      "teacher": "林頌堅",
+      "profile_zh": "提供學生學習拓展電子商務客源、網路架構及科技，授課內容包括：電子商務邏輯與經營、電子傳播、電子行銷、企業家決策、電子商務法規與規範、革新管理、交易模式與資訊安全等。",
+      "profile_en": "The course will introduce the student to the basic steps involved in the identification, design, and promotion of e-commerce services. Students will learn about the different types of e-commerce, the essential requirements to start an e-commerce service, the different possible solutions (e.g., portals, business communication on the Web, customer relationship management, on-line purchases, virtual communities,), and the factors that will determine how the service will be perceived by customers.",
+      "objectives": "本課程的目的在介紹電子商務與數位行銷的一些基本概念，並透過案例的研討，思考與設計電子商務平台的服務與行銷。\n課程內容包括：\n1. 電子商務與網路行銷\n2. 電子商務與大數據分析",
+      "methods": "課堂講授、分組討論、專題報告",
+      "grading": "出席情形：10%\n期中考：30%\n期末考：30%\n期末作業：30%",
+      "references": "Yoon Hyup Hwang著，沈佩誼譯。行銷資料科學實務--使用Python與R。碁峰。2020年。",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "9/10 課程介紹"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "9/17 資料科學與行銷"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "9/24 行銷相關的關鍵績效指標(KPI)"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "10/1 行銷參與度的驅動因素"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "10/8 從參與度到轉換率"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "10/15 產品分析"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "10/22 產品推薦"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "10/29 期中考"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "11/5 消費者行為探索"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "11/12 預測行銷參與度的可能性"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "11/19 顧客終身價值"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "11/26 顧客區隔"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "12/3 顧客流失與留存"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "12/10 A/B測試"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "12/17 學期作業"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "12/24 期末考"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "多元形式補充教學"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "多元形式補充教學"
+        }
+      ]
+    },
+    "192836": {
+      "course_key": "192836",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192836",
+      "fetched_at": "2026-12-22T00:02:09+08:00",
+      "name_raw": "使用者研究與服務設計\nUser Studies and service design",
+      "code": "INFO-360-02-A1",
+      "class_group": "資傳三乙",
+      "credits": "3",
+      "hours": "3",
+      "yepg_sel": "4-系必",
+      "term": "半年 第一學期",
+      "teacher": "凃佩君",
+      "profile_zh": "本課程在理論部分，試圖讓同學了解使用者經驗在產品、網站、訊息設計的重要性，以及如何進行使用者經驗探索，並融入產品和服務設計中。使用者研究和服務設計是產品與服務系統間的整體解決方案，它整合產品、策略、服務與設計，在使用者導向的顧客體驗上，創新企業服務模式，以設計推升服務能量。在實務部分，將帶領同學應用服務設計的方法和工具，實際進行服務設計的規劃和模擬，以創造組織新思維。",
+      "profile_en": "The aim of this course is to provide understanding the importance and methods of user study, service design and confidence with its application (how to investigate users&#39; wants, needs, contexts, motivations, expectations and tasks) and limitations.   Broadly the objectives are for students to appreciate the purpose and role of service design in the marketing process; understand the limitations of service design in regard to management; know the administration and procedures that apply in the marketing; understand the purpose of developing follow-up procedures, and the options for designing these procedures.",
+      "objectives": "培養學生從市場角度，進行「使用者研究」的能力，包括目標受眾分析、行為模式理解與關鍵痛點發掘。\n訓練學生運用設計思考的方法與工具，將使用者洞察轉化為具吸引力、能有效溝通的服務與體驗設計方案。\n透過實作專案與精選業界講師分享，使學生了解真實商業環境中，品牌如何透過使用者洞察與服務設計，提升消費者參與及品牌影響力。\n提升學生跨領域協作、將創意概念轉化為具體服務設計方案，並能有效傳達設計理念的綜合能力，並在遊戲化學習環境中激發主動探索的精神。",
+      "methods": "講授和實作各半",
+      "grading": "期中專案報告與概念展示：35%\n期末專案報告、服務設計成果與傳播策略展示：40%\n課程參與表現：15%\n課堂出勤：10%",
+      "references": "盧仙萍譯（2025）。使用者體驗法則：運用心理學原則設計更好的產品與服務 (第二版)》 (Laws of UX: Using Psychology to Design) 台北市：碁峯。\n沈佩誼譯（2022）《實戰UX工作現場：創造更有價值的產品與服務》，松薗美帆,草野孔希。台北市：碁峯。\n陳宜秀譯。 唐納‧諾曼。設計，讓世界變更好：透過有意義、可永續、以人類為本的設計，改變世界。台北市：遠流。\n陳宜秀譯(2014)。設計心理學。台北市：遠流。\n趙慧芬等譯(2012)。設計的方法。台北市：原點。\n謝靜玫譯(2015)。了解人你才知道怎麼設計。台北市：旗標。\n尤傳莉(2017)。設計一門好生意。台北市：早安財經。\n獲利世代：自己動手，畫出你的商業模式(2012)。台北市：早安財經。\n一個人的獲利模式：用這張圖，探索你未來要走的路。(2017)。台北市：早安財經。\n林麗冠、李仰淳（2011）。羅傑‧馬丁。設計思考就是這麼回事。台北市：天下文化。",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "課程介紹與專案分組"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "使用者研究與服務設計概述：從行銷看使用者與體驗"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "設計思考：行銷與創新的思維"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "企業的願景與利害關係人、競爭者分析：市場定位與策略"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "設計思考：行銷與創新的思維框架"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "人本設計與問題解決設計：洞察消費者痛點，規劃解決方案"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "使用者需求與脈絡調查：消費者洞察的基礎"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "人物誌、使用者故事；顧客素描、顧客旅程圖：描繪目標客群與體驗路徑"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "期中專案成果分享與概念報告"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "參觀服務設計機構/案例解析：從業界看品牌服務實踐"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "創意發想：為消費者體驗注入創新點"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "故事模擬和商業模式、服務藍圖：勾勒品牌服務全貌"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "原型設計與原型訪談：驗證服務概念的溝通術"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "易用性評估：如何衡量品牌溝通與體驗效果"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "業界分享：品牌如何透過使用者洞察發現市場機會"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "期末考週：期末專案報告與成果發表"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "多元補充教學週"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "多元補充教學週"
+        }
+      ]
+    },
+    "193262": {
+      "course_key": "193262",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=193262",
+      "fetched_at": "2026-12-22T00:02:10+08:00",
+      "name_raw": "傳播理論\nCommunication Theories",
+      "code": "JCOM-202-09-A1",
+      "class_group": "傳播學院二年級",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "3-院必",
+      "term": "半年 第一學期",
+      "teacher": "黃昭謀",
+      "profile_zh": "本課程之教學目標為：完整介紹傳播理論各主要領域，讓學生對傳播之學理和研究成果有具體且全面之瞭解，並且和其他相關課程如資訊素養、媒體識讀銜接，以及為傳播文化與進階之其他傳播學理課程及各領域之進階理論與研究方法課程奠定基礎。\n本課程初擬為四大領域如下(各領域授課主題依週次、班級及學生學習狀況作調整)：(一)理論與方法、(二)語言與符號、(三)大眾傳播理論、(四)科技與資訊。",
+      "profile_en": "This course introduces different communication theories to aid students’ understanding of communication studies and important communication issues. There are several main topics: 1.Theories and methods; 2.language and symbols (human communication approaches);3. Mass communication approaches;4. Technology and information.",
+      "objectives": "本課程的目的，在於引領同學認識基礎的傳播理論和傳播研究。其目標如下：\n1.\t理解何謂傳播、從研究過程所累積建構的理論\n2.\t藉由理論建構過程探討，了解方法、研究與理論三者關聯\n3.\t運用理論以分析檢視當前社會情境的傳播現象，並培養反思與批判能力\n4.\t著重導論與大眾傳播理論，並結合量化研究設計的基本概念與常用方法介紹",
+      "methods": "課堂講授為主，討論為輔",
+      "grading": "● 個人心得撰寫 50%\n1. 讀書/影像學習心得\n(1).\t是心得、不是書摘，不得少於1500字。\n(2).\t勿抄襲、也不要從網路抓文章來貼，違者這部份零分\n(3).\t繳交日期：10/15、11/12、12/17(影像心得)，逾時不候\n2. 課程學習心得：\n(1).\t請就本學期學習傳播理論的過程撰寫1,500字心得，說明妳/你個人這學期的主要收穫和想法為何\n(2).\t繳交日期：12/24，逾時不候\n● 課堂討論與出席10%\n1.上課說話是必要的，但請討論上課主題，而不是和同學哈拉打屁。\n2.請帶著問題來，課堂討論是對妳/你思考與表達能力的訓練。\n3.遲到、缺席、上課睡覺、玩電腦、手機等列入課堂考評，有事請假請出示文件證明。\n● 期末報告 40%\n1.\t每組3~5人、亦可獨立完成，請各班代協助於1008收齊名單\n2.\t期末報告內容須包含如下部分，並撰寫成完整書面報告：\n(1).\t「案例背景」\n(2).\t「你的研究問題」\n(3).\t「研究假設」\n(4).\t「解釋問題的理論」\n(5).\t「挑選該理論的合理性」\n3.\t繳交日期：12/31，逾時不候",
+      "references": "讀書心得參考書籍\n楊玉齡譯、David R. Grimes著(2020)。《反智：不願說理的人是偏執，不會說理的人是愚蠢，不敢說理的人是奴隸》。台北：天下文化。\n葉妍伶譯、Henry A. Kissinger, Eric Schmidt, Daniel Huttenlocher著(2022)。《AI世代與我們的未來：人工智慧如何改變生活，甚至是世界？》。台北：聯經。\n羅耀宗譯、Neil Borwne著(2004)。《問對問題找答案：批判性思考的智慧》。台北：商智。\n參考書目：\n一、理論部份\n王嵩音譯、Shearon A. Lowery & Melvin L. DeFleur著(1993)。《傳播研究里程碑(Milestones in Mass Communication Research: Media Effects)》。台北：遠流。\n史安斌譯(2004)。《人類傳播理論》。北京：清華大學出版社。(原書：S.W. Littlejohn [2002]. Theories of human communication (7th Ed.). Belmont, CA: Wadsworth)程之行譯著於1993 年出版，台北：遠流。\n施琮仁譯、Stanley J. Baran & Dennis K. Davis著(2012)。《大眾傳播理論：基礎、發展與未來(Mass Communication Theory 6/e)》。台北：華泰。\n孫五三譯、Armand Mattelart & Michèle Mattelart著(2008)。《傳播學簡史(Histoire des theories de la communication)》。北京：中國人民大學。\n翁秀琪(2001)。《大眾傳播理論與實證》。台北：三民。\n翁秀琪編(2004)。《台灣傳播學的想像》(上下兩冊)。台北：巨流。\n郭貞主編(2016)。《傳播理論》。台北：揚智。\n陳芸芸、劉慧雯譯、Denis McQuail著(2003)。《特新大眾傳播理論：2003年革新重譯版(McQuail’s Mass Communication Theory)》。台北：韋伯文化。\n陳柏安、林宜蓁、陳蓉萱譯、Em Griffin著(2006)。《傳播理論(A First Look at Communication Theory)》。台北：五南。\n楊志弘、周金福譯、Stanley J. Baran & Dennis K. Davis著(2006)。《大眾傳播理論：基礎、發展與未來 四版(Mass Communication Theory: Foundations, Ferment, and Future)》。台北：華泰文化。\n羅世宏譯、Werner Severin & James W. Tankard, Jr.著(2000)。《傳播理論：起源、方法與應用(Communication Theories: Origins, Methods, and Uses in the Mass Media, 4th ed.)》。台北：五南。\n二、方法部份\n朱柔若譯、W. Lawrence Neuman著(2000)。《社會研究方法：質化與量化取向》。台北：揚智文化。\n胡幼慧編(1996)。《質性研究：理論、方法及本土女性研究實例》。台北：巨流。\n黃振家等譯、Roger D. Wimmer & Joseph R. Dominick著(2002)。《大眾媒體研究 (Mass Media Research: An Introduction, 6th ed.)》。台北：學富文化。\n蘇蘅(2018)。《傳播研究方法新論》。台北：雙葉。",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "09/10 課程介紹"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "09/17 中秋節放假一天"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "09/24  何謂「傳播」、「理論」與「傳播理論」？\n指定閱讀：\n史安斌譯(2004)。《人類傳播理論》。北京：清華大學出版社。第1、2章，頁3-39。"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "10/01  傳播的類型、層次與範疇\n指定閱讀：\n翁秀琪(2001)。《大眾傳播理論與實證》。台北：三民。第1、2章，頁1-45。\n朱柔若譯(2000)。《社會研究方法：質化與量化取向》。台北：揚智文化。第三章，理論與研究。"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "10/08  大眾傳播理論概論\n指定閱讀：\n王嵩音譯(1993)。《傳播研究里程碑》。台北：遠流。第1章，頁21-46。"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "10/15  效果研究--魔彈論(宣傳、恐慌研究)\n指定閱讀：\n翁秀琪(2001)。《大眾傳播理論與實證》。台北：三民。第3、4章，頁47-63。\n羅世宏譯(2000)。《傳播理論：起源、方法與應用》。台北：五南。第6、13章。\n羅耀宗譯。《問對問題，找答案》。台北：商智。第1章，問對問題才能得到答案。"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "10/22  效果研究--有限效果論(I)(兩級傳播)\n指定閱讀：\n翁秀琪(2001)。《大眾傳播理論與實證》。台北：三民。第5章，頁65-78。\n朱柔若譯(2000)。《社會研究方法：質化與量化取向》。台北：揚智文化。第6章，量化研究設計。"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "10/29  效果研究--有限效果論(II)(創新傳佈)\n指定閱讀：\n翁秀琪(2001)。《大眾傳播理論與實證》。台北：三民。第6章，頁79-89。\n朱柔若譯(2000)。《社會研究方法：質化與量化取向》。台北：揚智文化。第7章，量化社會科學的測量。(概念化與操作化)"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "11/05  效果研究--有限效果論(III)(知溝理論)\n指定閱讀：\n翁秀琪(2001)。《大眾傳播理論與實證》。台北：三民。第14章，頁183-193。\n朱柔若譯(2000)。《社會研究方法：質化與量化取向》。台北：揚智文化。第7章，量化社會科學的測量。(信度與效度)"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "11/12  效果研究--有限效果論(IV)(說服研究)\n指定閱讀：\n翁秀琪(2001)。《大眾傳播理論與實證》。台北：三民。第7章，頁91-101。\n朱柔若譯(2000)。《社會研究方法：質化與量化取向》。台北：揚智文化。第8章，實驗研究。"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "11/19  效果研究--大效果論(I)(沉默螺旋)\n指定閱讀：\n翁秀琪(2001)。《大眾傳播理論與實證》。台北：三民。第15章，頁195-214。\n朱柔若譯(2000)。《社會研究方法：質化與量化取向》。台北：揚智文化。第9章，抽樣。"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "11/26  效果研究--大效果論(II)(議題設定與議題建構)\n指定閱讀：\n翁秀琪(2001)。《大眾傳播理論與實證》。台北：三民。第10、11章，頁139-160。\n羅世宏譯(2000)。《傳播理論：起源、方法與應用》。台北：五南。第11章，議題設定理論。\n朱柔若譯(2000)。《社會研究方法：質化與量化取向》。台北：揚智文化。第10章，調查研究。"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "12/03  效果研究--大效果論(III)(涵化理論)\n指定閱讀：\n翁秀琪(2001)。《大眾傳播理論與實證》。台北：三民。第12章，頁159-173。\n羅世宏譯(2000)。《傳播理論：起源、方法與應用》。台北：五南。第13章，大眾傳播的效果。\n楊國樞、文崇一、吳聰賢、李亦園編(1989)。社會及行為科學研究法。台北：東華。第11章，測量的基礎。(四種量表)"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "12/10  效果研究--大效果論(IV)(電視與行為)\n指定閱讀：\n王嵩音譯(1993)。《傳播研究里程碑》。台北：遠流。第14、15章，頁377-455。\n楊國樞、文崇一、吳聰賢、李亦園編(1989)。社會及行為科學研究法。台北：東華。第14章，問卷設計。\n\t影像教學：1987 黎明到來的那一天"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "12/17  閱聽人研究(I)\n指定閱讀：\n翁秀琪(2001)。《大眾傳播理論與實證》。台北：三民。第9章，頁121-137。\n朱柔若譯(2000)。《社會研究方法：質化與量化取向》。台北：揚智文化。第11章，非反應類的研究與資料取得。(內容分析法)"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "12/24  閱聽人研究(II)(使用與滿足)\n指定閱讀：\n翁秀琪(2001)。《大眾傳播理論與實證》。台北：三民。第9章，頁121-137。\n朱柔若譯(2000)。《社會研究方法：質化與量化取向》。台北：揚智文化。第12章，量化資料分析。"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "12/31  多元學習"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "01/07  多元學習"
+        }
+      ]
+    },
+    "192827": {
+      "course_key": "192827",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192827",
+      "fetched_at": "2026-12-22T00:02:11+08:00",
+      "name_raw": "數位內容設計\nDigital Content Design",
+      "code": "INFO-239-01-A1",
+      "class_group": "資傳二甲",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "4-系必",
+      "term": "半年 第一學期",
+      "teacher": "江信昱",
+      "profile_zh": "本課程旨在介紹設計數位內容的相關知識與技能。由於數位內容的傳播大多經由網際網路，因此也將說明各種網路平臺的特性。",
+      "profile_en": "This course is designed to introduce the knowledge and skills related to designing digital content. Since most digital content is disseminated via the Internet, the characteristics of various Internet platforms will also be described.",
+      "objectives": "本課程將從AI生成內容談起，然後利用當前的AI生成內容技術編寫與製作各種自媒體所需的內容，並與現實產物結合為一順暢可讀的作品。",
+      "methods": "講授、作業演練",
+      "grading": "出席（20%）：請依照學校規定進行線上請假，不接受其他形式請假（心理調適假為例外情況）\n小組期中企劃（30%）：腳本+分鏡圖，並依照規定製作3分鐘PPT\n小組期末作品（40%）：完成一支解釋/評論型的橫式影片，時長為20分鐘內（不可低於10分鐘），採現實素材＋生成式AI素材混和，其素材數量要求請見第一周簡報\n個人學習反思作業（10%）",
+      "references": "自編教材",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "課程說明+分組（2-3人一組）"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "與機器對話－提示工程學"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "生成式AI內容作品解析－YT作品"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "生成式AI內容作品解析－同學作品"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "人工自編腳本（小組須完成1000字腳本）"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "機器編修腳本"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "機器腳本製作分鏡（須完成分鏡圖）"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "期中企劃發表與教師反饋"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "生成式AI產製實踐I"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "生成式AI產製實踐II"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "現實素材取景"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "現實素材與生成內容合併"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "作品初稿檢核"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "期末作品發表I"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "期末作品發表II"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "行憲紀念日放假一天"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "多元自主學習／元旦放假一天"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "多元自主學習－個人學習反思作業"
+        }
+      ]
+    },
+    "192837": {
+      "course_key": "192837",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192837",
+      "fetched_at": "2026-12-22T00:02:12+08:00",
+      "name_raw": "資訊資源與組織\nInformation Resources and Organization",
+      "code": "INFO-363-01-A1",
+      "class_group": "資傳三甲",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "4-系必",
+      "term": "半年 第一學期",
+      "teacher": "阮明淑",
+      "profile_zh": "在許多環境中，如圖書館、檔案管、博物館、網路及辦公室，都需要將各種組織的資訊或知識資源進行整理，以提供檢索、應用及保存。\n本課程將介紹資訊(知識)資源組織的理論與方法，及組織資訊(知識)資源之各種工具與應用，俾使學生在修畢本課程後，具備為資訊服務單位或企業組織規劃量身訂作資訊(知識)資源組織策略及執行之能力。",
+      "profile_en": "In many environments such as libraries, archives, museums, networks, and offices, it is necessary to organize information or knowledge resources of various organizations to provide retrieval, application and preservation.\nThis course will introduce the theories and methods of information (knowledge) resource organization, as well as various tools and applications for organizing information (knowledge) resources, so that the students will be able to tailor-made planning for information service units or corporate organizations to organize strategies and implement information (knowledge) resources after completing the course.",
+      "objectives": "網路與實體皆充斥難以計數的資訊知識資源，對於知識組織概念、方法與實務應用已成為現在知識工作者需要認知並加以應用之技能範疇。有鑑於此，本系提供一門概論性課程，讓同學熟悉不同資訊源與資訊環境下的知識組織之理論與實務，培養同學具備數位資訊鑑別、檢索、組織、分析與管理之基礎能力及實務操作技巧。",
+      "methods": "每週主題文章討論、練習；專題演講；小組報告",
+      "grading": "期中報告30%、期末作業35%、作業互動25%、出席10%",
+      "references": "教科書：\n1.\tRobert J. Glushko (2015).The Discipline of Organizing: Core Concepts Edition, 3rd Edition.Sebastopol:O'Reilly Media\n2.\tRobert J. Glushko (2015).The Discipline of Organizing: Professional Edition, 3rd Edition.Sebastopol:O'Reilly Media\n3.\tRobert J. Glushko (2013).The Discipline of Organizing.Sebastopol:O'Reilly\n4.\tRosenbaum, S. (2011).Curation Nation: How to Win in a World Where Consumers are Creators. McGraw-Hill\n5.\tTaylor, A. G. (2008). The organization of information (3rded.). Westport, CT: Libraries Unlimited.\n6.\tRowley, J. & Farrow, J. (2008). Organizing knowledge: an introduction to managing access to information. (4rded.). Brookfield, VT: Gower.\n7.\tLambe, P. (2007). Organising Knowledge: Taxonomies, Knowledge and Organisational Effectiveness. Oxford: Chandos Publishing.\n8.\tBean, C. A. & Green, R. (2001). Relationships in the organization of knowledge. Boston : Kluwer Academic Publishers.\n參考文獻：\n1.\t吳美美（2021）。圖書資訊學研究回顧與前瞻2.0。臺北市：元華文創股份有限公司。\n2.\t阮明淑（2021）。領域知識架構之建構應用研究。圖書資訊學研究回顧與前瞻2.0。臺北市：元華文創股份有限公司。\n3.\t余顯強（2019）。XML-資訊組織與傳播核心技術。臺北市：五南圖書出版股份有限公司。\n4.\t張慧銖、陳淑燕、邱子恒、陳淑君（2017）。資訊組織。新北市：華藝學術出版社。\n5.\t張慧銖（主編）（2016）。主題分析。新北市：華藝學術出版社。\n6.\tHjørland, B.(2012). Is classification necessary after Google?.Journal of Documentation, 68(3), 299 – 317.\n7.\t張慧銖（2011）。圖書館電子資源組織－從書架到網路。台北：華藝出版。\n8.\tYuan, M. S. (2011). Terminology Web Services of Public Sectors in Taiwan. Paper present at the 2011 the 3rd International Conference on Information Capital, Property, & Ethics, Sun Yat-Sen University, Guangzhou, China.\n9.\t陳和琴（2011）。知識組織系統(KOS)及其相關標準概介。佛教圖書館館刊，53，65-77。\n10.\tBroughton, V. (2010). The fall and rise of knowledge organization: new dimensions of subject description and retrieval. Aslib Proceedings, 62(4/5), 349-354.\n11.\t羅鳳珠（2009）。以文字及視覺引導情境感知之資訊及知識表達設計 : 以唐宋詞網站為例。大學圖書館，13（2），45-70。\n12.\t卜小蝶、張淇龍（2009）。社會性書籤網站之使用者與標籤特性初探。圖書資訊學研究，4（1），1-26。\n13.\t顧大維、張家綺、黃永欣（2009）。數位典藏相關標準與後設資料線上混成培訓課程之設計與發展。教育資料與圖書館學，47，97-118。\n14.\tHjørland, B. (2008). What is Knowledge Organization (KO)? Knowledge Organization, 35(2/3), 86-101.\n15.\t阮明淑、楊雅婷（2006）。分類相關概念之術語學研究。國家圖書館館刊，95（2），25-50。\n16.\t林信成、陳瑩潔、游忠諺（2006）。Wiki協作系統應用於數位典藏之內容加值與知識匯集。教育資料與圖書館學，43（3），285-307。\n17.\t中華民國圖書館學會。(2005)。中國編目規則第三版。臺北市：中華民國圖書館學會。\n18.\tMai, J-E. (2005). Analysis in indexing: document and domain centered approaches. Information Processing and Management, 41, 599-611.\n19.\tJacob, E.K. (2004). Classification and categorization: A difference that makes a difference Library Trends, 52(3), 515-540.\n20.\t阮明淑（2003）。知識經濟時代的知識組織。大學圖書館，7(1)，75-95。\n21.\t阮明淑、溫達茂（2002）。Ontology應用於知識組織之初探。佛教圖書館館訊，32，6-17。",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "課程說明、分組（3-5人一組）"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "(資訊資源)組織學"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "知識分類/一本書的分編過程實務"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "不同資訊環境的知識組織－\n(數位)圖書館/檔案館/博物館/科學資訊服務機構"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "資料庫製作介紹/後設資料（演講）"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "常見知識組織檢索工具Ⅰ－\n書目、目錄、摘要、索引及檢索輔助"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "常見知識組織檢索工具Ⅱ－\n控制詞彙(主題詞表、索引典、ontology)"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "期中報告"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "專業資訊服務網站／電子商務網站規劃與建置"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "網站結構內容優化與SEO"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "圖書館雲端服務平台之規劃與建置（演講）"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "主題分析"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "領域分析／術語服務、社會性標籤、概念系統"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "知識表達（知識可視化）/文獻綜述/科學計量"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "機構資訊組織（專題演講）"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "期末報告/課程回顧/作品發表/資傳大賞"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "多元學習"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "多元學習"
+        }
+      ]
+    },
+    "192840": {
+      "course_key": "192840",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192840",
+      "fetched_at": "2026-12-22T00:02:14+08:00",
+      "name_raw": "資訊傳播專題（二）\nPracticum on Information & Communications II",
+      "code": "INFO-365-02-A1",
+      "class_group": "資傳三乙",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "4-系必",
+      "term": "半年 第一學期",
+      "teacher": "林頌堅",
+      "profile_zh": "以資訊傳播四年課程內容為範圍，根據個人研究興趣主題，自選一個主題完成一份作品。本課程透過發現問題、蒐集資訊、過濾與組織資訊、記錄研究過程，以增進學生獨立解決與專案管理能力。",
+      "profile_en": "This course is to teach college students to do a research project. Students are asked to select a research topic, to collect research materials, to organize information, and finally to finish a research paper. Its learning objectives are to build up students’ independent solving problems, and the ability on research project management.",
+      "objectives": "本課程的目的在透過專題實作，整合資傳系所學各項專業知識與技能。\n課程內容包括專案規劃、需求分析、系統設計與提案、專案行銷、展場規劃等。",
+      "methods": "講解、分組討論與報告、計畫書撰寫",
+      "grading": "課程參與10%\n個人線上履歷作業10%\n資傳前瞻技術研讀10%\n觀展心得10%\n比賽成果60%(兩項比賽各30%)",
+      "references": "自訂教材\n2025公共政策創意提案競賽 https://youth.gov.taipei/services/1fb8dacc-7768-45b9-936e-0e29be8aa732/d30e155c-ae14-4d73-97dd-a25a3a006a2a\n2025麥味登微電影暨短影音創作大賽 https://bhuntr.com/tw/competitions/y8a5otanpwaocdj1b6\n2025 第五屆大數據精準行銷盃競賽 https://bhuntr.com/tw/competitions/lqh2tpaeig7zkxrfyv\n第十四屆全國大專院校盃原創桌上遊戲設計比賽 https://bhuntr.com/tw/competitions/zyr6qxkv06c3iikyrl\n2025 第三屆海洋科普繪本創作 徵選 https://bhuntr.com/tw/competitions/q32rzihh1lqtma7g16",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "9/11 課程介紹"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "9/18 資傳相關技能回顧"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "9/25 公共政策創意提案競賽主題發想"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "10/2 公共政策創意提案競賽企劃書"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "10/9 臺北市政府青年局《2025公共政策創意提案競賽》"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "10/16 短影音或行銷創意等競賽主題發想"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "10/23 短影音或行銷創意等競賽企劃書\n自行參觀111級校內展"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "10/30 校內展觀展心得討論"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "11/6 短影音或行銷創意等競賽報名"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "11/13 作品線上行銷"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "11/20 個人線上履歷"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "11/27 短影音或行銷創意等競賽簡報"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "12/4 資傳前瞻技術研讀"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "12/11 資傳前瞻技術研讀"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "12/18 期末報告"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "12/25 期末報告"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "1/1 多元自主學習"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "1/8 多元自主學習"
+        }
+      ]
+    },
+    "193294": {
+      "course_key": "193294",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=193294",
+      "fetched_at": "2026-12-22T00:02:15+08:00",
+      "name_raw": "0數位圖像製作實務：PS與 AI\nPractical Digital Image Production: Photoshop and Illustrator",
+      "code": "JCOM-122-02-A1",
+      "class_group": "傳播學院",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "7-選修",
+      "term": "半年 第一學期",
+      "teacher": "吳林展",
+      "profile_zh": "本課程針對圖像製作的初學者設計，透過 Adobe Photoshop 及 Illustrator 學習影像處理的基本技巧與應用。完成課程後，同學將能運用這些工具製作簡單且專業的影像作品。",
+      "profile_en": "This course is designed for beginners in image creation, focusing on learning the basic skills and applications of image editing through Adobe Photoshop and Illustrator. By the end of the course, students will be able to use these tools to create simple yet professional image works.",
+      "objectives": "透過影像處理、平面設計軟體，教授資傳系學生有關在資訊傳播上設計、應用能力，及讓學生提前準備大四時畢業製作所需之相關設計品能力。並透過作品集的建立讓學生習得編輯能力。",
+      "methods": "電腦上機教學\n輔以影片教學",
+      "grading": "出席20%\n課堂互動10%\n平時、期中、期末作業報告70%",
+      "references": "吳莉君譯、大衛．巴特勒，琳達．提許勒著（2015）。《設計的力量：如何讓百年老牌煥然一新》。台北：聯經。\n洪禎韓譯、ingectar-e 著（2020）。《留白的設計美學：活用「留白」的版面配置設計教學本》。台北：邦聯。\n陳宜秀譯、唐納．諾曼著（2022）。《設計的心理學：人性化的產品設計如何改變世界(3版)》。台北：遠流。\n游萬來、楊敏英、李盈盈譯、奈傑爾・懷特里（2020）。《為社會而設計(二版)》。台北：聯經。\n吳莉君、陳依亭譯、提姆．布朗著（2021）。《設計思考改造世界(十周年增訂新版)》。台北：聯經。\n施博瀚著（2023）。Logo設計研究所：更有亮點的60個技巧.。台北：如何。\n呂奕欣譯、金柏麗・伊蘭姆著（2018）。文字排印設計系統。台北：臉譜。\n陳芬芳譯、佐藤直樹著（2021)。《基本的基本 : 版面設計的基礎思維(增補修訂版)》。台北：麥浩斯。\n楊林青、劉慶譯。約瑟夫．穆勒－布洛克曼著（2023）。《平面設計中的網格系統：平面設計、文字排印與空間設計的視覺傳達經典教本》。台北：臉譜。\n博碩文化譯、高野雅弘著（2024）。《Illustrator跨世代不敗經典: 242個掌握圖文設計的基本技巧與實踐》。台北： 博碩。\n張妤菁、呂奕欣譯、羅蘋‧威廉斯著（2021）。好設計，4個法則就夠了：頂尖設計師教你學平面設計，一次精通字型、色彩、版面編排的超實用原則〔全新中文範例暢銷升級版〕。台北：臉譜。\n陳綠文譯、SHOWKO著（2024）。培養感受力：打造自我風格的日常練習。台北市：木馬文化。\n\n江芮妡譯、Faulkner, A., & Chavez, C.著 (2019)。《跟Adobe徹底研究Photoshop CC》。台北：深石。\n吳國慶譯、Wood, B. 著(2018)。《跟Adobe徹底研究Illustrator CC》。台北：深石。\nAdobe. (n.d.). Creative Cloud 教學課程. https://helpx.adobe.com/tw/creative-Chavez, C. (2024). Adobe Photoshop Classroom in a Book 2025 Release. Adobe Press.\nWood, B. (2025). Adobe Illustrator Classroom in a Book 2025 release. Adobe Press.",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "自我介紹、課程介紹、群組"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "Photoshop RGB/CMYK/圖層/檔案規格/解析度/向量/功能介紹/色階、影像去背與變形處理"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "Photoshop繪圖與插畫基礎\n\nPhotoshop圖層管理與創意運用\n\nPhotoshop文字工具"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "Illustrator基本\n字型、平面、出血、印前、名片、LOGO、描圖工具"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "LOGO / 網格系統\nIllustrator 描圖、特效工具、路徑管理員工具"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "海報設計\nIllustrator 描圖、特效工具、路徑管理員工具"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "海報設計\nIllustrator繪製工具"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "期中考週。期中報告。自我介紹（Logo/名片/海報）"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "期中報告。自我介紹（Logo/名片/海報）"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "品牌指南(1)"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "設計指南(2)"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "設計指南(3)"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "作品集"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "作品集"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "期末報告。作品集"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "期末報告。作品集"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "多元形式補充教學"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "多元形式補充教學"
+        },
+        {
+          "week": 19,
+          "date_range": "",
+          "content": "多元形式補充教學"
+        },
+        {
+          "week": 20,
+          "date_range": "",
+          "content": "多元形式補充教學"
+        }
+      ]
+    },
+    "192817": {
+      "course_key": "192817",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192817",
+      "fetched_at": "2026-12-22T00:02:16+08:00",
+      "name_raw": "資訊行銷\nInformation Marketing",
+      "code": "INFO-116-02-A1",
+      "class_group": "資傳一乙",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "4-系必",
+      "term": "半年 第一學期",
+      "teacher": "楊志宏",
+      "profile_zh": "本課程旨在介紹行銷的內涵及理念，以及行銷執行的步驟。課程內容包含下列主題：infography、品牌區隔、消費者行為、數位通路、平台建置、資料庫。",
+      "profile_en": "This course provides undergraduate students with a systematic treatment of many of the issues and problems encountered in the Information marketing, such as the nature of Information marketing, infography, brand distinguish, consumer behavior, digital channel, platform establish, and the application of database.",
+      "objectives": "讓同學了解：\n1. 資訊行銷的內涵及理念。\n2. 數位行銷策略規畫。\n3. 資訊行銷企畫。",
+      "methods": "1. 講授與個案分析\n2. 小組課堂作業：選擇某一企業為課堂作業分析的對象\n3. 小組期末報告：行銷企畫(業界老師提供企業對象)",
+      "grading": "期末提案35%；小組課堂作業45%；出席率20%",
+      "references": "1. 告別行銷的老童話\n2. 瘋潮行銷\n3. 棉花糖行銷學\n4. 網路行銷:特訓教材\n5. 哈佛最受歡迎的行銷課：建立商業概念的第一本書\n6. 數位行銷\n7. Web2.0行銷\n8. 大腦拒絕不了的行銷\n9. 直接找上顧客：奧美大師傳授直效＆網路行銷訣（李茲文化）\n10. 整合行銷傳播: 企劃行銷人完全營養補給",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "課程介紹"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "行銷概論"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "行銷概論二"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "品牌定位與權益"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "品牌區隔"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "品牌創新"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "目標族群寫真及需求"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "分析消費者決策行為"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "行銷企劃"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "口碑行銷"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "遊戲行銷"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "電子商務"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "社群行銷"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "內容行銷"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "大數據行銷"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "課程總複習"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "行銷企畫提案報告1-6組"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "行銷企畫提案報告7-12組"
+        },
+        {
+          "week": 19,
+          "date_range": "",
+          "content": "."
+        },
+        {
+          "week": 20,
+          "date_range": "",
+          "content": "."
+        }
+      ]
+    },
+    "192826": {
+      "course_key": "192826",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192826",
+      "fetched_at": "2026-12-22T00:02:17+08:00",
+      "name_raw": "資訊檢索與創意寫作\nInformation Search and Creative Writing",
+      "code": "INFO-234-01-A1",
+      "class_group": "資傳系二年級",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "7-選修",
+      "term": "半年 第一學期",
+      "teacher": "陳貞妃",
+      "profile_zh": "本課程介紹媒體資料庫與網路資訊類型、使用特點和查詢方式，導引學生以創意發想方式，進行研究專題計畫書、行銷企畫書、網站企劃案、微影片企劃撰寫。",
+      "profile_en": "This object of the course is to introduce the types, usage, and search methods of media databases and digital information, and to guides students to write research proposals, marketing plans, website development plans, and short film-making projects in an innovative strategy.",
+      "objectives": "本課程在引導學生發展創意寫作表達技能，課程目標如下：\n1.培養分析資訊需求與擬定檢索策略能力\n2.瞭解資訊的產出與傳播歴程，學習建立個人有效、長期且有品質的資訊資源\n3.透過寫作激發創意思考，增進溝通表達與解決問題的能力",
+      "methods": "授課過程中將依課程主題提供不同型式的教學方式，\n包含課堂講授與閱讀筆記、討論、團體書寫與報告分享、\n及影片與主題講座等",
+      "grading": "課堂出席與表現30%、個人作業35%、團體作業35%",
+      "references": "一、綜論\n1.曾憲雄、陳士農、時文中、陳興忠、翁瑞鋒 (2017)。資訊素養：行動世代的智慧生活。台北：旗標出版社。\n2.艾德勒、范多倫著；郝明義、朱衣譯(2003)。如何閱讀一本書。台北市：台灣商務。\n3.理查‧伍爾曼著；張美惠譯(1994)。資訊焦慮。台北市：時報。\n4.黃葳葳(2012)。數位時代資訊素養 (Information Literacy in Digital Genesis) (參閱第1-3 章與第7章)。威仕曼文化出版社。（第4、6、9、10章著重數位時代資訊社會中的問題與關懷）\n\n三、資訊蒐集、組織與展現\n1.廖鈺蕙(2014)。寫作其實並不難: 凝眸光與暗，寫出虛與實。台北市：印刻文學生活雜誌。\n2.康納,珍妮 (Conner, Janet)著;陳淑娟譯(2014)。靈魂寫作 : 接收內在智慧的指引,解決問題,改變你的生命。台北：啟示出版。\n3.有田憲史著;吳建慶譯(2015)。怎樣把文案寫好。台中市：晨星。\n4.蔡淇華 (2016)。寫作吧!你值得被看見。台北市：時報出版社。\n5.哈佛大學尼曼基金會(2016)。哈佛寫作課: 51位紀實寫作名家技藝大公開, 教你找故事、寫故事、出版故事。台北市：商業周刊。\n6.張充裕 (2018)。會說故事的巧實力。台北市：時報出版社。\n7. Laura Broun (2017)。How to Write Anything: A Complete Guide. U.S.A.: W.W. Norton & Company, Inc..\n\n\n◎網路資源：\n\n1.\t教育部數位教材推廣及教學應用教材\nhttp://distance.shu.edu.tw/moe/\n2.\t世新大學 圖書館－電子書\nhttp://lib.shu.edu.tw/ipad_web/ipadweb.html\n3.\t世新大學 圖書館 報紙資料－聯合知識庫\nhttp://libcd.shu.edu.tw/cgi-bin/weblink/auth.cgi?o=14001\n4.\t世新大學 圖書館 從校外搜尋資料庫\nhttp://lib.shu.edu.tw/service_outschool.htm\n5.\t世新大學 圖書館 資料庫檢索\nhttp://lib.shu.edu.tw/libcd/dblist.aspx?dbg=1&view=0\n6.\t世新大學 電子計算機中心 免費Autodesk教育版\nhttp://www.shu.edu.tw/c01/Web/Htm/N_100059.htm\n7.\t世新大學 電子計算機中心 世新好用知識庫\nhttps://sites.google.com/a/mail.shu.edu.tw/wow/\n8.\t世新大學 《私房教師》軟體教學網路課程\nhttp://tutor.shu.edu.tw/index_tutor.html",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "課程簡介與評量說明"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "資訊需求—分組活動"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "訊檢索策略—分組活動"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "資訊資源（一）：建立個人自動化資訊蒐集管道"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "資訊資源（二）：智慧生活與傳播服務議題"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "資訊組織與展現：閱讀理解能力"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "資訊組織與展現：簡報軟體運用"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "寫作基礎（一）：暖身與突破"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "寫作基礎 (二)：元素與結構"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "作者與讀者：誰的故事"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "專業主題寫作（一）"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "專業主題寫作（二）"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "創意文案（一）"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "創意文案 (二)"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "分組報告（一）"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "分組報告(二)"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "分組報告 (三)"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "Final"
+        }
+      ]
+    },
+    "192842": {
+      "course_key": "192842",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192842",
+      "fetched_at": "2026-12-22T00:02:18+08:00",
+      "name_raw": "0AI協作程式設計\nAI Collaborative Programming",
+      "code": "INFO-369-01-A1",
+      "class_group": "資傳系三年級",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "7-選修",
+      "term": "半年 第一學期",
+      "teacher": "劉立民",
+      "profile_zh": "現代的人工智慧工具統整了大量網路上各個程式語言的官方文件與答問片段，可以協助我們迅速地解決程式問題，大幅度降低程式設計解決問題的門檻。本課程介紹AI協作程式設計，讓同學可以具備使用各項強大AI協作工具的能力。本課程介紹以下主題：\n* 大語言模型簡介與其限制\n* AI程設開發工具\n* AI協作測試分析與案例\n* AI協作Problem-solving實作\n* AI協作資料庫邏輯設計\n* AI協作資料庫實體設計\n* AI協作資料樣本生成\n* AI協作資料查詢命令生成。",
+      "profile_en": "Modern artificial intelligence tools integrate a large number of official documents and Q&amp;A program snippets of various programming languages on the Internet, which can help us solve problems quickly and greatly lower the threshold for programming to solve problems. This course provides a complete introduction to AI collaboration programming, allowing students to have the ability to use various powerful AI collaboration tools. This course introduces: Large Language Models and their limitations, AI programming development tools, AI collaboration test analysis and cases, JavaScript, Java programming collaboration case descriptions. AI collaboration database logical design, entity design, sample generation, query command generation.",
+      "objectives": "本課程教學目標在引導學生如何使用現代化AI語言模型，協助各方面的程式設計。\n\n主題包含四個方面：\n1: 程式設計相關的提示工程\n2: JavaScript程式設計與AI協作\n3: Java與AI協作\n4: 資料庫程式設計與AI協作",
+      "methods": "講授，上機\n\n進度依照實際上課狀況調整",
+      "grading": "實作，報告。",
+      "references": "自編講義",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "課程介紹 LLM簡介"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "AI協作html"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "AI協作CSS"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "AI協作JavaScript"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "AI協作Modal"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "AI協作站台架設"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "AI協作 手機程設(EmptyActivity)"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "期中報告：AI協作架站前端程設專案"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "AI協作 手機程設(TextView與Button)"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "AI協作 手機程設(Layout)"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "AI協作 手機程設(ImageView)"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "AI協作 手機程設(輪播)"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "AI協作 手機程設(GridLayout)"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "AI協作 資料輸入(Input data)"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "AI協作 叫用地圖服務 (Google Maps)"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "期末報告：手機APP專案"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "多元學習作品分享"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "多元學習作品分享"
+        }
+      ]
+    },
+    "193253": {
+      "course_key": "193253",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=193253",
+      "fetched_at": "2026-12-22T00:02:19+08:00",
+      "name_raw": "傳播與文化\nCommunication and Culture",
+      "code": "JCOM-301-01-A1",
+      "class_group": "傳播學院",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "7-選修",
+      "term": "半年 第一學期",
+      "teacher": "郭冠麟",
+      "profile_zh": "本課程嘗試介紹各種關於文化的論述，以使學生們瞭解到與之相關的整個知識架構與思維方式，並藉著討論社會現象來深化過往學習到的理論，以激發他們在傳播實務方面的感受與製作能力。這種對於文化與媒介的關懷極為廣泛，包含了文化創意產業，以及源自於歐美各國的文化研究觀點。在「現代與後現代」、「東方與西方」、「殖民與後殖民」，以及「全球化與本土化」的語境中，學生們將會關注到資訊社會中傳播科技與流行文化的共構關係。",
+      "profile_en": "This course examines cultural discourses, including economics of creativity and ideas of cultural study which was originated and developed in the West nations. The course is designed to give the student an understanding of the major theoretical positions employed by scholars concerning culture and media. It also deals with communications associated with the various theoretical positions. Students are reminded of the co-construction relationship between communication technology and popular culture in information society. A wide range of phenomena are addressed in the course, including the context of modernism and post-modernism, the East and the West, colonialism and post-colonialism, globalization and localization.",
+      "objectives": "以文化研究的角度,探討其在傳播架構下所產生的現象,並介紹各種文化研究理論以及媒體應用現況,使學生可以用更宏觀角度去檢視各種文化意涵,以及在各種媒體發酵的影響.",
+      "methods": "課堂講授\n分組報告\n實地參觀\n專家演講",
+      "grading": "出席率  20%  期中報告 25%  期末報告 25%\n上課秩序 20%  課堂表現 10%\n1.上課每節點名，請注意扣考時數規定\n2.上課睡覺,遲到秩序不佳者等均影響成績,請注意\n3.外務過多,請假過多,無法正常上課者勢必影響成績,請自行考量\n4.課程中有校外參訪之安排,若無法配合者請自行考量.",
+      "references": "文化与权力 : 文化研究史 / 文化與權力：文化研究史 马克.吉布森(Mark Gibson)著;王加为译. - 第1版 - 北京市 : 北京大學出版社, 2012[民101]\n媒介、傳播與文化 : 全球化的途徑 / 詹姆斯‧魯爾(James Lull)著;陳芸芸譯. - 初版 - 臺北縣市 : 韋伯文化, 2002[民91]\n數位傳播與資訊文化 /  黃葳威著. - 初版 - 臺北縣深坑鄉|c威仕曼文化,2008[民97].\n客家傳播理論與實證 / 彭文正著. - 初版 - 臺北市 : 五南圖書出版公司, 2009[民98]\n圖解文化研究 : 一冊通曉.不可不知的基礎人文知識 / 文化研究 陳瀅巧著. - 初版 - 臺北市 : [臺北縣] : 易博士文化出版 , 2006[民95]\n文化研究 : 理論與實踐 / Chris Barker著;羅世宏等譯. - 初版 - 臺北市 : 五南圖書出版公司, 2004[民93\n多元文化主義與族群傳播權 : 以原住民族為例/ 張錦華著. - 初版 - 臺北市 : 黎明文化, 2014[民103]",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "課程介紹"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "什麼是文化"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "文化研究(一)"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "文化研究(二)"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "文化創意與文化經濟(一)"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "文化創意與文化經濟(二)"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "傳播文化與族群"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "期中報告"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "傳播文化與性別研究"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "傳播文化與政治"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "東西方之傳播文化論述"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "文化的後殖民"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "文化的後現代"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "傳播文化與全球化(一)"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "傳播文化與全球化(二)"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "期末報告(1225放假)"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "多元教學"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "多元教學"
+        }
+      ]
+    },
+    "192820": {
+      "course_key": "192820",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192820",
+      "fetched_at": "2026-12-22T00:02:20+08:00",
+      "name_raw": "0 AI藝術創作與攝影\nAI Art Creation and Photography",
+      "code": "INFO-119-01-A1",
+      "class_group": "資傳系一年級",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "7-選修",
+      "term": "半年 第一學期",
+      "teacher": "陳俊廷",
+      "profile_zh": "本課程將以導讀美國現代美術館（MoMA）線上開放課程為基礎，為同學開啟當今攝影潮流與數位技術的發展概況，並融入人工智慧在影像藝術中的應用。課程將圍繞 內容/ 脈絡/ 構圖/ 媒介 四個影像創作的核心面向，結合AI輔助工具，帶領同學進行攝影與新媒體技術的跨領域探索。",
+      "profile_en": "This course will be based on the online open course from the Museum of Modern Art (MoMA) in the United States, providing students with an overview of current photography trends and the development of digital technologies, while integrating the applications of Artificial Intelligence (AI) in visual arts. The course will revolve around the four core aspects of image creation—Content, Context, Composition, and Medium—and will incorporate AI-assisted tools to guide students in cross-disciplinary exploration of photography and new media technologies.",
+      "objectives": "培養更好地檢查和理解照片和攝影圖像之間差異的技能。\n背景與構圖如何影響攝影圖像的生產。\n了解攝影藝術和技術實驗與創新的不同模式。\n攝影在日益視覺化的文化中的作用。",
+      "methods": "若遇緊急狀況 需線上授課 請使用連結 https://meet.google.com/sby-nmet-axu\n需輸入名字(請一定要輸入學號和本名 此為點名依據)和E-mail即可進入上課教室 上課前10分鐘老師會開線上教室\n另外可以加老師的FB和Line ID是stt945 (也請訊息告訴我1.課程 2.學號 3. 姓名喔)\n\n課堂講述\n作品閱讀與評論\n校外參訪",
+      "grading": "課堂參與 30%\n期中報告 30%\n期末報告40%",
+      "references": "基礎攝影實習\n全一冊周春祥 楊正義編著 全華 04E99126\n\n數位攝影數位影像教學 趙樹人著 全華 05907037\n批判性思考：跳脫慣性的思考模式\n當代攝影的冒險：不拍安全照片！看這勇敢實驗、大膽創造的30多年，為你的影像才華找到出口\n攝影的精神",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "課程內容 設備需求說明"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "如何拍好一張照片"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "光學變形"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "外拍練習"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "10/10國慶日放假"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "校園外拍專題 AI與影像處理"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "批判性思考"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "如何完成一份攝影師報告"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "期中考週"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "色彩學專題(一)"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "色彩學專題(二)"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "攝影與光影(一)"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "攝影與光影(二)"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "360攝影(一)"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "期末報告(一)"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "期末報告(二)"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "線上補充教學(一)"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "線上補充教學(二)"
+        }
+      ]
+    },
+    "192825": {
+      "course_key": "192825",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192825",
+      "fetched_at": "2026-12-22T00:02:22+08:00",
+      "name_raw": "分類學原理與應用\nPrinciples and  Application of Classification",
+      "code": "INFO-233-01-A1",
+      "class_group": "資傳系二年級",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "7-選修",
+      "term": "半年 第一學期",
+      "teacher": "阮明淑",
+      "profile_zh": "分類是生活的基礎，也是資訊與知識組織不可或缺的技術，透過本課程希望讓同學熟悉分類學原理及各種分類法之應用並學會製作各種分類表。",
+      "profile_en": "Classification is not only the fundamental of our daily life,  but also an important part in information/knowledge organization. Topics include principle of classification, applying classification schemes, and how to construct classification schemes.",
+      "objectives": "分類是生活的基礎，也是資訊與知識組織不可或缺的技術，本課程屬知識加值系列課程，透過本課程設計希望讓同學熟悉分類學原理及各種分類法之應用並學會如何製作各種分類表，可應用於諸多領域。",
+      "methods": "上課、演講、小組討論、實作",
+      "grading": "期中報告25 %；平時作業25 %；期末作業35 %；出席10 %；互動5 %",
+      "references": "圖書：\n1.\t鈴木進介（2016）。解決問題的特效藥：分類思考法（蕭雲菁譯）。臺北市：台灣東販 。\n2.\t山下英子（2015）。斷捨離流 改變人生的整理魔法：【斷捨離】終極應用篇！這樣做，沒有丟不掉的東西，30種煩惱物品一次解決！（游韻馨譯）。臺北市：平安文化。\n3.\t山下英子（2011）。斷捨離：斷絕不需要的東西，捨棄多餘的廢物，脫離對物品的執著，改變30萬人的史上最強人生整理術！（羊恩媺譯）。臺北市：平安文化。\n4.\t久我勝利（2005）。一生受用的分類技巧（曾于珮譯）。臺北縣：中國生產力中心。\n5.\t譚華軍（2003）。知識分類：以文獻分類為中心。南京市：東南大學出版社。\n6.\tRita, M. & Arthur, M. (2000). The future of classification. Aldershot: Gower.\n7.\t商韜（2000）。唐詩實用分類圖典。上海市：上海遠東出版社。\n8.\tBowker, G. C. & Star, S. L. (1999). Sorting Things Out-Classification and Its Consequences. Cambridge, Mass.: MIT Press\n期刊：\n1.\t吳筱玫、周芷伊（2009）。Tagging的分類與知識意涵：以flickr首頁圖片為例。新聞學研究，99，265-305。\n2.\t楊雅婷、阮明淑（2006）。分類相關概念之術語學研究。國家圖書館館刊，95（2），25-50。\n3.\t林雯瑤（2006）。層面分類的概念與應用。教育資料與圖書館學，44（2），153-171。",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "課程說明"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "什麼是「分類」、問題探討"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "分類視角看AI"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "基礎與原理I－分類意義與目的"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "放假"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "基礎與原理II－何謂概念\n創意比賽I：使用者觀點的超商商品或早餐品項分類"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "分類技術與應用－收納人生"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "期中報告(日常生活分類)"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "分類技術與應用－\n資訊圖表分類與設計I"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "分類技術與應用－\n資訊圖表分類與設計II"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "分類技術與應用－網路資源與常見網站內容架構"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "分類技術與應用－個人與人生資訊分類"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "分類技術與應用－行業與職業分類"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "分類技術與應用－顧客分類"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "分類技術與應用－故事分類"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "期末報告與課程回顧"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "多元學習"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "多元學習"
+        }
+      ]
+    },
+    "192838": {
+      "course_key": "192838",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192838",
+      "fetched_at": "2026-12-22T00:02:23+08:00",
+      "name_raw": "資訊資源與組織\nInformation Resources and Organization",
+      "code": "INFO-363-02-A1",
+      "class_group": "資傳三乙",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "4-系必",
+      "term": "半年 第一學期",
+      "teacher": "江思嫺",
+      "profile_zh": "在許多環境中，如圖書館、檔案管、博物館、網路及辦公室，都需要將各種組織的資訊或知識資源進行整理，以提供檢索、應用及保存。\n本課程將介紹資訊(知識)資源組織的理論與方法，及組織資訊(知識)資源之各種工具與應用，俾使學生在修畢本課程後，具備為資訊服務單位或企業組織規劃量身訂作資訊(知識)資源組織策略及執行之能力。",
+      "profile_en": "In many environments such as libraries, archives, museums, networks, and offices, it is necessary to organize information or knowledge resources of various organizations to provide retrieval, application and preservation.\nThis course will introduce the theories and methods of information (knowledge) resource organization, as well as various tools and applications for organizing information (knowledge) resources, so that the students will be able to tailor-made planning for information service units or corporate organizations to organize strategies and implement information (knowledge) resources after completing the course.",
+      "objectives": "網路與實體皆充斥難以計數的資訊知識資源，對於知識組織概念、方法與實務應用已成為現在知識工作者需要認知並加以應用之技能範疇。有鑑於此，本系提供一門概論性課程，讓同學熟悉不同資訊源與資訊環境下的知識組織之理論與實務，培養同學具備數位資訊鑑別、檢索、組織、分析與管理之基礎能力及實務操作技巧。",
+      "methods": "每週主題文章討論、練習；專題演講；小組報告",
+      "grading": "期中報告30%、期末作業35%、作業互動25%、出席10%",
+      "references": "教科書：\n1.\tRobert J. Glushko (2015).The Discipline of Organizing: Core Concepts Edition, 3rd Edition.Sebastopol:O'Reilly Media\n2.\tRobert J. Glushko (2015).The Discipline of Organizing: Professional Edition, 3rd Edition.Sebastopol:O'Reilly Media\n3.\tRobert J. Glushko (2013).The Discipline of Organizing.Sebastopol:O'Reilly\n4.\tRosenbaum, S. (2011).Curation Nation: How to Win in a World Where Consumers are Creators. McGraw-Hill\n5.\tTaylor, A. G. (2008). The organization of information (3rded.). Westport, CT: Libraries Unlimited.\n6.\tRowley, J. & Farrow, J. (2008). Organizing knowledge: an introduction to managing access to information. (4rded.). Brookfield, VT: Gower.\n7.\tLambe, P. (2007). Organising Knowledge: Taxonomies, Knowledge and Organisational Effectiveness. Oxford: Chandos Publishing.\n8.\tBean, C. A. & Green, R. (2001). Relationships in the organization of knowledge. Boston : Kluwer Academic Publishers.\n參考文獻：\n1.\t吳美美（2021）。圖書資訊學研究回顧與前瞻2.0。臺北市：元華文創股份有限公司。\n2.\t阮明淑（2021）。領域知識架構之建構應用研究。圖書資訊學研究回顧與前瞻2.0。臺北市：元華文創股份有限公司。\n3.\t余顯強（2019）。XML-資訊組織與傳播核心技術。臺北市：五南圖書出版股份有限公司。\n4.\t張慧銖、陳淑燕、邱子恒、陳淑君（2017）。資訊組織。新北市：華藝學術出版社。\n5.\t張慧銖（主編）（2016）。主題分析。新北市：華藝學術出版社。\n6.\tHjørland, B.(2012). Is classification necessary after Google?.Journal of Documentation, 68(3), 299 – 317.\n7.\t張慧銖（2011）。圖書館電子資源組織－從書架到網路。台北：華藝出版。\n8.\tYuan, M. S. (2011). Terminology Web Services of Public Sectors in Taiwan. Paper present at the 2011 the 3rd International Conference on Information Capital, Property, & Ethics, Sun Yat-Sen University, Guangzhou, China.\n9.\t陳和琴（2011）。知識組織系統(KOS)及其相關標準概介。佛教圖書館館刊，53，65-77。\n10.\tBroughton, V. (2010). The fall and rise of knowledge organization: new dimensions of subject description and retrieval. Aslib Proceedings, 62(4/5), 349-354.\n11.\t羅鳳珠（2009）。以文字及視覺引導情境感知之資訊及知識表達設計 : 以唐宋詞網站為例。大學圖書館，13（2），45-70。\n12.\t卜小蝶、張淇龍（2009）。社會性書籤網站之使用者與標籤特性初探。圖書資訊學研究，4（1），1-26。\n13.\t顧大維、張家綺、黃永欣（2009）。數位典藏相關標準與後設資料線上混成培訓課程之設計與發展。教育資料與圖書館學，47，97-118。\n14.\tHjørland, B. (2008). What is Knowledge Organization (KO)? Knowledge Organization, 35(2/3), 86-101.\n15.\t阮明淑、楊雅婷（2006）。分類相關概念之術語學研究。國家圖書館館刊，95（2），25-50。\n16.\t林信成、陳瑩潔、游忠諺（2006）。Wiki協作系統應用於數位典藏之內容加值與知識匯集。教育資料與圖書館學，43（3），285-307。\n17.\t中華民國圖書館學會。(2005)。中國編目規則第三版。臺北市：中華民國圖書館學會。\n18.\tMai, J-E. (2005). Analysis in indexing: document and domain centered approaches. Information Processing and Management, 41, 599-611.\n19.\tJacob, E.K. (2004). Classification and categorization: A difference that makes a difference Library Trends, 52(3), 515-540.\n20.\t阮明淑（2003）。知識經濟時代的知識組織。大學圖書館，7(1)，75-95。\n21.\t阮明淑、溫達茂（2002）。Ontology應用於知識組織之初探。佛教圖書館館訊，32，6-17。",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "課程說明、分組（3-5人一組）"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "(資訊資源)組織學"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "資料庫製作介紹/後設資料"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "不同資訊環境的知識組織－\n(數位)圖書館/檔案館/博物館/科學資訊服務機構\n知識分類/一本書的分編過程實務"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "國慶日放假\n常見知識組織檢索工具Ⅰ－\n書目、目錄、摘要、索引及檢索輔助"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "專題演講 – 啟動你的學術超能力 AI"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "光復節放假\n常見知識組織檢索工具Ⅱ－\n控制詞彙(主題詞表、索引典、ontology)"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "期中報告"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "專業資訊服務網站／電子商務網站規劃與建置"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "網站結構內容優化與SEO"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "圖書館雲端服務平台之規劃與建置（演講）"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "主題分析"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "領域分析／術語服務、社會性標籤、概念系統"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "知識表達（知識可視化）/文獻綜述/科學計量"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "機構資訊組織（專題演講）"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "期末報告/課程回顧/作品發表/資傳大賞"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "多元學習"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "多元學習"
+        },
+        {
+          "week": 19,
+          "date_range": "",
+          "content": "."
+        },
+        {
+          "week": 20,
+          "date_range": "",
+          "content": "."
+        }
+      ]
+    },
+    "192839": {
+      "course_key": "192839",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192839",
+      "fetched_at": "2026-12-22T00:02:24+08:00",
+      "name_raw": "資訊傳播專題（二）\nPracticum on Information & Communications II",
+      "code": "INFO-365-01-A1",
+      "class_group": "資傳三甲",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "4-系必",
+      "term": "半年 第一學期",
+      "teacher": "江信昱",
+      "profile_zh": "以資訊傳播四年課程內容為範圍，根據個人研究興趣主題，自選一個主題完成一份作品。本課程透過發現問題、蒐集資訊、過濾與組織資訊、記錄研究過程，以增進學生獨立解決與專案管理能力。",
+      "profile_en": "This course is to teach college students to do a research project. Students are asked to select a research topic, to collect research materials, to organize information, and finally to finish a research paper. Its learning objectives are to build up students’ independent solving problems, and the ability on research project management.",
+      "objectives": "有效地運用手中有限的資源，激發出創意，選定可行方案，達成某一個目標或解決某一問題。資傳專題是讓學生懂得將想法、創意等「意圖或動機」轉化為具體目標與行動計畫的「規劃與執行」能力。\n（1）介紹專案管理基本理論與方法，做為資傳專題之知識基礎。\n（2）以專題式之題目實作方式，增進學生團隊之問題解決能力。\n（3）重拾團體動力學派對「團隊建立」（包含使命、認同、規範等）的軟技巧重視。\n（4）在多元化團隊中，建立「 共同心態」（Shared Mindset）的參考框架，使其幫助團隊成員理解彼此。",
+      "methods": "採專題式學習方法，4-5人為團隊，透過邏輯思維訓練、團體溝通、團隊領導等方式，輔以議題練習，建構學生對專題式團隊之認識。",
+      "grading": "出席與互動（40%）\n團隊契約自我檢視反思作業（10%）\n期末結案書面報告（50%）",
+      "references": "自編教材",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "課程介紹（3-4人一組）／指定比賽１校園宣講"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "團隊默契／指定比賽２校園宣講"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "團隊角色與團隊契約簽訂"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "賽事準備"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "國慶日放假一天"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "參觀校內展（不是看展，請找學長姊對話）"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "光復紀念日補假一天"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "賽事準備"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "賽事準備／作品初剪"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "團隊領導與軟技巧"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "團隊溝通與衝突"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "團隊壓力管理"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "來一場新策展啟動對話"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "新策展準備事項"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "參觀校外展（不是看展，請找學長姊對話）"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "期末結案報告書繳交"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "多元自主學習"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "多元自主學習-團隊契約自我檢視反思作業"
+        }
+      ]
+    },
+    "192806": {
+      "course_key": "192806",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192806",
+      "fetched_at": "2026-12-22T00:02:25+08:00",
+      "name_raw": "資訊行銷\nInformation Marketing",
+      "code": "INFO-116-01-A1",
+      "class_group": "資傳一甲",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "4-系必",
+      "term": "半年 第一學期",
+      "teacher": "江信昱",
+      "profile_zh": "本課程旨在介紹行銷的內涵及理念，以及行銷執行的步驟。課程內容包含下列主題：infography、品牌區隔、消費者行為、數位通路、平台建置、資料庫。",
+      "profile_en": "This course provides undergraduate students with a systematic treatment of many of the issues and problems encountered in the Information marketing, such as the nature of Information marketing, infography, brand distinguish, consumer behavior, digital channel, platform establish, and the application of database.",
+      "objectives": "讓同學了解：\n1. 資訊行銷的內涵及理念。\n2. 數位行銷策略規畫。\n3. 資訊行銷企畫。",
+      "methods": "簡報、演講、個案分享、分組討論及企劃提案。",
+      "grading": "出席（30%）\n個人學習反思作業（10%）\n一頁行銷企劃單（10%）\n期末結案報告+二篇社群文案+二支短影片（50%）",
+      "references": "自編教材",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "課程介紹"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "從行銷概論聚焦資訊行銷"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "目標對象分析與消費者洞察"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "整合行銷手段與提案（撰寫一頁行銷企劃單）"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "國慶日放假一天"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "競品解析與亮點提取"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "光復紀念日補假一天"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "從實體行銷走向數位行銷"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "數位行銷的內容設計策略(文案+視覺＋問卷)"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "社群行銷短影音案例與算法控制"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "社群行銷短影音製作"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "社群平台的演算法操弄實驗"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "國際女孩日快閃實施"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "國際男人節快閃實施"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "二場次活動檢討+理論反思"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "期末行銷活動結案報告書繳交"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "多元自主學習"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "多元自主學習-個人學習反思作業"
+        }
+      ]
+    },
+    "192823": {
+      "course_key": "192823",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192823",
+      "fetched_at": "2026-12-22T00:02:26+08:00",
+      "name_raw": "0程式設計概論\nIntroduction to Programming Language",
+      "code": "INFO-222-03-A1",
+      "class_group": "資傳系二年級",
+      "credits": "2",
+      "hours": "2",
+      "yepg_sel": "4-系必",
+      "term": "半年 第一學期",
+      "teacher": "張純良",
+      "profile_zh": "以Java程式語言為主，學習發展工具的使用、程式語法，並著重在如何從程序導向語言轉換至物件導向語言之理論與方法。",
+      "profile_en": "Based on the JAVA programming language, study how to use the JAVA System Development Kit (SDK), coding skill, and learn the theory and method from procedure programming to object-oriented language.",
+      "objectives": "學習Java語言、以及物件導向程式設計之理論與方法\n1. Java技術導覽\n2. 物件導向觀念\n3. 程式語法與應用\n4. 類別設計",
+      "methods": "課堂授課與上機練習",
+      "grading": "期中考(30%)\n期末考(35%)\n上課出席(15%)\n平時作業(20%)\n分數計算及請假扣分方式於第一周上課時說明",
+      "references": "最新Java程式設計入門與實作/黃國欽著.—台北市：松崗，民91(書號：7205057)\nJAVA入門： Java2語言入門：基礎篇/游志男.—台北市:松崗，2001\nJAVA入門&進階:Java程式建構的思維/周正宏.—台北市:文魁，2002\n技術論壇網站：http://www.javaworld.com.tw/jute/\n線上電子書：The Java Tutorial http://java.sun.com/docs/books/t\n線上電子書：The Java Tutorial http://java.sun.com/docs/books/tutorial/",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "JAVA環境介紹、物件導向概念"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "JDK環境準備； DOS指令介紹"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "類別與程式結構說明；\n編譯與執行練習"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "程式結構說明(建立物件與建構子)"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "變數與型別"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "運算子與宣告練習"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "流程控制"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "期中考"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "期中檢討與練習"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "字串運用、陣列、字串與外覆類別"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "例外、自訂例外的處理"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "實作練習"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "類別修飾元；\n類別、屬性與方法的宣告。"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "物件的建立；\n方法的資料傳遞：引數與參數。"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "期末考前總複習"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "期末考"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "多元彈性教學"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "多元彈性教學"
+        },
+        {
+          "week": 19,
+          "date_range": "",
+          "content": "."
+        },
+        {
+          "week": 20,
+          "date_range": "",
+          "content": "."
+        }
+      ]
+    },
+    "192833": {
+      "course_key": "192833",
+      "url": "https://ap4.shu.edu.tw/stu1/stu1/SC01021EDT.aspx?course_key=192833",
+      "fetched_at": "2026-12-22T00:02:27+08:00",
+      "name_raw": "專案企劃\nProject Planning",
+      "code": "INFO-345-01-A1",
+      "class_group": "資傳系三年級",
+      "credits": "3",
+      "hours": "3",
+      "yepg_sel": "7-選修",
+      "term": "半年 第一學期",
+      "teacher": "連英佑",
+      "profile_zh": "本課程針對國內數位內容典藏與產業發展需要，介紹如何進行專案企畫。課程內容包括從需求分析、典藏資料的清點與分類整理、系統分析規劃、人力資金預估、計畫書撰寫、計畫評估、專案計畫申請、招標、簡報技巧、計畫控管、計畫績效考核等內容。",
+      "profile_en": "This course introduces how to design project for digital archives and industrial development. Course includes requirement analysis, inventory/classify, system analysis, manpower estimation, proposal writing, planning evaluation and project petition, control, audit.",
+      "objectives": "1.介紹專案管理基本知識與方法，以做為專案企劃之基礎。\n2.透過實例分析以瞭解專案管理的實踐技巧。\n3.以實作方式瞭解專案企劃的方法與步驟。\n4.實際操作和演練專案管理軟體工具以做為實務應用之基礎。",
+      "methods": "1.教師講解課程內容。\n2.分組討論。",
+      "grading": "出席互動 40%\n課堂作業 30%\n期中期末報告 30%",
+      "references": "自編教材\nHeagney, Joseph. (2022). Fundamentals of Project Management. USA: HarperCollins Leadership.",
+      "weekly": [
+        {
+          "week": 1,
+          "date_range": "(9/07~9/13)",
+          "content": "課程介紹與分組"
+        },
+        {
+          "week": 2,
+          "date_range": "(9/14~9/20)",
+          "content": "專案管理概述（一）"
+        },
+        {
+          "week": 3,
+          "date_range": "(9/21~9/27)",
+          "content": "專案管理概述（二）"
+        },
+        {
+          "week": 4,
+          "date_range": "(9/28~10/04)",
+          "content": "專案創意發想與規劃"
+        },
+        {
+          "week": 5,
+          "date_range": "(10/05~10/11)",
+          "content": "專案目標制定與競爭對手分析"
+        },
+        {
+          "week": 6,
+          "date_range": "(10/12~10/18)",
+          "content": "國慶日放假一天"
+        },
+        {
+          "week": 7,
+          "date_range": "(10/19~10/25)",
+          "content": "畢業展覽專題鑑賞（預訂）"
+        },
+        {
+          "week": 8,
+          "date_range": "(10/26~11/01)",
+          "content": "小組彙報（期中）"
+        },
+        {
+          "week": 9,
+          "date_range": "(11/02~11/08)",
+          "content": "工作分解結構、排程與控制檢核"
+        },
+        {
+          "week": 10,
+          "date_range": "(11/09~11/15)",
+          "content": "專案資源管理"
+        },
+        {
+          "week": 11,
+          "date_range": "(11/16~11/22)",
+          "content": "專案企劃書架構與撰寫技巧（一）"
+        },
+        {
+          "week": 12,
+          "date_range": "(11/23~11/29)",
+          "content": "專案企劃書架構與撰寫技巧（二）"
+        },
+        {
+          "week": 13,
+          "date_range": "(11/30~12/06)",
+          "content": "自媒體行銷資源"
+        },
+        {
+          "week": 14,
+          "date_range": "(12/07~12/13)",
+          "content": "MVP最小可行性產品開發"
+        },
+        {
+          "week": 15,
+          "date_range": "(12/14~12/20)",
+          "content": "期末小組報告"
+        },
+        {
+          "week": 16,
+          "date_range": "(12/21~12/27)",
+          "content": "期末小組報告"
+        },
+        {
+          "week": 17,
+          "date_range": "(12/28~1/03)",
+          "content": "多元教學週"
+        },
+        {
+          "week": 18,
+          "date_range": "(1/04~1/10)",
+          "content": "多元教學週"
+        },
+        {
+          "week": 19,
+          "date_range": "",
+          "content": "."
+        },
+        {
+          "week": 20,
+          "date_range": "",
+          "content": "."
+        }
+      ]
+    }
+  }
+}

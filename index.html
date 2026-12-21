@@ -453,6 +453,45 @@
             border-color: var(--ics-blue);
         }
 
+        .filter-sep {
+            display: inline-block;
+            width: 1px;
+            height: 16px;
+            background: var(--hairline-strong);
+            margin: 0 3px;
+            vertical-align: middle;
+        }
+
+        .md-dl-btn {
+            appearance: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 2px;
+            background: transparent;
+            border: 1px solid var(--hairline);
+            border-radius: 4px;
+            padding: 1px 6px;
+            font-family: var(--font-mono);
+            font-size: 10.5px;
+            font-weight: 500;
+            color: var(--ink-subtle);
+            cursor: pointer;
+            line-height: 1.45;
+            vertical-align: middle;
+            transition: color 0.14s ease, border-color 0.14s ease, background-color 0.14s ease;
+        }
+
+        .md-dl-btn:hover {
+            color: var(--ics-blue);
+            border-color: var(--ics-blue);
+            background: var(--ics-blue-soft);
+        }
+
+        .md-dl-btn.done {
+            color: #238574;
+            border-color: #238574;
+        }
+
         .track-chips {
             display: flex;
             align-items: center;
@@ -1482,6 +1521,8 @@
                 });
         }
 
+        const syllabiCache = {};
+
         function initClassFilters(courses) {
             const container = document.getElementById('class-filters');
             if (!container) return;
@@ -1495,14 +1536,175 @@
             html += `<button class="btn active" onclick="updateFilters('class', 'all', this)">全部</button>`;
             grades.forEach(({ year, zh }) => {
                 const hasClassB = courses.some(c => String(c.year) === year && c.classType === 'b');
+                html += '<span class="filter-sep" aria-hidden="true"></span>';
+                html += `<button class="btn" onclick="updateFilters('class', '${year}all', this)">大${zh}</button>`;
                 if (hasClassB) {
                     html += `<button class="btn" onclick="updateFilters('class', '${year}a', this)">${zh}甲</button>`;
                     html += `<button class="btn" onclick="updateFilters('class', '${year}b', this)">${zh}乙</button>`;
-                } else {
-                    html += `<button class="btn" onclick="updateFilters('class', '${year}all', this)">大${zh}</button>`;
                 }
             });
             container.innerHTML = html;
+        }
+
+        function yamlQuote(val) {
+            const s = String(val ?? '').replace(/\\/g, '\\\\').replace(/"/g, '\\"').replace(/\r?\n/g, ' ');
+            return `"${s}"`;
+        }
+
+        function formatCourseScheduleZh(c) {
+            const dayZh = WEEKDAY_ZH[c.day] || '';
+            const ps = (c.periods || []).map(String);
+            if (!ps.length) return dayZh ? `星期${dayZh}` : '待定';
+            const first = ps[0], last = ps[ps.length - 1];
+            const pLabel = ps.length > 1 ? `${first}~${last}` : first;
+            const sT = PERIOD_TIMES[first] ? PERIOD_TIMES[first][0] : '';
+            const eT = PERIOD_TIMES[last] ? PERIOD_TIMES[last][1] : '';
+            const timePart = sT && eT ? `（${sT}~${eT}）` : '';
+            return `星期${dayZh} 第${pLabel}節${timePart}`;
+        }
+
+        function buildCourseSyllabusMarkdown(c, syl) {
+            const today = fmtDateISO(new Date());
+            const sem = currentSemesterId || '';
+            const code = c.code || (syl && syl.code) || '';
+            const nameZh = c.name || '';
+            const nameEn = c.nameEn || '';
+            const safeBase = `${sem}-${code || 'COURSE'}-${nameZh}`.replace(/[\\/:*?"<>|]+/g, '_').replace(/\s+/g, '');
+            const filename = `${safeBase}.md`;
+            const reqLabel = (c.required ? '必修' : '選修') + (c.yearType === '全' ? '（全學年）' : c.yearType === '半' ? '（半學年）' : '');
+            const schedule = formatCourseScheduleZh(c);
+            const url = c.courseUrl || (syl && syl.url) || '';
+
+            const lines = [
+                '---',
+                `filename: ${yamlQuote(filename)}`,
+                `title: ${yamlQuote(`${sem} ${nameZh}`)}`,
+                `date: ${today}`,
+                'type: syllabus',
+                `semester: ${yamlQuote(sem)}`,
+                `course_code: ${yamlQuote(code)}`,
+                `course_name: ${yamlQuote(nameZh)}`,
+                `course_name_en: ${yamlQuote(nameEn)}`,
+                `teacher: ${yamlQuote(c.teacher || '')}`,
+                `credits: ${c.credits !== undefined && c.credits !== '' ? c.credits : 0}`,
+                `required: ${yamlQuote(reqLabel)}`,
+                `class_group: ${yamlQuote(c.classCodeRaw || c.className || '')}`,
+                `schedule: ${yamlQuote(schedule)}`,
+                `room: ${yamlQuote(c.room || '')}`,
+                `course_url: ${yamlQuote(url)}`,
+                'area: SHU',
+                'tags:',
+                '  - SHU',
+                '  - syllabus',
+                '---',
+                '',
+                `# ${sem} ${nameZh}`,
+                '',
+                '> [!info] 課程資訊',
+                `> - **課程名稱**：${nameZh}${nameEn ? `（${nameEn}）` : ''}`,
+                `> - **學期／課號**：${sem} ｜ ${code || '—'}`,
+                `> - **開課班級**：${c.classCodeRaw || c.className || '—'}（${c.credits ?? '—'} 學分，${reqLabel}）`,
+                `> - **授課教師**：${c.teacher || '—'}`,
+                `> - **時間／教室**：${schedule} ｜ ${c.room || '—'}`,
+            ];
+            if (c.note) lines.push(`> - **備註**：${c.note}`);
+            if (url) lines.push(`> - **課務系統**：[課程大綱連結](${url})`);
+            lines.push('');
+
+            if (syl) {
+                if (syl.profile_zh) {
+                    lines.push('## 課程概要（中文）', '', syl.profile_zh, '');
+                }
+                if (syl.profile_en) {
+                    lines.push('## Course Description', '', syl.profile_en, '');
+                }
+                if (syl.objectives) {
+                    lines.push('## 教學目標', '', syl.objectives, '');
+                }
+                if (syl.methods) {
+                    lines.push('## 授課方式', '', syl.methods, '');
+                }
+                if (syl.grading) {
+                    lines.push('## 成績評定', '', syl.grading, '');
+                }
+                if (Array.isArray(syl.weekly) && syl.weekly.length > 0) {
+                    lines.push('## 每週進度表', '', '| 週次與日期 | 教學內容 |', '| --- | --- |');
+                    syl.weekly.forEach(w => {
+                        const rawDate = String(w.date_range || '').trim();
+                        const wkLabel = rawDate ? `${w.week} ${rawDate}` : `第 ${w.week} 週`;
+                        const wk = wkLabel.replace(/\|/g, '\\|').replace(/\r?\n/g, '<br>');
+                        const desc = String(w.content || '').replace(/\|/g, '\\|').replace(/\r?\n/g, '<br>');
+                        lines.push(`| ${wk} | ${desc} |`);
+                    });
+                    lines.push('');
+                }
+                if (syl.references) {
+                    lines.push('## 參考書目', '', '> [!apa]');
+                    syl.references.split(/\r?\n/).forEach(l => {
+                        lines.push(l.trim() ? `> ${l}` : '>');
+                    });
+                    lines.push('');
+                }
+            } else {
+                lines.push('> 尚未快取此課程之詳細大綱內容，請透過上方課務系統連結檢視。', '');
+            }
+
+            return { filename, content: lines.join('\n') };
+        }
+
+        function renderMdDownloadBtn(c) {
+            if (!c.courseKey && !c.courseUrl) return '';
+            const idx = globalCourses.indexOf(c);
+            if (idx === -1) return '';
+            return `<button type="button" class="md-dl-btn" onclick="downloadCourseSyllabusMd(event, ${idx}, this)" title="下載結構化課綱 (.md)">↓ .md</button>`;
+        }
+
+        async function loadSemesterSyllabi(semesterId) {
+            if (syllabiCache[semesterId]) return syllabiCache[semesterId];
+            try {
+                const resp = await fetch(`syllabi_${semesterId}.json`);
+                if (!resp.ok) throw new Error(resp.status);
+                const data = await resp.json();
+                syllabiCache[semesterId] = data.syllabi || {};
+            } catch (_) {
+                syllabiCache[semesterId] = {};
+            }
+            return syllabiCache[semesterId];
+        }
+
+        async function downloadCourseSyllabusMd(event, courseIdx, btnEl) {
+            if (event) {
+                event.preventDefault();
+                event.stopPropagation();
+            }
+            const c = globalCourses[courseIdx];
+            if (!c) return;
+
+            const origText = btnEl ? btnEl.textContent : '';
+            if (btnEl) btnEl.textContent = '…';
+
+            const sylMap = await loadSemesterSyllabi(currentSemesterId);
+            const syl = c.courseKey ? sylMap[String(c.courseKey)] : null;
+            const { filename, content } = buildCourseSyllabusMarkdown(c, syl);
+
+            const blob = new Blob([content], { type: 'text/markdown;charset=utf-8' });
+            const objUrl = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = objUrl;
+            a.download = filename;
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            setTimeout(() => URL.revokeObjectURL(objUrl), 1000);
+
+            if (btnEl) {
+                btnEl.textContent = '✓';
+                btnEl.classList.add('done');
+                setTimeout(() => {
+                    btnEl.textContent = origText;
+                    btnEl.classList.remove('done');
+                }, 1200);
+            }
         }
 
         function ensureTrackDayHasCourses() {
@@ -1836,6 +2038,7 @@
                         <span class="tl-label-room">${escapeHtml(c.room)}</span>
                         <span class="tl-label-meta">${escapeHtml(c.className)} · ${reqText} · ${escapeHtml(c.teacher)}</span>
                         <span class="tl-label-time">${escapeHtml(it.range.rangeLabel)}</span>
+                        ${renderMdDownloadBtn(c)}
                     `;
 
                     labelRow.addEventListener('mouseenter', () => highlightTrackRibbon(itemId, true));
@@ -2036,6 +2239,7 @@
                             <span class="sched-title">${titleHtml} <span class="sched-room" style="margin-left:6px;">${escapeHtml(c.room)}</span>${holidaySuffix}</span>
                             <span class="sched-meta-right">
                                 <span>${escapeHtml(c.className)} · ${escapeHtml(c.teacher)}</span>
+                                ${renderMdDownloadBtn(c)}
                             </span>
                         </div>
                     `;
@@ -2152,7 +2356,10 @@
                             <span class="tl-title">${titleHtml} <span style="font-family:var(--font-mono);font-size:11px;font-weight:500;color:var(--ink-muted);margin-left:4px;">${escapeHtml(c.room)}</span></span>
                             <span class="tl-time">${item.range.rangeLabel}</span>
                         </div>
-                        <div class="tl-row2">${reqMark}${escapeHtml(c.className)} · ${escapeHtml(c.teacher)}</div>
+                        <div class="tl-row2" style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+                            <span style="overflow:hidden;text-overflow:ellipsis;">${reqMark}${escapeHtml(c.className)} · ${escapeHtml(c.teacher)}</span>
+                            ${renderMdDownloadBtn(c)}
+                        </div>
                     `;
                     canvas.appendChild(block);
                 });

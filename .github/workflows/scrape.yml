@@ -58,6 +58,9 @@ jobs:
             --year "$YEAR" \
             --semester "$SEM" \
             --delay 0.8
+          python fetch_syllabi.py \
+            --semester "${YEAR}-${SEM}" \
+            --delay 0.6
         env:
           PYTHONUNBUFFERED: 1
 
@@ -68,4 +71,4 @@ jobs:
           commit_message: 'chore: update course data [automated]'
           commit_user_name: 'github-actions[bot]'
           commit_user_email: 'github-actions[bot]@users.noreply.github.com'
-          file_pattern: 'course_*.json config.json calendar_events.json'
+          file_pattern: 'course_*.json syllabi_*.json config.json calendar_events.json'
