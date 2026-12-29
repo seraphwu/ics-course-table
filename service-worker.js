@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ics-course-table-v16';
+const CACHE_NAME = 'ics-course-table-v17';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
@@ -10,6 +10,7 @@ const ASSETS_TO_CACHE = [
   './course_114-2.json',
   './manifest.json',
   './ico.svg',
+  './shu-logo.png',
   './icon-192.png',
   './icon-512.png'
 ];
