@@ -636,6 +636,8 @@
             grid-template-columns: repeat(4, 1fr);
             text-align: center;
             font-weight: 600;
+            font-size: 13.5px;
+            white-space: nowrap;
         }
 
         .track-body {
@@ -1320,8 +1322,12 @@
            ========================================================= */
         @media screen and (max-width: 860px) {
             :root {
-                --track-col-width: 92px;
+                --track-col-width: 108px;
                 --time-col-width: 64px;
+            }
+
+            .track-rail-labels {
+                font-size: 12px;
             }
 
             .shu-floating-link {
@@ -1488,10 +1494,10 @@
                     <div class="track-col-headers">
                         <span style="text-align:right;padding-right:10px;">節次</span>
                         <div class="track-rail-labels">
-                            <span style="color:var(--track-y1);">一</span>
-                            <span style="color:var(--track-y2);">二</span>
-                            <span style="color:var(--track-y3);">三</span>
-                            <span style="color:var(--track-y4);">四</span>
+                            <span style="color:var(--track-y1);">大一</span>
+                            <span style="color:var(--track-y2);">大二</span>
+                            <span style="color:var(--track-y3);">大三</span>
+                            <span style="color:var(--track-y4);">大四</span>
                         </div>
                         <span style="padding-left:14px;">課程（垂直色帶＝連堂時數）</span>
                     </div>
@@ -2016,7 +2022,8 @@
             const filtered = globalCourses.filter(c => courseMatchesFilter(c, true));
             if (getCoursesForDate(anchorDate, filtered).length > 0) return;
             const mon = getMondayOfWeek(anchorDate);
-            for (let i = 0; i < 5; i++) {
+            const maxDays = hasSaturdayCourses() ? 6 : 5;
+            for (let i = 0; i < maxDays; i++) {
                 const candidate = addDays(mon, i);
                 if (getCoursesForDate(candidate, filtered).length > 0) {
                     anchorDate = candidate;
@@ -2191,10 +2198,14 @@
             return (calendarData.eventsByDate && calendarData.eventsByDate[iso]) || [];
         }
 
+        function hasSaturdayCourses() {
+            return globalCourses.some(c => c.day === 6);
+        }
+
         function getCoursesForDate(d, filteredCourses) {
             if (!isWithinSemester(d)) return [];
             const wd = d.getDay();
-            if (wd === 0 || wd === 6) return [];
+            if (wd === 0 || (wd === 6 && !hasSaturdayCourses())) return [];
             return filteredCourses
                 .filter(c => c.day === wd)
                 .map(c => ({ course: c, range: getCourseSlotRange(c) }))
@@ -2210,6 +2221,9 @@
             const filtered = globalCourses.filter(c => courseMatchesFilter(c, true));
             const titleEl = document.getElementById('calRangeTitle');
             const counterEl = document.getElementById('courseCounter');
+            const hasSat = hasSaturdayCourses();
+            const weekBtn = document.getElementById('viewBtnWeek');
+            if (weekBtn) weekBtn.textContent = hasSat ? '一週 (一–六)' : '一週 (一–五)';
 
             if (currentViewMode === 'track') {
                 const wk = getSemesterWeekNumber(anchorDate);
@@ -2231,10 +2245,10 @@
                 renderOverviewTable(filtered);
             } else {
                 const mon = getMondayOfWeek(anchorDate);
-                const fri = addDays(mon, 4);
+                const lastDay = addDays(mon, hasSat ? 5 : 4);
                 const wk = getSemesterWeekNumber(mon);
                 const wkText = wk ? ` · 第 ${wk} 週` : '';
-                titleEl.textContent = `${mon.getMonth() + 1}/${mon.getDate()} – ${fri.getMonth() + 1}/${fri.getDate()}${wkText}`;
+                titleEl.textContent = `${mon.getMonth() + 1}/${mon.getDate()} – ${lastDay.getMonth() + 1}/${lastDay.getDate()}${wkText}`;
                 counterEl.textContent = `篩選 ${filtered.length} / ${globalCourses.length} 門課`;
                 renderWeekTimeline(mon, filtered);
             }
@@ -2245,13 +2259,14 @@
            ========================================================= */
         function renderTrackView(d, filteredCourses) {
             const mon = getMondayOfWeek(d);
-            const activeWd = d.getDay() >= 1 && d.getDay() <= 5 ? d.getDay() : 1;
+            const maxWd = hasSaturdayCourses() ? 6 : 5;
+            const activeWd = d.getDay() >= 1 && d.getDay() <= maxWd ? d.getDay() : 1;
 
-            // Day tabs (Mon-Fri of this week) with course count badges
+            // Day tabs (Mon-Fri, plus Sat when semester has Saturday courses) with course count badges
             const tabsEl = document.getElementById('trackDayTabs');
             tabsEl.innerHTML = '';
             const weekDayCounts = [];
-            for (let i = 1; i <= 5; i++) {
+            for (let i = 1; i <= maxWd; i++) {
                 const dayDate = addDays(mon, i - 1);
                 const dayCount = getCoursesForDate(dayDate, filteredCourses).length;
                 weekDayCounts.push({ wd: i, date: dayDate, count: dayCount });
@@ -2615,7 +2630,8 @@
             const track = document.createElement('div');
             track.className = 'week-days-track';
 
-            for (let i = 0; i < 5; i++) {
+            const numWeekDays = hasSaturdayCourses() ? 6 : 5;
+            for (let i = 0; i < numWeekDays; i++) {
                 const d = addDays(mondayDate, i);
                 const iso = fmtDateISO(d);
                 const calEvents = getDayCalendarEvents(d);
