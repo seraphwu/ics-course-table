@@ -6,7 +6,7 @@
 1. 從世新大學行事曆頁面 (Student-Calender.aspx) 動態取得公開 Google Calendar ID（含備援 ID）
 2. 下載公開 iCal (.ics) feed，解析各學期的開學日、學期起訖、期中/期末考與國定假日
 3. 依據雙階段排程策略判斷今天是否應該執行爬蟲：
-   - 階段一（開學前）：開學日前 42 天 ～ 開學日（預設每週一、四執行）
+   - 階段一（開學前）：開學日前 70 天 ～ 開學日（預設每週一、四執行）
    - 階段二（開學第一週後）：開學日後 7 天 ～ 21 天（加退選底定期間自動重新抓取定版）
 """
 
@@ -28,7 +28,7 @@ FALLBACK_CALENDAR_ID = "mail.shu.edu.tw_plj3kmbqs09fno88uebl0ht760@group.calenda
 TZ_TAIPEI = dt.timezone(dt.timedelta(hours=8))
 
 # 排程視窗設定
-PRE_SEMESTER_DAYS = 42          # 開學前幾天開始定期預抓
+PRE_SEMESTER_DAYS = 70          # 開學前幾天開始定期預抓（涵蓋開學前約 2 個月起開放查詢的課表）
 PRE_SEMESTER_WEEKDAYS = {0, 3}  # 週一(0)、週四(3)（0=Mon..6=Sun）
 POST_WEEK1_START = 7            # 開學第一週後（+7 天）
 POST_WEEK1_END = 21             # 至第 3 週結束（+21 天）
@@ -207,7 +207,7 @@ def decide_scrape_schedule(
     """
     依據雙階段排程策略決定今天是否應執行爬蟲以及目標學期：
     1. 開學第一週後（開學日 +7 ~ +21 天）優先定版抓取
-    2. 開學前（開學日 -42 ~ 0 天）定期預抓新學期課表
+    2. 開學前（開學日 -70 ~ 0 天）定期預抓新學期課表
     3. 其他時間不自動爬取（但回傳最接近的當前/下一個學期供參考）
     """
     if not semesters:
