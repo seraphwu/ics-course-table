@@ -104,3 +104,25 @@
 - **手機版（`< 860px`）**：
   - 班級篩選收合為單鍵展開抽屜。
   - 單日時間軸左側節次欄縮為 `50px`、四軌欄縮為 `72px`，確保 `390px` 寬度零橫向溢位。
+
+---
+
+## 8. 淺色／深色表面系統（Moonstone / Obsidian Surface Ladder）
+
+參考 `master-co/ui` 的表面階梯與半透明框線設計，改以純原生 CSS `color-scheme: light dark` 與 `light-dark()` 實作，支援「跟隨系統 / 淺色 / 深色」三段切換（`data-theme` + `localStorage`）：
+
+| Token | 淺色（Moonstone） | 深色（Obsidian） | 用途 |
+| --- | --- | --- | --- |
+| `--canvas` | `oklch(98.6% .0008 265)` | `oklch(19.4% .0019 265)` | 頁面底層畫布 |
+| `--surface` | `oklch(95.9% .0012 265)` | `oklch(17.2% .0018 265)` | 托盤／篩選列／檢視切換底槽 |
+| `--raised` | `#ffffff` | `oklch(24.2% .0022 265)` | 課表主框、啟用頁籤、下拉選單、空心選修圓點底色 |
+| `--surface-glow` | `transparent` | 頂部 `5%` 白色徑向微光 | 深色模式以面光而非粗框區分卡片層次 |
+| `--hairline` | `oklch(22% .002 265 / .11)` | `oklch(100% 0 none / .11)` | 細分隔線與容器外框 |
+| `--ink` | `#22211e` | `oklch(94.5% .0015 265)` | 主文字 |
+| `--track-y1`～`--track-y4` | `#f08a1a` / `#155197` / `#238574` / `#8b4566` | `#f5a042` / `#66a8ff` / `#4cc3ad` / `#d47ea6` | 四年級軌道色（深色自動提亮對比度） |
+
+### 原生控制項狀態階梯
+- **Rest**：`background: var(--raised)` + `1px solid var(--hairline)` + 極淡底陰影（`--shadow-raised`）。
+- **Hover**：微抬 `translateY(-0.5px)` 與 `--shadow-raised-hover`。
+- **Active**：`scale(0.97)` 微沉回饋。
+- **Focus-Visible**：統一 `--focus-ring` 鍵盤焦點環。
