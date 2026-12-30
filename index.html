@@ -893,6 +893,122 @@
             }
         }
 
+        /* --- Current Time Indicator (ICS Orange) --- */
+        .now-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background: var(--ics-orange);
+            color: #ffffff;
+            font-family: var(--font-sans);
+            font-size: 11.5px;
+            font-weight: 600;
+            line-height: 1;
+            padding: 3px 6px;
+            border-radius: 999px;
+            vertical-align: middle;
+            flex-shrink: 0;
+        }
+
+        .track-period-row.is-now-slot {
+            background: var(--ics-orange-soft);
+        }
+
+        .track-period-row.is-now-slot .track-time-main,
+        .track-period-row.is-now-slot .track-period-num {
+            color: var(--ics-orange-dark);
+            font-weight: 700;
+        }
+
+        .track-label-row.is-ongoing {
+            background: var(--ics-orange-soft);
+            box-shadow: inset 3px 0 0 var(--ics-orange);
+        }
+
+        .track-now-line {
+            position: absolute;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: var(--ics-orange);
+            z-index: 6;
+            pointer-events: none;
+            display: flex;
+            align-items: center;
+        }
+
+        .track-now-pill {
+            position: relative;
+            left: 0;
+            background: var(--ics-orange);
+            color: #ffffff;
+            font-family: var(--font-mono);
+            font-size: 11.5px;
+            font-weight: 600;
+            line-height: 1;
+            padding: 3px 6px;
+            border-radius: 4px;
+            box-shadow: var(--shadow-raised);
+            transform: translateY(-0.5px);
+        }
+
+        .track-now-dot {
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background: var(--ics-orange);
+            margin-left: 4px;
+            flex-shrink: 0;
+        }
+
+        .sched-item.is-ongoing {
+            background: var(--ics-orange-soft);
+            box-shadow: inset 3px 0 0 var(--ics-orange);
+        }
+
+        .sched-item.is-past-course {
+            opacity: 0.52;
+        }
+
+        .tl-block.is-ongoing {
+            box-shadow: inset 3.5px 0 0 var(--ics-orange), var(--shadow-raised);
+        }
+
+        .week-now-line {
+            position: absolute;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: var(--ics-orange);
+            z-index: 22;
+            pointer-events: none;
+            display: flex;
+            align-items: center;
+        }
+
+        .week-now-line::before {
+            content: "";
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background: var(--ics-orange);
+            margin-left: -4.5px;
+            flex-shrink: 0;
+        }
+
+        .week-now-pill {
+            margin-left: 4px;
+            background: var(--ics-orange);
+            color: #ffffff;
+            font-family: var(--font-mono);
+            font-size: 11px;
+            font-weight: 600;
+            line-height: 1;
+            padding: 2px 5px;
+            border-radius: 4px;
+            box-shadow: var(--shadow-raised);
+        }
+
         .tl-inline-dot {
             display: inline-block;
             width: 13px;
@@ -2356,6 +2472,52 @@
             }
         }
 
+        function getNowContext() {
+            const now = new Date();
+            const nowMin = now.getHours() * 60 + now.getMinutes();
+            const hhmm = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+            return {
+                now,
+                todayIso: fmtDateISO(now),
+                nowMin,
+                hhmm,
+                inRange: nowMin >= START_HOUR * 60 && nowMin <= END_HOUR * 60
+            };
+        }
+
+        function isCourseOngoing(range, nowCtx) {
+            return Boolean(range && nowCtx.nowMin >= range.startMin && nowCtx.nowMin < range.endMin);
+        }
+
+        function isCoursePast(range, nowCtx) {
+            return Boolean(range && nowCtx.nowMin >= range.endMin);
+        }
+
+        function getCurrentSlotPosition(nowMin) {
+            if (!globalTimeSlots.length) return null;
+            for (let i = 0; i < globalTimeSlots.length; i++) {
+                const slot = globalTimeSlots[i];
+                const matches = (slot.time || '').match(/(\d{2}:\d{2})/g);
+                if (!matches || matches.length < 1) continue;
+                const sMin = timeToMinutes(matches[0]);
+                const eMin = matches.length >= 2 ? timeToMinutes(matches[1]) : sMin + 50;
+                if (nowMin >= sMin && nowMin <= eMin) {
+                    const pct = Math.max(0, Math.min(1, (nowMin - sMin) / Math.max(1, eMin - sMin)));
+                    return { slotIdx: i, pct };
+                }
+                if (nowMin < sMin) {
+                    return { slotIdx: i, pct: 0 };
+                }
+            }
+            return { slotIdx: globalTimeSlots.length - 1, pct: 1 };
+        }
+
+        setInterval(() => {
+            if (!document.hidden && globalCourses.length > 0 && currentViewMode !== 'overview') {
+                renderAll();
+            }
+        }, 60000);
+
         /* =========================================================
            VIEW 1: Track Timeline (Crisp Tempo Vertical Rails + SVG Ribbons)
            ========================================================= */
@@ -2363,6 +2525,9 @@
             const mon = getMondayOfWeek(d);
             const maxWd = hasSaturdayCourses() ? 6 : 5;
             const activeWd = d.getDay() >= 1 && d.getDay() <= maxWd ? d.getDay() : 1;
+            const nowCtx = getNowContext();
+            const isTodayView = fmtDateISO(d) === nowCtx.todayIso;
+            const nowPos = (isTodayView && nowCtx.inRange) ? getCurrentSlotPosition(nowCtx.nowMin) : null;
 
             // Day tabs (Mon-Fri, plus Sat when semester has Saturday courses) with course count badges
             const tabsEl = document.getElementById('trackDayTabs');
@@ -2432,8 +2597,9 @@
             const drawItems = [];
 
             globalTimeSlots.forEach((slot, slotIdx) => {
+                const isNowSlot = Boolean(nowPos && nowPos.slotIdx === slotIdx);
                 const row = document.createElement('div');
-                row.className = `track-period-row${slot.isLunch ? ' is-lunch' : ''}`;
+                row.className = `track-period-row${slot.isLunch ? ' is-lunch' : ''}${isNowSlot ? ' is-now-slot' : ''}`;
                 row.setAttribute('data-slot-idx', slotIdx);
 
                 const startTimeOnly = (slot.time.match(/(\d{2}:\d{2})/) || ['', ''])[1];
@@ -2455,9 +2621,10 @@
                     const color = getTrackColor(c.year);
                     const itemId = `tr-item-${slotIdx}-${idxInSlot}`;
                     const orderIdx = drawItems.length;
+                    const ongoing = isTodayView && !isHolidayDay && isCourseOngoing(it.range, nowCtx);
 
                     const labelRow = document.createElement('div');
-                    labelRow.className = `track-label-row${isHolidayDay ? ' is-holiday-course' : ''}`;
+                    labelRow.className = `track-label-row${isHolidayDay ? ' is-holiday-course' : ''}${ongoing ? ' is-ongoing' : ''}`;
                     labelRow.id = itemId;
                     labelRow.style.animationDelay = `${Math.min(orderIdx * 24, 280)}ms`;
 
@@ -2465,10 +2632,12 @@
                         ? `<a href="${escapeHtml(c.courseUrl)}" target="_blank" rel="noopener" title="開啟校方課程大綱">${escapeHtml(c.name)}</a>`
                         : escapeHtml(c.name);
                     const reqText = c.required ? '必修' : '選修';
+                    const ongoingBadge = ongoing ? '<span class="now-badge">上課中</span>' : '';
 
                     labelRow.innerHTML = `
                         <span class="tl-inline-dot${c.required ? '' : ' elective'}" style="background:${color};color:${color};"></span>
                         <span class="tl-label-name">${titleHtml}</span>
+                        ${ongoingBadge}
                         <span class="tl-label-room">${escapeHtml(c.room)}</span>
                         <span class="tl-label-meta">${escapeHtml(c.className)} · ${reqText} · ${escapeHtml(c.teacher)}</span>
                         <span class="tl-label-time">${escapeHtml(it.range.rangeLabel)}</span>
@@ -2496,15 +2665,21 @@
                 rowsEl.appendChild(row);
             });
 
-            lastTrackDrawPayload = drawItems;
-            requestAnimationFrame(() => drawTrackSvg(drawItems));
+            lastTrackDrawPayload = { items: drawItems, nowPos, nowHhmm: nowCtx.hhmm };
+            requestAnimationFrame(() => drawTrackSvg(lastTrackDrawPayload));
         }
 
-        function drawTrackSvg(drawItems) {
+        function drawTrackSvg(payload) {
+            const drawItems = Array.isArray(payload) ? payload : (payload && payload.items) || [];
+            const nowPos = Array.isArray(payload) ? null : (payload && payload.nowPos) || null;
+            const nowHhmm = Array.isArray(payload) ? '' : (payload && payload.nowHhmm) || '';
+
             const bodyEl = document.getElementById('trackBody');
             const svg = document.getElementById('trackSvg');
             const rowsEl = document.getElementById('trackRows');
             if (!bodyEl || !svg || !rowsEl) return;
+
+            bodyEl.querySelectorAll('.track-now-line').forEach(el => el.remove());
 
             const bodyRect = bodyEl.getBoundingClientRect();
             const width = bodyEl.clientWidth;
@@ -2582,6 +2757,20 @@
             });
 
             svg.innerHTML = svgParts.join('');
+
+            // 3. Orange Current-Time Indicator Line (when viewing today within 08:00-22:00)
+            if (nowPos) {
+                const nowRowEl = rowsEl.querySelector(`.track-period-row[data-slot-idx="${nowPos.slotIdx}"]`);
+                if (nowRowEl) {
+                    const rRect = nowRowEl.getBoundingClientRect();
+                    const yNow = (rRect.top - bodyRect.top) + rRect.height * nowPos.pct;
+                    const lineEl = document.createElement('div');
+                    lineEl.className = 'track-now-line';
+                    lineEl.style.top = `${Math.round(yNow)}px`;
+                    lineEl.innerHTML = `<span class="track-now-pill">${escapeHtml(nowHhmm)}</span><span class="track-now-dot"></span>`;
+                    bodyEl.appendChild(lineEl);
+                }
+            }
         }
 
         function highlightTrackRibbon(itemId, isHover) {
@@ -2625,12 +2814,14 @@
         function renderScheduleList(startDate, numDays, filteredCourses) {
             const container = document.getElementById('scheduleListView');
             container.innerHTML = '';
-            const todayIso = fmtDateISO(new Date());
+            const nowCtx = getNowContext();
+            const todayIso = nowCtx.todayIso;
             let renderedDays = 0;
 
             for (let i = 0; i < numDays; i++) {
                 const d = addDays(startDate, i);
                 const iso = fmtDateISO(d);
+                const isToday = iso === todayIso;
                 const calEvents = getDayCalendarEvents(d);
                 const courses = getCoursesForDate(d, filteredCourses);
                 const isHolidayDay = calEvents.some(e => e.isHoliday);
@@ -2639,7 +2830,7 @@
                 renderedDays++;
 
                 const row = document.createElement('div');
-                row.className = `sched-day-row${iso === todayIso ? ' is-today' : ''}`;
+                row.className = `sched-day-row${isToday ? ' is-today' : ''}`;
                 const wk = getSemesterWeekNumber(d);
                 const wkTag = wk ? `<span class="sched-week-tag">W${wk}</span>` : '';
 
@@ -2664,12 +2855,15 @@
                         ? `<a href="${escapeHtml(c.courseUrl)}" target="_blank" rel="noopener">${escapeHtml(c.name)}</a>`
                         : escapeHtml(c.name);
                     const holidaySuffix = isHolidayDay ? ' (放假)' : '';
+                    const ongoing = isToday && !isHolidayDay && isCourseOngoing(range, nowCtx);
+                    const past = isToday && !isHolidayDay && isCoursePast(range, nowCtx);
+                    const ongoingBadge = ongoing ? ' <span class="now-badge" style="margin-left:4px;">上課中</span>' : '';
 
                     itemsHtml += `
-                        <div class="sched-item${isHolidayDay ? ' is-holiday-course' : ''}">
+                        <div class="sched-item${isHolidayDay ? ' is-holiday-course' : ''}${ongoing ? ' is-ongoing' : ''}${past ? ' is-past-course' : ''}">
                             <span class="dot" style="${dotStyle}"></span>
                             <span class="sched-time">${range.startStr} - ${range.endStr}</span>
-                            <span class="sched-title">${titleHtml} <span class="sched-room" style="margin-left:6px;">${escapeHtml(c.room)}</span>${holidaySuffix}</span>
+                            <span class="sched-title">${titleHtml}${ongoingBadge} <span class="sched-room" style="margin-left:6px;">${escapeHtml(c.room)}</span>${holidaySuffix}</span>
                             <span class="sched-meta-right">
                                 <span>${escapeHtml(c.className)} · ${escapeHtml(c.teacher)}</span>
                             </span>
@@ -2718,7 +2912,8 @@
             wrap.innerHTML = '';
 
             const totalHeight = (END_HOUR - START_HOUR) * HOUR_HEIGHT;
-            const todayIso = fmtDateISO(new Date());
+            const nowCtx = getNowContext();
+            const todayIso = nowCtx.todayIso;
 
             const axisCol = document.createElement('div');
             axisCol.className = 'week-axis-col';
@@ -2736,6 +2931,7 @@
             for (let i = 0; i < numWeekDays; i++) {
                 const d = addDays(mondayDate, i);
                 const iso = fmtDateISO(d);
+                const isToday = iso === todayIso;
                 const calEvents = getDayCalendarEvents(d);
                 const isHolidayDay = calEvents.some(e => e.isHoliday);
                 const courses = getCoursesForDate(d, filteredCourses);
@@ -2747,7 +2943,7 @@
 
                 const allDaySummary = calEvents.length > 0 ? calEvents.map(e => e.summary).join(' · ') : '—';
                 const head = document.createElement('div');
-                head.className = `week-day-head${iso === todayIso ? ' is-today' : ''}`;
+                head.className = `week-day-head${isToday ? ' is-today' : ''}`;
                 head.innerHTML = `
                     <div class="week-day-head-top">
                         <span>${d.getMonth() + 1}/${d.getDate()} 週${WEEKDAY_ZH[d.getDay()]}</span>
@@ -2769,8 +2965,9 @@
 
                 items.forEach(item => {
                     const c = item.course;
+                    const ongoing = isToday && !isHolidayDay && isCourseOngoing(item.range, nowCtx);
                     const block = document.createElement('article');
-                    block.className = `tl-block${c.required ? ' required' : ''}${isHolidayDay ? ' is-holiday-course' : ''}`;
+                    block.className = `tl-block${c.required ? ' required' : ''}${isHolidayDay ? ' is-holiday-course' : ''}${ongoing ? ' is-ongoing' : ''}`;
                     const topPx = ((item.range.startMin - START_HOUR * 60) / 60) * HOUR_HEIGHT + 2;
                     const heightPx = Math.max(52, ((item.range.endMin - item.range.startMin) / 60) * HOUR_HEIGHT - 4);
                     const widthPct = 100 / laneCount;
@@ -2784,15 +2981,25 @@
                         ? `<a href="${escapeHtml(c.courseUrl)}" target="_blank" rel="noopener">${escapeHtml(c.name)}</a>`
                         : escapeHtml(c.name);
                     const reqMark = c.required ? '<span class="tl-req-text">必修</span> · ' : '';
+                    const ongoingMark = ongoing ? '<span class="now-badge" style="margin-right:4px;">上課中</span>' : '';
                     block.innerHTML = `
                         <div class="tl-row1">
-                            <span class="tl-title">${titleHtml} <span style="font-family:var(--font-mono);font-size:14px;font-weight:500;color:var(--ink-muted);margin-left:4px;">${escapeHtml(c.room)}</span></span>
+                            <span class="tl-title">${ongoingMark}${titleHtml} <span style="font-family:var(--font-mono);font-size:14px;font-weight:500;color:var(--ink-muted);margin-left:4px;">${escapeHtml(c.room)}</span></span>
                             <span class="tl-time">${item.range.rangeLabel}</span>
                         </div>
                         <div class="tl-row2">${reqMark}${escapeHtml(c.className)} · ${escapeHtml(c.teacher)}</div>
                     `;
                     canvas.appendChild(block);
                 });
+
+                if (isToday && nowCtx.inRange) {
+                    const nowTop = ((nowCtx.nowMin - START_HOUR * 60) / 60) * HOUR_HEIGHT;
+                    const nowLine = document.createElement('div');
+                    nowLine.className = 'week-now-line';
+                    nowLine.style.top = `${Math.round(nowTop)}px`;
+                    nowLine.innerHTML = `<span class="week-now-pill">${escapeHtml(nowCtx.hhmm)}</span>`;
+                    canvas.appendChild(nowLine);
+                }
 
                 col.appendChild(canvas);
                 track.appendChild(col);
